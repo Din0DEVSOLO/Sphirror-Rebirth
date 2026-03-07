@@ -7,16 +7,16 @@ Build/
 Builds/
 Logs/
 MemoryCaptures/
+UserSettings/
+
+# IDE/Editor configs
+.vsconfig
+*.csproj
+*.sln
 .vs/
 .idea/
 .plastic/
-ProjectSettings/EditorBuildSettings.asset
 
 # OS files
 .DS_Store
 Thumbs.db
-
-# User-specific
-*.user
-*.suo
-*.tmp
