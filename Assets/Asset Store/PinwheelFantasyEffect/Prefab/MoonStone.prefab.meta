@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3b936bed80df4d44f9e90074f2cbda8a
+timeCreated: 1447591974
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/MoonStone.prefab
+  uploadId: 316494

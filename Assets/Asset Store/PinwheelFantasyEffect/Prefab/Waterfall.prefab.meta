@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f1de9968472fbb54bac54676ee1e917d
+timeCreated: 1445839933
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/Waterfall.prefab
+  uploadId: 316494

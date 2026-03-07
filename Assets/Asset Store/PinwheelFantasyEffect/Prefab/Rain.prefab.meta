@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ff33c4713dc978944b2b2a64ecd8ec30
+timeCreated: 1445878336
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/Rain.prefab
+  uploadId: 316494

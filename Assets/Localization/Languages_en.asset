@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Languages_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 96bd3747e03480c47a01162eef3132f4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 370275233792
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44131004952576
+    m_Localized: 'Music:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44505371750400
+    m_Localized: 'Sound:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44895165198336
+    m_Localized: 'Graphics:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45301836525568
+    m_Localized: 'Language:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45847964266496
+    m_Localized: 'Reset
+
+      progress'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 395534202286080
+    m_Localized: Performance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756234359648256
+    m_Localized: Balance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756608634171392
+    m_Localized: Quality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1008094824542208
+    m_Localized: "Warning!\nIf you choose \"Accept\",\n your progress will reset!\nAre
+      you shure?\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1009359650467840
+    m_Localized: Your progress is reset!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4035901543919616
+    m_Localized: Stage 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4341494108368896
+    m_Localized: 'Difficulty: Very Easy'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4755147387285504
+    m_Localized: 'Difficulty: Easy'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4755525424099328
+    m_Localized: Stage 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4756455343239168
+    m_Localized: Stage 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4758564314787840
+    m_Localized: 'Difficulty: Medium'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4760791234359296
+    m_Localized: Stage 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4761008637718528
+    m_Localized: 'Difficulty: Hard'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4763015524102144
+    m_Localized: Stage 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4763236903661568
+    m_Localized: 'Difficulty: Very Hard'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6194198946492416
+    m_Localized: The Last Stage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6195206623834112
+    m_Localized: Difficulty:Maximum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6196632284540928
+    m_Localized: "   To open last level, you must complete \n           all levels
+      and  find all gems!\n     "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6201508985024512
+    m_Localized: 'Found Gems:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8028807590031360
+    m_Localized: 'Score:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8031261564055552
+    m_Localized: '  Stars:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8034613773447168
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8035111645720576
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8584928130215936
+    m_Localized: 'Leading Sphere:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8702022998011904
+    m_Localized: 'Type of
+
+      controll:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9384881471598592
+    m_Localized: Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9390821193265152
+    m_Localized: Level Complete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624208020779008
+    m_Localized: 'Gem:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13306727086665728
+    m_Localized: Bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48965598305845248
+    m_Localized: 'Bonus Levels:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50078576203792384
+    m_Localized: Optimizating for your device...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50793160761933824
+    m_Localized: "    Final\n  Challenge"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53322293687422976
+    m_Localized: Time Up!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53326891223420928
+    m_Localized: "Great! But... you didn't collect \n      all the stars on the level!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53328595390107648
+    m_Localized: 'Congratulations!
+
+      The Game all over!'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

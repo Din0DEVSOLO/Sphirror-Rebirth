@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 15003, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: "Android\u2122"
+  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.Build.Profile.BuildProfile
+  m_AssetVersion: 1
+  m_BuildTarget: 13
+  m_Subtarget: 0
+  m_PlatformId: b9b35072a6f44c2e863f17467ea3dc13
+  m_PlatformBuildProfile:
+    rid: 4433607586659958853
+  m_OverrideGlobalSceneList: 1
+  m_Scenes:
+  - m_enabled: 1
+    m_path: Assets/Scenes/Intro/Intro.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Main Menu/Main Menu.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Credits/Credits.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Stages/Stages.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Stages/Bonus Levels.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Stages/Last Stage.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 1.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Bonus Level 1.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 2.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 3.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 4.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 5.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 6.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 7.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 8.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 9.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 10.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Bonus Level 2.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 11.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 1/Level 12.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 13.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 14.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 15.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 16.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 17.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Bonus Level 3.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 18.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 19.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 20.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 21.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 22.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 23.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Level 24.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 2/Bonus Level 4.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 25.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 26.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 27.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 28.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Bonus Level 5.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 29.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 30.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 31.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 32.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 33.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Bonus Level 6.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 34.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 35.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 3/Level 36.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 37.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 38.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Bonus Level 7.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 39.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 40.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 41.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 42.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 43.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 44.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Bonus Level 8.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 45.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 46.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 47.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 4/Level 48.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 49.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 50.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 51.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Bonus Level 9.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 52.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 53.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 54.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 55.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 56.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 57.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 58.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 59.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Bonus Level 10.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Stage 5/Level 60.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Are you Ready for Last Sage/Are You Ready....unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Final Challenge/Final Challenge.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Cartoon/Cartoon.unity
+  m_HasScriptingDefines: 0
+  m_ScriptingDefines: []
+  m_PlayerSettingsYaml:
+    m_Settings: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 4433607586659958853
+      type: {class: AndroidPlatformBuildSettings, ns: UnityEditor.Android, asm: UnityEditor.Android.Extensions}
+      data:
+        m_Development: 0
+        m_ConnectProfiler: 0
+        m_BuildWithDeepProfilingSupport: 0
+        m_AllowDebugging: 0
+        m_WaitForManagedDebugger: 0
+        m_ManagedDebuggerFixedPort: 0
+        m_ExplicitNullChecks: 0
+        m_ExplicitDivideByZeroChecks: 0
+        m_ExplicitArrayBoundsChecks: 0
+        m_CompressionType: 3
+        m_InstallInBuildFolder: 0
+        m_InsightsSettingsContainer:
+          m_BuildProfileEngineDiagnosticsState: 0
+        m_AdaptivePerformanceEnabled: 0
+        m_BuildSubtarget: 0
+        m_BuildSystem: 1
+        m_ExportAsGoogleAndroidProject: 0
+        m_DebugSymbolLevel: 4
+        m_DebugSymbolFormat: 5
+        m_CurrentDeploymentTargetId: __builtin__target_default
+        m_BuildType: 2
+        m_LinkTimeOptimization: 0
+        m_BuildAppBundle: 0
+        m_IPAddressToConnect: 
+        m_SymlinkSources: 0

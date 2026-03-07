@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 71f41880794ca1941a088c95db570547
+timeCreated: 1446556272
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/AerialExplode.prefab
+  uploadId: 316494

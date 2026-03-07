@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 434391be27a933741a7390140937902e
+timeCreated: 1445842590
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/SmokeColumn.prefab
+  uploadId: 316494

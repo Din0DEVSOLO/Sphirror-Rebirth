@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 13e64b882a195e3439cfe1f1f5ec4f12
+timeCreated: 1447774777
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/SunStone.prefab
+  uploadId: 316494

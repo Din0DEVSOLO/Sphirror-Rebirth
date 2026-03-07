@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6d231fdd5eea7fe41ad88c06fc55430a
+timeCreated: 1512931173
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: -1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 19115
+  packageName: Techno Blue GUI Skin
+  packageVersion: 1.2
+  assetPath: Assets/Techno Blue UI/Demo_Assets/Canvas.prefab
+  uploadId: 217580

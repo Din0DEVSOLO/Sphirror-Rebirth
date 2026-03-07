@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c58b527866ea74d489b8e0a974c8823e
+timeCreated: 1447589320
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/CampFire.prefab
+  uploadId: 316494

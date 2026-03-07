@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 153f3e43b3732374b885d0cc2773ae05
+timeCreated: 1445778794
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/Torch.prefab
+  uploadId: 316494

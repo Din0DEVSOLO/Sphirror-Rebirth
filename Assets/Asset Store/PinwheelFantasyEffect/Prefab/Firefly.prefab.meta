@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e9c8b9f9c8f1e4345a47d7d00f911006
+timeCreated: 1445880109
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/Firefly.prefab
+  uploadId: 316494

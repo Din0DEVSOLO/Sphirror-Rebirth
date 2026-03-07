@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 965716b1b5cefa948bbf456c7b433186
+timeCreated: 1446548461
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50310
+  packageName: Fantasy Effect
+  packageVersion: 1.2
+  assetPath: Assets/PinwheelFantasyEffect/Prefab/Fireball.prefab
+  uploadId: 316494
