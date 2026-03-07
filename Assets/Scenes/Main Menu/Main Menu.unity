@@ -1641,15 +1641,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1655411732254300003, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_Color.b
-      value: 0.5782293
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1655411732254300003, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_Color.g
-      value: 0.17647056
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1655411732254300003, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_Color.r
-      value: 0.8
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1655411732254300003, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_Enabled
@@ -2771,7 +2771,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1208149613}
   m_HandleRect: {fileID: 1208149612}
   m_Direction: 0
-  m_Value: 0.00000006531682
+  m_Value: -0.00000003265841
   m_Size: 0.27531162
   m_NumberOfSteps: 0
   m_OnValueChanged:
