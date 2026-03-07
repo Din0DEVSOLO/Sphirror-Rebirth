@@ -1,0 +1,22 @@
+
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+.vs/
+.idea/
+.plastic/
+ProjectSettings/EditorBuildSettings.asset
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User-specific
+*.user
+*.suo
+*.tmp
