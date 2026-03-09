@@ -106,4 +106,4 @@ Packages/com.unity.package-manager-ui/
 .utmp/tools/release/arm64-v8a/compile_commands.json
 Assets/AddressableAssetsData/Android/addressables_content_state.bin
 ignore.conf
-Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+#Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
