@@ -27,6 +27,8 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/Credits/Credits.unity
   - m_enabled: 1
+    m_path: Assets/Scenes/Tutorial/Tutorial.unity
+  - m_enabled: 1
     m_path: Assets/Scenes/Stages/Stages.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Stages/Bonus Levels.unity

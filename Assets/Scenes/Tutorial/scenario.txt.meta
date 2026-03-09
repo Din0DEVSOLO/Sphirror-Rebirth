@@ -1,6 +1,11 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Scenes/Tutorial/scenario.txt.meta
 guid: 7cfeccfb42887e64b9854ac135387108
 TextScriptImporter:
+========
+guid: bb2153d8daca9464db91450d32e0b3e3
+DefaultImporter:
+>>>>>>>> dec220900b56d6b8ea0bcde11d0292663c3b073e:Assets/Scenes/Tutorial/Tutorial.unity.meta
   externalObjects: {}
   userData: 
   assetBundleName: 
