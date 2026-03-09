@@ -1,0 +1,38 @@
+page 1
+Welcome! You are to guide two spheres that are located in different dimensions.
+
+  You’ll be rewarded for completing new levels, but the greatest reward is the fact 
+  that 
+             you will also develop your brain functions by doing so. Your actions are very 
+     important.
+
+page 2 
+
+  The goal of the game is to make the spheres meet in the middle, by 
+  guiding them through the labyrinth.
+ 
+page 3
+
+You can control spheres by using joystick and the jump button.
+(Blue sphere moves in the way you’d expect it to, but the movement 
+of the Red sphere is inverted.)
+
+page 4
+
+Be careful! Keep away from  enemies and other dangers
+ 
+page 5 
+
+While you’re on your path to victory, make sure to pick up gem shards 
+to gain  points and stars.
+
+page 5.5
+
+Inside of some levels you are able to find a bonus level where 
+you can get a gem!
+
+page 6 
+Good luck! 
+ 
+ 
+ 
