@@ -1255,6 +1255,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Share Button
       objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_Interactable
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1761,6 +1765,7 @@ MonoBehaviour:
   VolumeSound: {fileID: 0}
   WP: {fileID: 1373512191}
   RP: {fileID: 914079096}
+  scrollbar: {fileID: 1647055080}
 --- !u!4 &955957173
 Transform:
   m_ObjectHideFlags: 0
@@ -2020,6 +2025,10 @@ PrefabInstance:
     - target: {fileID: 5520670748416385824, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_Name
       value: Tutorial Button
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_Interactable
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2564,7 +2573,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1208149613}
   m_HandleRect: {fileID: 1208149612}
   m_Direction: 0
-  m_Value: -0.00000003265841
+  m_Value: 0.00000006531682
   m_Size: 0.27531162
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -2849,6 +2858,17 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &1647055080 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 800403316155922831, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+  m_PrefabInstance: {fileID: 2708363092995894324}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4db7a114972834c8e4117be1d82ba3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Scrollbar
 --- !u!1001 &1659437120
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3457,6 +3477,10 @@ PrefabInstance:
       propertyPath: m_Size
       value: 0.648771
       objectReference: {fileID: 0}
+    - target: {fileID: 800403316155922831, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_Interactable
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 960322192109527904, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
       propertyPath: m_Interactable
       value: 0
@@ -3653,6 +3677,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 955957172}
+    - target: {fileID: 4598107653884817717, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4969644841544197537, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -3732,6 +3760,10 @@ PrefabInstance:
     - target: {fileID: 6387633658208033311, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6901614038116305563, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7689470016177574035, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
       propertyPath: m_Pivot.x

@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using UnityEngine.UIElements;
 
 public class MainMenuControll : MonoBehaviour
 {
@@ -11,6 +12,8 @@ public class MainMenuControll : MonoBehaviour
     [SerializeField] AudioClip VolumeSound;
     [SerializeField] GameObject WP;
     [SerializeField] GameObject RP;
+    [SerializeField] Scrollbar scrollbar;
+
 
     private void Start()
     {
@@ -53,16 +56,19 @@ public class MainMenuControll : MonoBehaviour
     public void WarningPanel()
     {
         WP.SetActive(true);
+        scrollbar.interactable = false;
     }
 
     public void HideWarningPanel()
     {
         WP.SetActive(false);
+        scrollbar.interactable = true;
     }
 
     public void HideRPPanel()
     {
         RP.SetActive(false);
+        scrollbar.interactable = true;
     }
 
     public void SettingsResetPressed() // For Settings Menu NOT for DEV!!!
