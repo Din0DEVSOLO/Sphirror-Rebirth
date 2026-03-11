@@ -1257,7 +1257,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_Interactable
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 955957174}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ShareClick
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: ShareButton, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1643,6 +1671,7 @@ GameObject:
   - component: {fileID: 955957173}
   - component: {fileID: 955957172}
   - component: {fileID: 955957171}
+  - component: {fileID: 955957174}
   m_Layer: 0
   m_Name: Main Menu Controlls
   m_TagString: Untagged
@@ -1781,6 +1810,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &955957174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955957170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1502fd9a4b047e741a57d54de536d324, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShareButton
 --- !u!1 &956849587
 GameObject:
   m_ObjectHideFlags: 0
