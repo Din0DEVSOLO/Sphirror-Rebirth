@@ -190,6 +190,13 @@ MonoBehaviour:
       The Game all over!'
     m_Metadata:
       m_Items: []
+  - m_Id: 56955839329144832
+    m_Localized: "Welcome! You'll be managing two spheres located in \ndifferent
+      dimensions!\n\nAs you complete new levels, you'll earn rewards in the form\n
+      of stars, but the biggest reward is that you'll also develop\n your brain function.
+      Your actions matter."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

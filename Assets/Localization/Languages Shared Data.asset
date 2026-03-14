@@ -203,6 +203,10 @@ MonoBehaviour:
     m_Key: ID_Congratulations
     m_Metadata:
       m_Items: []
+  - m_Id: 56955839329144832
+    m_Key: ID_Page1_Tutorial
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
