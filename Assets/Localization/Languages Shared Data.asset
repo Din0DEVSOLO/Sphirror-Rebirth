@@ -207,6 +207,10 @@ MonoBehaviour:
     m_Key: ID_Page1_Tutorial
     m_Metadata:
       m_Items: []
+  - m_Id: 57676457871740928
+    m_Key: ID_Page2_Tutorial
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

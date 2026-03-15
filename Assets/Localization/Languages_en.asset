@@ -197,6 +197,11 @@ MonoBehaviour:
       Your actions matter."
     m_Metadata:
       m_Items: []
+  - m_Id: 57676457871740928
+    m_Localized: "The goal of the game is to make the spheres meet in the \nmiddle,
+      by guiding them through the labyrinth."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
