@@ -202,6 +202,74 @@ MonoBehaviour:
       by guiding them through the labyrinth."
     m_Metadata:
       m_Items: []
+  - m_Id: 58006041423056896
+    m_Localized: "You can control spheres by using joystick and the jump button.(Blue
+      sphere moves in the \nway you\u2019d expect it to, but the movement of the
+      Red sphere is inverted. You also can \nchange it in settings)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58019611036684288
+    m_Localized: Be careful! Keep away from  enemies and other dangers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58020407233024000
+    m_Localized: Hole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58020838537498624
+    m_Localized: 'Enemy
+
+      Sphere'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58021938401447936
+    m_Localized: "Fast Enemy\n   Sphere"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58022983429066752
+    m_Localized: "Spawner Enemy\n       Sphere"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58026567226953728
+    m_Localized: "   Manipulator\n       Sphere"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58027313557213184
+    m_Localized: 'Big
+
+      Enemy
+
+      Sphere'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58027845164273664
+    m_Localized: 'Big Fast
+
+      Enemy
+
+      Sphere'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58028677318381568
+    m_Localized: 'Big Manipulator
+
+      Enemy Sphere'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58030499244347392
+    m_Localized: "While you\u2019re on your path to victory, make sure to pick up
+      gem shards \nto gain  points and stars."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58035346777640960
+    m_Localized: "Inside of some levels you are able to find a bonus level where
+      \nyou can get a gem!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58036310691614720
+    m_Localized: Good Luck!
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

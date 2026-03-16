@@ -211,6 +211,58 @@ MonoBehaviour:
     m_Key: ID_Page2_Tutorial
     m_Metadata:
       m_Items: []
+  - m_Id: 58006041423056896
+    m_Key: ID_Page3_Tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58019611036684288
+    m_Key: ID_Page4_Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58020407233024000
+    m_Key: ID_Hole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58020838537498624
+    m_Key: ID_Enemy_Sphere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58021938401447936
+    m_Key: ID_Fast_Enemy_Sphere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58022983429066752
+    m_Key: ID_Spawner_Sphere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58026567226953728
+    m_Key: ID_Manipulator_Sphere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58027313557213184
+    m_Key: ID_Big_Enemy_Sphere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58027845164273664
+    m_Key: ID_Big_Fast_Enemy_Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58028677318381568
+    m_Key: ID_Big_Manipulator_Enemy_Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58030499244347392
+    m_Key: ID_Page5_Tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58035346777640960
+    m_Key: ID_Page6_Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58036310691614720
+    m_Key: ID_Good_Luck
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
