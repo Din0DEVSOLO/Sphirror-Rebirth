@@ -1292,7 +1292,7 @@ MonoBehaviour:
   m_MovementType: 1
   m_Elasticity: 0.1
   m_Inertia: 1
-  m_DecelerationRate: 0.135
+  m_DecelerationRate: 0.01
   m_ScrollSensitivity: 1
   m_Viewport: {fileID: 164366909}
   m_HorizontalScrollbar: {fileID: 931814507}
@@ -1355,7 +1355,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HorizontalScrollSnap
   scrollRect: {fileID: 397050162}
-  snapSpeed: 8
+  snapSpeed: 5
 --- !u!1 &414589048
 GameObject:
   m_ObjectHideFlags: 0
@@ -2709,8 +2709,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 697164529}
   m_HandleRect: {fileID: 697164528}
   m_Direction: 0
-  m_Value: -0.00000003769929
-  m_Size: 0.14063665
+  m_Value: -0.00000007539858
+  m_Size: 0.13748543
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
