@@ -270,6 +270,10 @@ MonoBehaviour:
     m_Localized: Good Luck!
     m_Metadata:
       m_Items: []
+  - m_Id: 58676574036758528
+    m_Localized: Swipe to scroll
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

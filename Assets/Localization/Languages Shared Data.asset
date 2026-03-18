@@ -263,6 +263,10 @@ MonoBehaviour:
     m_Key: ID_Good_Luck
     m_Metadata:
       m_Items: []
+  - m_Id: 58676574036758528
+    m_Key: ID_Swipe_To_Scroll
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
