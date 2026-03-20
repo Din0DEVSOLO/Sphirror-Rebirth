@@ -15,6 +15,8 @@ public class CartoonControlls : MonoBehaviour
     [SerializeField] GameObject ResumeButton;
     [SerializeField] GameObject MainMenuButton;
     [SerializeField] VideoPlayer videoPlayer;
+    [SerializeField] AudioSource localizedAudioSource;
+
 
     private string FirstStartCartoon = "First Start Cartoon";
 
@@ -83,7 +85,15 @@ public class CartoonControlls : MonoBehaviour
         ResumeButton.SetActive(true);
         PauseButton.SetActive(false);
         videoPlayer.Pause();
+
+        if (localizedAudioSource != null && localizedAudioSource.isPlaying)
+        {
+            localizedAudioSource.Pause();
+        }
+
         Time.timeScale = 0;
+
+
     }
 
     public void Continuepressed()
@@ -91,6 +101,13 @@ public class CartoonControlls : MonoBehaviour
         ResumeButton.SetActive(false);
         PauseButton.SetActive(true);
         videoPlayer.Play();
+
+        if (localizedAudioSource != null)
+        {
+            localizedAudioSource.UnPause(); 
+        }
+
+
         Time.timeScale = 1;
     }
 }
