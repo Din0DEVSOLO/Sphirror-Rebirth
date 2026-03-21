@@ -4705,6 +4705,10 @@ PrefabInstance:
       propertyPath: m_Height
       value: 0.5
       objectReference: {fileID: 0}
+    - target: {fileID: 2097700442370966807, guid: 3087028cadbba654c9a08b62521858e1, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4022092441544959101, guid: 3087028cadbba654c9a08b62521858e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 54.86
@@ -6815,6 +6819,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9724311523c933947b170f59acb298d2, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2300000, guid: 9724311523c933947b170f59acb298d2, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2300000, guid: 9724311523c933947b170f59acb298d2, type: 3}

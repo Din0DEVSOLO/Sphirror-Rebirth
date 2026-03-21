@@ -4670,6 +4670,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 23100459530993704, guid: 80aa7b6ee7c96b04eb9f62384a27fd57, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 23100459530993704, guid: 80aa7b6ee7c96b04eb9f62384a27fd57, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7545,6 +7553,14 @@ PrefabInstance:
     - target: {fileID: 5233518541733515455, guid: 67da79c7427b32d4b83152143121a2e3, type: 3}
       propertyPath: m_Name
       value: Water
+      objectReference: {fileID: 0}
+    - target: {fileID: 5584223677377723127, guid: 67da79c7427b32d4b83152143121a2e3, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5584223677377723127, guid: 67da79c7427b32d4b83152143121a2e3, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11969,6 +11985,14 @@ PrefabInstance:
     - target: {fileID: 6835619610716572540, guid: dbcc23ba85d5dea48bcaa276c66fd917, type: 3}
       propertyPath: m_Name
       value: BronzeCoins
+      objectReference: {fileID: 0}
+    - target: {fileID: 7986287649018101271, guid: dbcc23ba85d5dea48bcaa276c66fd917, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7986287649018101271, guid: dbcc23ba85d5dea48bcaa276c66fd917, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -13750,9 +13750,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: Round pool
       objectReference: {fileID: 0}
+    - target: {fileID: 5949503911874166743, guid: 80c40113de6418243b92ede0968fea71, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5949503911874166743, guid: 80c40113de6418243b92ede0968fea71, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7302518025318976569, guid: 80c40113de6418243b92ede0968fea71, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 8421100631924223822, guid: 80c40113de6418243b92ede0968fea71, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8421100631924223822, guid: 80c40113de6418243b92ede0968fea71, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
