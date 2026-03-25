@@ -10,6 +10,7 @@ public class LastStageControlls : MonoBehaviour
     [SerializeField] AudioClip Button2Clip;
     [SerializeField] GameObject RuleText;
     [SerializeField] GameObject FoundGemsPanel;
+    [SerializeField] GameObject LoadingScreen;
     [SerializeField] Button FinalChallengeButton;
 
     public string Level60Complete;
@@ -24,6 +25,8 @@ public class LastStageControlls : MonoBehaviour
         {
             ButtonSound = gameObject.AddComponent<AudioSource>();
         }
+
+        LoadingScreen.SetActive(false);
     }
 
     private void Awake()
@@ -75,6 +78,6 @@ public class LastStageControlls : MonoBehaviour
 
     public void FinalChallengePressed()
     {
-        SceneManager.LoadScene("Final Challenge");
+        LoadingScreen.SetActive(true);
     }
 }

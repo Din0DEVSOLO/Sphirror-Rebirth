@@ -1145,7 +1145,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 14, z: 1}
+  m_Size: {x: 1, y: 14, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &156219369
 MeshRenderer:
@@ -1884,7 +1884,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 14, z: 1}
+  m_Size: {x: 1, y: 14, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &366061184
 MeshRenderer:
@@ -2910,7 +2910,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 14, z: 1}
+  m_Size: {x: 1, y: 14, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &604835169
 MeshRenderer:
@@ -4550,7 +4550,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 14, z: 1}
+  m_Size: {x: 1, y: 14, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &874990022
 MeshRenderer:
@@ -5893,7 +5893,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 14, z: 1}
+  m_Size: {x: 1, y: 14, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1084434105
 MeshRenderer:
@@ -6922,7 +6922,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 14, z: 1}
+  m_Size: {x: 1, y: 14, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1244889598
 MeshRenderer:
@@ -10559,7 +10559,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 14, z: 1}
+  m_Size: {x: 1, y: 14, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &2101484034
 MeshRenderer:

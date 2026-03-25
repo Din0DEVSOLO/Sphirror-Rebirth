@@ -278,6 +278,10 @@ MonoBehaviour:
     m_Localized: "You Are The \nBest Player!!!"
     m_Metadata:
       m_Items: []
+  - m_Id: 61239087987232768
+    m_Localized: "Please,\n    wait..."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
