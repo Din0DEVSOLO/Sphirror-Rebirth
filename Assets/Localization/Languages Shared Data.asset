@@ -267,6 +267,10 @@ MonoBehaviour:
     m_Key: ID_Swipe_To_Scroll
     m_Metadata:
       m_Items: []
+  - m_Id: 60941155866054656
+    m_Key: ID_You_Are_The_Best_Player
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
