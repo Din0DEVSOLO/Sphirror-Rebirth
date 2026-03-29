@@ -29,12 +29,13 @@ Material:
   - _EMISSION
   - _SURFACE_TYPE_TRANSPARENT
   m_LightmapFlags: 2
-  m_EnableInstancingVariants: 1
+  m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
+  m_CustomRenderQueue: 3000
   stringTagMap: {}
   disabledShaderPasses:
   - MOTIONVECTORS
+  - XRMotionVectors
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -58,7 +59,7 @@ Material:
     - _BUILTIN_QueueOffset: 0
     - _Blend: 0
     - _CastShadows: 1
-    - _Caustic_Strength: 2
+    - _Caustic_Strength: 0.21
     - _Cull: 0
     - _Cutoff: 0
     - _CutoffSpeed: -0.4
@@ -71,11 +72,11 @@ Material:
     - _Frequency: 15
     - _MaxCutoff: 0
     - _MaxDist: 250
-    - _MaxWaveDist: 250
+    - _MaxWaveDist: 350
     - _NormalStrength: 0.1
     - _Normal_Strength: 0.1
     - _Offset: 0.9
-    - _QueueControl: 0
+    - _QueueControl: 1
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _ScreenSpaceReflections: 0
@@ -83,15 +84,15 @@ Material:
     - _SrcBlend: 5
     - _Surface: 1
     - _Tiling: 0.2
-    - _Transparency: 0.95
-    - _UseFoam: 1
+    - _Transparency: 0.301
+    - _UseFoam: 0
     - _Use_Foam: 1
     - _WaveDist: 5
-    - _WaveFrequency: 3
+    - _WaveFrequency: 1
     - _WaveSpeed: 0.1
     - _Wave_Speed: 2
     - _WorkflowMode: 1
-    - _XRMotionVectorsPass: 1
+    - _XRMotionVectorsPass: 0
     - _ZTest: 4
     - _ZWrite: 1
     - _ZWriteControl: 1
