@@ -246,6 +246,10 @@ EditorBuildSettings:
     path: Assets/Scenes/Cartoon/Cartoon.unity
     guid: d970d184ec35964409b079ebf4016d00
   m_configObjects:
+    com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: 9529a56c4bda0ab4a872f9325573f940, type: 2}
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: 0337a33454dbf7b4298041d9d53911b2, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 4ee71ba734cec3f4d872312ba912cf5e, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: bd93a528bd2902649b06e26616470c90, type: 2}
     com.unity.addressableassets: {fileID: 11400000, guid: 697ea974c6f9f124faae13cb5afbea20, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.localization.settings: {fileID: 11400000, guid: 307cf2002a7583a4086156b2db45d52b, type: 2}
