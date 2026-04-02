@@ -1670,8 +1670,9 @@ GameObject:
   m_Component:
   - component: {fileID: 955957173}
   - component: {fileID: 955957172}
-  - component: {fileID: 955957171}
   - component: {fileID: 955957174}
+  - component: {fileID: 955957175}
+  - component: {fileID: 955957171}
   m_Layer: 0
   m_Name: Main Menu Controlls
   m_TagString: Untagged
@@ -1822,6 +1823,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1502fd9a4b047e741a57d54de536d324, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShareButton
+--- !u!114 &955957175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955957170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea73997b2ec24374c95f61950feb32c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocaleManager
 --- !u!1 &956849587
 GameObject:
   m_ObjectHideFlags: 0
