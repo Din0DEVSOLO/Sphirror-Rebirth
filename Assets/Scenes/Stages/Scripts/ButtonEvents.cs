@@ -6,6 +6,7 @@ public class ButtonEvents : MonoBehaviour
 {
     [SerializeField] Image[] stars;
     [SerializeField] Image GemImage;
+    [SerializeField] GameObject LoadingScreen;
     public string Stars;
     public string Gem;
    [HideInInspector] public ScoreManager _scoreManager;
@@ -20,6 +21,7 @@ public class ButtonEvents : MonoBehaviour
     public void LevelPressed()
     {
         SceneManager.LoadScene(SceneName);
+        LoadingScreen.SetActive(true);
     }
 
     void Awake()

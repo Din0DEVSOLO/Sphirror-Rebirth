@@ -8,6 +8,7 @@ public class BonusButtonsEventsInBonusLevelsScene : MonoBehaviour
     public string Gem;
     public Button btn;
     [SerializeField] private string SceneName;
+    [SerializeField] GameObject LoadingScreen;
     public string OpenBonusLevel;
     [SerializeField] Color GemColor;
 
@@ -15,6 +16,7 @@ public class BonusButtonsEventsInBonusLevelsScene : MonoBehaviour
     public void BonusLevelPressed()
     {
         SceneManager.LoadScene(SceneName);
+        LoadingScreen.SetActive(true);
     }
 
 
