@@ -9643,7 +9643,7 @@ GameObject:
   - component: {fileID: 1644014597}
   - component: {fileID: 1644014596}
   m_Layer: 5
-  m_Name: icon
+  m_Name: stars
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9665,8 +9665,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -8645.018, y: 832.2972}
-  m_SizeDelta: {x: 300, y: 300}
+  m_AnchoredPosition: {x: -8600.129, y: 880.92456}
+  m_SizeDelta: {x: 2783.7634, y: 1265.3279}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1644014596
 MonoBehaviour:
@@ -9681,14 +9681,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.12156863}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6db55e99c073aab499070c9b059f4983, type: 3}
+  m_Sprite: {fileID: 21300000, guid: efe6ce32a6a4408489775c70e5d32f11, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10055,7 +10055,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1314818180783753751, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.500061
+      value: -4.500122
       objectReference: {fileID: 0}
     - target: {fileID: 1545029168153182676, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Name
@@ -10307,7 +10307,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2750148626137519007, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.500061
+      value: -4.500122
       objectReference: {fileID: 0}
     - target: {fileID: 2898415990574240394, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Color.b
@@ -11139,7 +11139,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -5.500061
+      value: -5.500122
       objectReference: {fileID: 0}
     - target: {fileID: 8022660355986968076, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Color.b
@@ -13403,7 +13403,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1519f6cf933923744a0ab7c9439f7f09, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b209f9c2b8447324ea291c48005027e5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13882,8 +13882,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 70
-  m_fontSizeBase: 70
+  m_fontSize: 100
+  m_fontSizeBase: 100
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -13951,7 +13951,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -8776.131, y: 1419.0875}
+  m_AnchoredPosition: {x: -8877, y: 1065}
   m_SizeDelta: {x: 200.62482, y: 49.474365}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2135192710
@@ -14293,7 +14293,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1314818180783753751, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.499756
+      value: -4.499634
       objectReference: {fileID: 0}
     - target: {fileID: 1545029168153182676, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Name
@@ -14605,7 +14605,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2750148626137519007, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.499756
+      value: -4.499634
       objectReference: {fileID: 0}
     - target: {fileID: 2898415990574240394, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Color.b
@@ -15479,7 +15479,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -5.499756
+      value: -5.499634
       objectReference: {fileID: 0}
     - target: {fileID: 8022660355986968076, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Color.b
