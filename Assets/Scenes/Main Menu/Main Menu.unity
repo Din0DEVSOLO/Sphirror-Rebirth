@@ -1607,6 +1607,7 @@ GameObject:
   m_Component:
   - component: {fileID: 858735552}
   - component: {fileID: 858735553}
+  - component: {fileID: 858735554}
   m_Layer: 0
   m_Name: UpdateManager
   m_TagString: Untagged
@@ -1644,6 +1645,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlatformUpdateController
   androidUpdateManager: {fileID: 198509745}
   iosUpdateManager: {fileID: 0}
+--- !u!114 &858735554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858735551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe7a9648f372b0a40969442d11754db3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoogleAuth
 --- !u!1001 &897639330
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3147,7 +3160,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -128.60425, y: 85.534}
+  m_AnchoredPosition: {x: -128.60449, y: 85.533936}
   m_SizeDelta: {x: 193.7915, y: 65.9868}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1644731358

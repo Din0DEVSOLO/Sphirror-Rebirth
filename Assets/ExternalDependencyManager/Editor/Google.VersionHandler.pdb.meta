@@ -1,12 +1,11 @@
 fileFormatVersion: 2
-guid: 1c9aac8d9a8a4327ab36da49fd34139a
+guid: ef0c2c4976ca4593860e7d5871a226bf
 labels:
-- gvh_version-1.2.185
-- gvhp_exportpath-ExternalDependencyManager/Editor/Google.VersionHandler.pdb
 - gvh
-timeCreated: 1538009133
-licenseType: Pro
+- gvh_version-1.2.182
+- gvhp_exportpath-ExternalDependencyManager/Editor/Google.VersionHandler.pdb
 DefaultImporter:
+  externalObjects: {}
   userData: 
   assetBundleName: 
   assetBundleVariant: 
