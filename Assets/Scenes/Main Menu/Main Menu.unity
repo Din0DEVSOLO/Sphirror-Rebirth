@@ -1608,8 +1608,9 @@ GameObject:
   - component: {fileID: 858735552}
   - component: {fileID: 858735553}
   - component: {fileID: 858735554}
+  - component: {fileID: 858735555}
   m_Layer: 0
-  m_Name: UpdateManager
+  m_Name: Update and Services Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1657,6 +1658,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe7a9648f372b0a40969442d11754db3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GoogleAuth
+--- !u!114 &858735555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858735551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7cf2e27f3659844ea3874603829ca84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GooglePlayManager
 --- !u!1001 &897639330
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3046,7 +3059,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1208149613}
   m_HandleRect: {fileID: 1208149612}
   m_Direction: 0
-  m_Value: -0.000000097975224
+  m_Value: 0
   m_Size: 0.27531162
   m_NumberOfSteps: 0
   m_OnValueChanged:
