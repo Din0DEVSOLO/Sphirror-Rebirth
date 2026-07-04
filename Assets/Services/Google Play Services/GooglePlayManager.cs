@@ -20,8 +20,7 @@ public class GooglePlayManager : MonoBehaviour
 
     void Start()
     {
-        // Автоматически пытаемся войти при старте игры
-        SignInToGooglePlay();
+     
     }
 
     private void SignInToGooglePlay()
