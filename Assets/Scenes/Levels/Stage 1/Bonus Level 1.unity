@@ -957,50 +957,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 76767228}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &508767516
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 508767518}
-  - component: {fileID: 508767517}
-  m_Layer: 0
-  m_Name: AchivementManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &508767517
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 508767516}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2e22ed61faf9a348b46893db4e8fdef, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AchievementsManager
---- !u!4 &508767518
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 508767516}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1665.156, y: 3234.842, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &539032899 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
@@ -7711,4 +7667,3 @@ SceneRoots:
   - {fileID: 1628241609}
   - {fileID: 1633288415}
   - {fileID: 340859038}
-  - {fileID: 508767518}

@@ -33,15 +33,16 @@ public class AchievementsManager : MonoBehaviour
 
     private void Start()
     {
-        // Сначала ЖЕСТКО проверяем, находимся ли мы в редакторе Unity на ПК
+        // 1. Инициализируем сервисы при старте сцены
 #if UNITY_EDITOR
         Debug.Log("<color=#00FF00><b>[AchievementsManager]</b></color> Запущено в редакторе Unity. Включаем эмулятор.");
         Unlock(GameAchievement.FirstHandshake);
 
-        // И только если это РЕАЛЬНЫЙ билд под Android, запускаем сервисы Google
 #elif UNITY_ANDROID
         Debug.Log("[AchievementsManager] Запущено на Android. Инициализация Google Play Services...");
         PlayGamesPlatform.Activate();
+        
+        // Автоматический вход в аккаунт игрока
         PlayGamesPlatform.Instance.Authenticate(ProcessAuthentication);
 #endif
     }
@@ -53,8 +54,8 @@ public class AchievementsManager : MonoBehaviour
         {
             Debug.Log("[AchievementsManager] Успешный вход в аккаунт Google Play!");
 
-            // 2. ВЫЗОВ АЧИВКИ ПРИ СТАРТЕ (Для теста!)
-            // Как только игрок успешно вошел, сразу пробуем выдать ему ачивку
+            // Как только игрок успешно вошел, сразу выдаем ему ачивку
+            // (После тестов закомментируйте эту строчку, чтобы она не выдавалась на старте)
             Unlock(GameAchievement.FirstHandshake);
         }
         else
@@ -76,25 +77,42 @@ public class AchievementsManager : MonoBehaviour
                   $"\n• Направлено в Google Play ID: <color=#FFA500><b>{id}</b></color>");
 #elif UNITY_ANDROID
         // Этот код выполнится ТОЛЬКО на реальном телефоне
-        if (!Social.localUser.authenticated) return;
-        if (string.IsNullOrEmpty(id)) return;
+        if (!Social.localUser.authenticated)
+        {
+            Debug.LogWarning("[AchievementsManager] Не удалось открыть ачивку: игрок не авторизован.");
+            return;
+        }
 
+        if (string.IsNullOrEmpty(id))
+        {
+            Debug.LogError($"[AchievementsManager] ID для ачивки {achievement} не настроен!");
+            return;
+        }
+
+        // Отправляем запрос на сервера Google
         Social.ReportProgress(id, 100.0f, (bool success) => {
-            if (success) Debug.Log($"[AchievementsManager] Ачивка {achievement} разблокирована.");
+            if (success)
+            {
+                Debug.Log($"[AchievementsManager] Google Play одобрил! Ачивка {achievement} разблокирована.");
+            }
+            else
+            {
+                Debug.LogError($"[AchievementsManager] Сервер отклонил запрос для ачивки {achievement}");
+            }
         });
 #endif
     }
-
 
     // Метод, который связывает enum с реальным ID из Google Play Console
     private string GetGooglePlayID(GameAchievement achievement)
     {
         switch (achievement)
         {
-            // Берем ID напрямую из сгенерированного плагином класса констант
+            // Здесь автоматически подставляется ID из сгенерированного плагином класса констант
             case GameAchievement.FirstHandshake: return GPGSIds.achievement_first_handshake;
             default: return string.Empty;
         }
     }
 
+  
 }
