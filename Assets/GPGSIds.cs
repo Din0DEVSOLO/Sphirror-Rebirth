@@ -24,6 +24,8 @@
 
 public static class GPGSIds
 {
+        public const string achievement_meow = "CgkIrfGct_QWEAIQAg"; // <GPGSID>
+        public const string achievement_its_a_rainy_day = "CgkIrfGct_QWEAIQAw"; // <GPGSID>
         public const string achievement_first_handshake = "CgkIrfGct_QWEAIQAQ"; // <GPGSID>
 
 }

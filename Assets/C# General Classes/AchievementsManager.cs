@@ -14,7 +14,9 @@ public class AchievementsManager : MonoBehaviour
     // Перечисление всех достижений в игре
     public enum GameAchievement
     {
-        FirstHandshake // Наша первая ачивка (рукопожатие)
+        FirstHandshake,   // Первая ачивка (рукопожатие)
+        IconAchCat,       // Добавлено: ачивка с котиком (обычная)
+        IconAchRainyDay   // Добавлено: ачивка "Дождливый день" (обычная)
     }
 
     private void Awake()
@@ -35,9 +37,6 @@ public class AchievementsManager : MonoBehaviour
     {
 #if UNITY_EDITOR
         Debug.Log("<color=#00FF00><b>[AchievementsManager]</b></color> Запущено в редакторе Unity. Включаем эмулятор.");
-        // СТЕРПИТЕ ИЛИ ЗАКОММЕНТИРУЙТЕ СТРОКУ НИЖЕ:
-        // Unlock(GameAchievement.FirstHandshake); 
-
 #elif UNITY_ANDROID
         Debug.Log("[AchievementsManager] Запущено на Android. Инициализация Google Play Services...");
         PlayGamesPlatform.Activate();
@@ -45,23 +44,18 @@ public class AchievementsManager : MonoBehaviour
 #endif
     }
 
-
 #if UNITY_ANDROID
     private void ProcessAuthentication(SignInStatus status)
     {
         if (status == SignInStatus.Success)
         {
             Debug.Log("[AchievementsManager] Успешный вход в аккаунт Google Play!");
-
-            // ЗАКОММЕНТИРУЙТЕ СТРОКУ НИЖЕ:
-            // Unlock(GameAchievement.FirstHandshake);
         }
         else
         {
             Debug.LogWarning($"[AchievementsManager] Ошибка авторизации. Статус: {status}");
         }
     }
-
 #endif
 
     // Единый метод для разблокировки достижений
@@ -107,11 +101,19 @@ public class AchievementsManager : MonoBehaviour
     {
         switch (achievement)
         {
-            // Здесь автоматически подставляется ID из сгенерированного плагином класса констант
-            case GameAchievement.FirstHandshake: return GPGSIds.achievement_first_handshake;
-            default: return string.Empty;
+            case GameAchievement.FirstHandshake:
+                return GPGSIds.achievement_first_handshake;
+
+            case GameAchievement.IconAchCat:
+                // Сюда автоматически подставится сгенерированный ID после настройки в консоли.
+                // Внимание: если плагин назовет константу иначе, просто подправьте имя после точки.
+                return GPGSIds.achievement_meow;
+
+            case GameAchievement.IconAchRainyDay:
+                return GPGSIds.achievement_its_a_rainy_day;
+
+            default:
+                return string.Empty;
         }
     }
-
-  
 }

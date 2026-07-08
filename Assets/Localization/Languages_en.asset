@@ -286,6 +286,10 @@ MonoBehaviour:
     m_Localized: "Checking \n    Updates..."
     m_Metadata:
       m_Items: []
+  - m_Id: 99250841836916736
+    m_Localized: "Profile error, \nplease wait...."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
