@@ -80,7 +80,7 @@ public class TouchingSpheres : MonoBehaviour
                 col.enabled = false;
         }
 
-        for (int i = 0; i <= SpheresVFX.Length; i++)
+        for (int i = 0; i < SpheresVFX.Length; i++)
         {
             SpheresVFX[i].SetActive(true);
             hasCollided = true;

@@ -33,19 +33,18 @@ public class AchievementsManager : MonoBehaviour
 
     private void Start()
     {
-        // 1. Инициализируем сервисы при старте сцены
 #if UNITY_EDITOR
         Debug.Log("<color=#00FF00><b>[AchievementsManager]</b></color> Запущено в редакторе Unity. Включаем эмулятор.");
-        Unlock(GameAchievement.FirstHandshake);
+        // СТЕРПИТЕ ИЛИ ЗАКОММЕНТИРУЙТЕ СТРОКУ НИЖЕ:
+        // Unlock(GameAchievement.FirstHandshake); 
 
 #elif UNITY_ANDROID
         Debug.Log("[AchievementsManager] Запущено на Android. Инициализация Google Play Services...");
         PlayGamesPlatform.Activate();
-        
-        // Автоматический вход в аккаунт игрока
         PlayGamesPlatform.Instance.Authenticate(ProcessAuthentication);
 #endif
     }
+
 
 #if UNITY_ANDROID
     private void ProcessAuthentication(SignInStatus status)
@@ -54,15 +53,15 @@ public class AchievementsManager : MonoBehaviour
         {
             Debug.Log("[AchievementsManager] Успешный вход в аккаунт Google Play!");
 
-            // Как только игрок успешно вошел, сразу выдаем ему ачивку
-            // (После тестов закомментируйте эту строчку, чтобы она не выдавалась на старте)
-            Unlock(GameAchievement.FirstHandshake);
+            // ЗАКОММЕНТИРУЙТЕ СТРОКУ НИЖЕ:
+            // Unlock(GameAchievement.FirstHandshake);
         }
         else
         {
             Debug.LogWarning($"[AchievementsManager] Ошибка авторизации. Статус: {status}");
         }
     }
+
 #endif
 
     // Единый метод для разблокировки достижений

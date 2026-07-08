@@ -7430,7 +7430,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5018548914806059587, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3984598212955635020}
   m_SourcePrefab: {fileID: 100100000, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
 --- !u!114 &100213179170472523 stripped
 MonoBehaviour:
@@ -7464,6 +7467,18 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5018548914806059587, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
   m_PrefabInstance: {fileID: 100213179170472522}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3984598212955635020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3984598212955635014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ee447f07846710468cf4c08c5e27b4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementFinishTrigger
 --- !u!1001 &4121766933197984646
 PrefabInstance:
   m_ObjectHideFlags: 0
