@@ -3,7 +3,6 @@ using UnityEngine;
 // Подключаем библиотеки Google Play только для Android-сборки
 #if UNITY_ANDROID
 using GooglePlayGames;
-using GooglePlayGames.BasicApi;
 #endif
 
 public class AchievementsManager : MonoBehaviour
@@ -11,12 +10,12 @@ public class AchievementsManager : MonoBehaviour
     // Синглтон для быстрого доступа из любой точки игры
     public static AchievementsManager Instance { get; private set; }
 
-    // Перечисление всех достижений в игре
+    // Перечисление всех достижений в игре (наша база данных)
     public enum GameAchievement
     {
         FirstHandshake,   // Первая ачивка (рукопожатие)
-        IconAchCat,       // Добавлено: ачивка с котиком (обычная)
-        IconAchRainyDay   // Добавлено: ачивка "Дождливый день" (обычная)
+        IconAchCat,       // Ачивка с котиком (meow)
+        IconAchRainyDay   // Ачивка "Дождливый день" (its_a_rainy_day)
     }
 
     private void Awake()
@@ -38,27 +37,12 @@ public class AchievementsManager : MonoBehaviour
 #if UNITY_EDITOR
         Debug.Log("<color=#00FF00><b>[AchievementsManager]</b></color> Запущено в редакторе Unity. Включаем эмулятор.");
 #elif UNITY_ANDROID
-        Debug.Log("[AchievementsManager] Запущено на Android. Инициализация Google Play Services...");
-        PlayGamesPlatform.Activate();
-        PlayGamesPlatform.Instance.Authenticate(ProcessAuthentication);
+        Debug.Log("[AchievementsManager] Запущено на Android. Активация Google Play Services...");
+        PlayGamesPlatform.Activate(); // Просто активируем платформу. Вход выполнит GooglePlayManager
 #endif
     }
 
-#if UNITY_ANDROID
-    private void ProcessAuthentication(SignInStatus status)
-    {
-        if (status == SignInStatus.Success)
-        {
-            Debug.Log("[AchievementsManager] Успешный вход в аккаунт Google Play!");
-        }
-        else
-        {
-            Debug.LogWarning($"[AchievementsManager] Ошибка авторизации. Статус: {status}");
-        }
-    }
-#endif
-
-    // Единый метод для разблокировки достижений
+    // Единый метод для разблокировки достижений через внешние триггеры
     public void Unlock(GameAchievement achievement)
     {
         string id = GetGooglePlayID(achievement);
@@ -70,9 +54,10 @@ public class AchievementsManager : MonoBehaviour
                   $"\n• Направлено в Google Play ID: <color=#FFA500><b>{id}</b></color>");
 #elif UNITY_ANDROID
         // Этот код выполнится ТОЛЬКО на реальном телефоне
-        if (!Social.localUser.authenticated)
+        // ИСПРАВЛЕНО: Более надежная проверка статуса авторизации для v11+
+        if (!PlayGamesPlatform.Instance.IsAuthenticated())
         {
-            Debug.LogWarning("[AchievementsManager] Не удалось открыть ачивку: игрок не авторизован.");
+            Debug.LogWarning("[AchievementsManager] Не удалось открыть ачивку: игрок не авторизован в Google Play.");
             return;
         }
 
@@ -105,8 +90,6 @@ public class AchievementsManager : MonoBehaviour
                 return GPGSIds.achievement_first_handshake;
 
             case GameAchievement.IconAchCat:
-                // Сюда автоматически подставится сгенерированный ID после настройки в консоли.
-                // Внимание: если плагин назовет константу иначе, просто подправьте имя после точки.
                 return GPGSIds.achievement_meow;
 
             case GameAchievement.IconAchRainyDay:
