@@ -25,10 +25,14 @@
 public static class GPGSIds
 {
         public const string achievement_wrong_person = "CgkIrfGct_QWEAIQBQ"; // <GPGSID>
-        public const string achievement_watch_your_step = "CgkIrfGct_QWEAIQBA"; // <GPGSID>
-        public const string achievement_meow = "CgkIrfGct_QWEAIQAg"; // <GPGSID>
-        public const string achievement_its_a_rainy_day = "CgkIrfGct_QWEAIQAw"; // <GPGSID>
         public const string achievement_first_handshake = "CgkIrfGct_QWEAIQAQ"; // <GPGSID>
+        public const string achievement_meow = "CgkIrfGct_QWEAIQAg"; // <GPGSID>
+        public const string achievement_watch_your_step = "CgkIrfGct_QWEAIQBA"; // <GPGSID>
+        public const string achievement_key = "CgkIrfGct_QWEAIQBg"; // <GPGSID>
+        public const string achievement_its_a_rainy_day = "CgkIrfGct_QWEAIQAw"; // <GPGSID>
+        public const string achievement_portal = "CgkIrfGct_QWEAIQBw"; // <GPGSID>
+        public const string achievement_the_end = "CgkIrfGct_QWEAIQCQ"; // <GPGSID>
+        public const string achievement_the_cards_are_shaken = "CgkIrfGct_QWEAIQCA"; // <GPGSID>
 
 }
 

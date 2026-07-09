@@ -12,7 +12,9 @@ public class KeyWallDestroyer : MonoBehaviour
     [SerializeField] GameObject Key;
     [SerializeField] GameObject Wall;
     [SerializeField] GameObject Effect;
-    [SerializeField] Collider collider;
+
+    // ИСПРАВЛЕНО ДЛЯ UNITY 6: переименовано с collider на keyCollider, чтобы не ломать компиляцию
+    [SerializeField] Collider keyCollider;
 
     private void Start()
     {
@@ -23,19 +25,50 @@ public class KeyWallDestroyer : MonoBehaviour
         }
     }
 
-    private void OnTriggerEnter(Collider collider)
+    private void OnTriggerEnter(Collider other) // ИСПРАВЛЕНО: имя параметра изменено на other
     {
+        // ====================================================================
+        // НАЧАЛО БЛОКА АЧИВКИ С КЛЮЧОМ:
+        Debug.Log("[KeyWallDestroyer] Игрок подобрал ключ! Проверяем ачивку...");
+
+        if (PlayerPrefs.GetInt("KeyAchievementUnlocked", 0) == 0)
+        {
+            if (AchievementsManager.Instance != null)
+            {
+                // Вызываем разблокировку ачивки с Ключом из нашего свежего enum
+                AchievementsManager.Instance.Unlock(AchievementsManager.GameAchievement.IconKey);
+
+                // Сохраняем флаг в PlayerPrefs, чтобы не дублировать вызовы
+                PlayerPrefs.SetInt("KeyAchievementUnlocked", 1);
+                PlayerPrefs.Save();
+            }
+            else
+            {
+                Debug.LogError("[KeyWallDestroyer] AchievementsManager не найден на сцене!");
+            }
+        }
+        // КОНЕЦ БЛОКА АЧИВКИ
+        // ====================================================================
+
+        // После выдачи ачивки запускаем основной процесс уничтожения стены
         StartCoroutine(PlayOnDestroy());
     }
 
     private IEnumerator PlayOnDestroy()
     {
-        Destroy(collider);
+        // Уничтожаем коллайдер ключа, чтобы исключить повторные срабатывания триггера
+        if (keyCollider != null) Destroy(keyCollider);
+
         Effect.SetActive(true);
-        GetComponent<AudioSource>().PlayOneShot(clip);
-        yield return new WaitForSeconds(clip.length);
-        gameObject.GetComponent<AudioSource>().clip = clip;
-        gameObject.GetComponent<AudioSource>().Play();
+
+        if (source != null && clip != null)
+        {
+            source.PlayOneShot(clip);
+            yield return new WaitForSeconds(clip.length);
+            source.clip = clip;
+            source.Play();
+        }
+
         Destroy(gameObject);
         Destroy(Wall);
     }
@@ -47,7 +80,5 @@ public class KeyWallDestroyer : MonoBehaviour
         else if (transform.position == target && target.y == 0.1f)
             target.y = 1.39f;
         transform.Rotate(Vector3.up * tilt);
-
     }
-
 }

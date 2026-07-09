@@ -17,7 +17,11 @@ public class AchievementsManager : MonoBehaviour
         IconAchCat,       // Ачивка с котиком (meow)
         IconAchRainyDay,   // Ачивка "Дождливый день" (its_a_rainy_day)
         IconAchWatchYourStep,
-        IconWrongPerson
+        IconWrongPerson,
+        IconKey,
+        IconPortal,
+        IconTheCardsAreShaken,
+        IconTheEnd,
     }
 
     private void Awake()
@@ -102,6 +106,18 @@ public class AchievementsManager : MonoBehaviour
 
             case GameAchievement.IconWrongPerson:
                 return GPGSIds.achievement_wrong_person;
+
+            case GameAchievement.IconKey:
+                return GPGSIds.achievement_key;
+
+            case GameAchievement.IconPortal:
+                return GPGSIds.achievement_portal;
+
+            case GameAchievement.IconTheCardsAreShaken:
+                return GPGSIds.achievement_the_cards_are_shaken;
+
+            case GameAchievement.IconTheEnd:
+                return GPGSIds.achievement_the_end;
 
             default:
                 return string.Empty;

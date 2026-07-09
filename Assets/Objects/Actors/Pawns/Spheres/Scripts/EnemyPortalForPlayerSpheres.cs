@@ -34,6 +34,30 @@ public class EnemyPortalForPlayerSpheres : MonoBehaviour
                     InvertSoundSource.clip = EnemyTeleport;
                     InvertSoundSource.Play();
 
+                    // ====================================================================
+                    // НАЧАЛО БЛОКА АЧИВКИ (Вражеский портал перемешал сферы):
+                    Debug.Log("[EnemyPortal] Сфера влетела в ловушку! Проверяем ачивку...");
+
+                    // Проверяем, разблокирована ли ачивка с перемешиванием карт ранее
+                    if (PlayerPrefs.GetInt("TheCardsAreShakenUnlocked", 0) == 0)
+                    {
+                        if (AchievementsManager.Instance != null)
+                        {
+                            // Вызываем разблокировку ачивки из нашего enum
+                            AchievementsManager.Instance.Unlock(AchievementsManager.GameAchievement.IconTheCardsAreShaken);
+
+                            // Сохраняем флаг, чтобы исключить повторные вызовы
+                            PlayerPrefs.SetInt("TheCardsAreShakenUnlocked", 1);
+                            PlayerPrefs.Save();
+                        }
+                        else
+                        {
+                            Debug.LogError("[EnemyPortal] AchievementsManager не найден на сцене!");
+                        }
+                    }
+                    // КОНЕЦ БЛОКА АЧИВКИ
+                    // ====================================================================
+
                     // Телепортируем обе сферы
                     TeleportWithController(SphereOne, tp.DestinationOne.position);
                     TeleportWithController(SphereTwo, tp.DestinationTwo.position);
