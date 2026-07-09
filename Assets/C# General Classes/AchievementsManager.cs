@@ -15,7 +15,9 @@ public class AchievementsManager : MonoBehaviour
     {
         FirstHandshake,   // Первая ачивка (рукопожатие)
         IconAchCat,       // Ачивка с котиком (meow)
-        IconAchRainyDay   // Ачивка "Дождливый день" (its_a_rainy_day)
+        IconAchRainyDay,   // Ачивка "Дождливый день" (its_a_rainy_day)
+        IconAchWatchYourStep,
+        IconWrongPerson
     }
 
     private void Awake()
@@ -94,6 +96,12 @@ public class AchievementsManager : MonoBehaviour
 
             case GameAchievement.IconAchRainyDay:
                 return GPGSIds.achievement_its_a_rainy_day;
+
+            case GameAchievement.IconAchWatchYourStep:
+                return GPGSIds.achievement_watch_your_step;
+
+            case GameAchievement.IconWrongPerson:
+                return GPGSIds.achievement_wrong_person;
 
             default:
                 return string.Empty;
