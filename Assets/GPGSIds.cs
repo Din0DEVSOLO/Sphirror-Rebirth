@@ -24,19 +24,35 @@
 
 public static class GPGSIds
 {
-        public const string achievement_first_handshake = "CgkIrfGct_QWEAIQAQ"; // <GPGSID>
         public const string achievement_so_far_so_good = "CgkIrfGct_QWEAIQCw"; // <GPGSID>
-        public const string achievement_purposeful = "CgkIrfGct_QWEAIQDQ"; // <GPGSID>
-        public const string achievement_the_cards_are_shaken = "CgkIrfGct_QWEAIQCA"; // <GPGSID>
-        public const string achievement_next_more = "CgkIrfGct_QWEAIQCg"; // <GPGSID>
+        public const string achievement_epilogue = "CgkIrfGct_QWEAIQFQ"; // <GPGSID>
+        public const string achievement_flower = "CgkIrfGct_QWEAIQEg"; // <GPGSID>
         public const string achievement_watch_your_step = "CgkIrfGct_QWEAIQBA"; // <GPGSID>
-        public const string achievement_its_a_rainy_day = "CgkIrfGct_QWEAIQAw"; // <GPGSID>
+        public const string achievement_knock_knock = "CgkIrfGct_QWEAIQHA"; // <GPGSID>
+        public const string achievement_first_handshake = "CgkIrfGct_QWEAIQAQ"; // <GPGSID>
+        public const string achievement_brrr = "CgkIrfGct_QWEAIQEA"; // <GPGSID>
+        public const string achievement_jeweler = "CgkIrfGct_QWEAIQGw"; // <GPGSID>
+        public const string achievement_world_record = "CgkIrfGct_QWEAIQHQ"; // <GPGSID>
         public const string achievement_key = "CgkIrfGct_QWEAIQBg"; // <GPGSID>
-        public const string achievement_wrong_person = "CgkIrfGct_QWEAIQBQ"; // <GPGSID>
-        public const string achievement_portal = "CgkIrfGct_QWEAIQBw"; // <GPGSID>
-        public const string achievement_the_end = "CgkIrfGct_QWEAIQCQ"; // <GPGSID>
+        public const string achievement_dead_valley = "CgkIrfGct_QWEAIQGA"; // <GPGSID>
+        public const string achievement_she_doesnt_let_go = "CgkIrfGct_QWEAIQFw"; // <GPGSID>
+        public const string achievement_crowbar = "CgkIrfGct_QWEAIQEQ"; // <GPGSID>
         public const string achievement_fifty_fifty = "CgkIrfGct_QWEAIQDA"; // <GPGSID>
+        public const string achievement_the_cards_are_shaken = "CgkIrfGct_QWEAIQCA"; // <GPGSID>
+        public const string achievement_astrologer = "CgkIrfGct_QWEAIQGQ"; // <GPGSID>
+        public const string achievement_wrong_person = "CgkIrfGct_QWEAIQBQ"; // <GPGSID>
+        public const string achievement_next_more = "CgkIrfGct_QWEAIQCg"; // <GPGSID>
+        public const string achievement_purposeful = "CgkIrfGct_QWEAIQDQ"; // <GPGSID>
+        public const string achievement_the_end = "CgkIrfGct_QWEAIQCQ"; // <GPGSID>
+        public const string achievement_its_a_rainy_day = "CgkIrfGct_QWEAIQAw"; // <GPGSID>
+        public const string achievement_beowulf = "CgkIrfGct_QWEAIQDg"; // <GPGSID>
+        public const string achievement_binary_land = "CgkIrfGct_QWEAIQDw"; // <GPGSID>
         public const string achievement_meow = "CgkIrfGct_QWEAIQAg"; // <GPGSID>
+        public const string achievement_glory = "CgkIrfGct_QWEAIQEw"; // <GPGSID>
+        public const string achievement_so_close = "CgkIrfGct_QWEAIQFg"; // <GPGSID>
+        public const string achievement_heaven = "CgkIrfGct_QWEAIQFA"; // <GPGSID>
+        public const string achievement_sphirror = "CgkIrfGct_QWEAIQGg"; // <GPGSID>
+        public const string achievement_portal = "CgkIrfGct_QWEAIQBw"; // <GPGSID>
 
 }
 

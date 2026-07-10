@@ -34,12 +34,13 @@ public class AchievementsManager : MonoBehaviour
         IconFlower,
         IconGlory,
         IconHeaven,
-        IconSoClose,  ///
+        IconSoClose,  
         IconStalker,
         IconTree,
         IconStar,
         IconSphirror,
         IconGems,
+        IconKnockKnock,
         IconWorldRecord
     }
 
