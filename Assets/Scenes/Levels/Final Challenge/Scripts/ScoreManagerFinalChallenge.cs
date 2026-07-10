@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
+using TMP_Text = TMPro.TMP_Text;
 using System;
 
 public class ScoreManagerFinalChallenge : MonoBehaviour
@@ -34,6 +34,9 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
     public static int TargetStarBronze;
     public static int scoreTarget0;
 
+    // Флаг для предотвращения повторного вызова ачивки каждый кадр
+    private bool isWorldRecordUnlocked = false;
+
     void Start()
     {
         scoreAmount = 0;
@@ -55,6 +58,23 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
             Score.text = "" + scoreAmount;
         }
 
+        // ПРОВЕРКА НА МИРОВОЙ РЕКОРД (2000 очков)
+        if (scoreAmount >= 2000 && !isWorldRecordUnlocked)
+        {
+            isWorldRecordUnlocked = true;
+
+            Debug.Log("[ScoreManagerFinalChallenge] Игрок набрал 2000 очков! Отправляем запрос на ачивку: IconWorldRecord");
+
+            if (AchievementsManager.Instance != null)
+            {
+                AchievementsManager.Instance.Unlock(AchievementsManager.GameAchievement.IconWorldRecord);
+            }
+            else
+            {
+                Debug.LogError("[ScoreManagerFinalChallenge] Ошибка! AchievementsManager не найден. Убедитесь, что объект с ним создан при старте игры.");
+            }
+        }
+
         if (scoreAmount >= TargetStarBronze)
         {
             star[0].color = new Color(star[0].color.r, star[0].color.g, star[0].color.b, 255);
@@ -64,7 +84,6 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
         {
             star[0].color = new Color(star[0].color.r, star[0].color.g, star[0].color.b, 255);
             star[1].color = new Color(star[1].color.r, star[1].color.g, star[1].color.b, 255);
-
         }
 
         if (scoreAmount >= TargetStarGold && scoreAmount != TargetStarPlatinum && scoreAmount != TargetStarGreen && scoreAmount != TargetStarRed && scoreAmount != TargetStarPink && scoreAmount != TargetStarOcean)
@@ -115,8 +134,7 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
             {
                 Groups[i].SetActive(false);
             }
-            
-            
+
             BonusGroup.SetActive(true);
             Destroy(LevelMusic);
             Destroy(Timer);
@@ -133,6 +151,6 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
             star[5].color = new Color(star[5].color.r, star[5].color.g, star[5].color.b, 255);
             star[6].color = new Color(star[6].color.r, star[6].color.g, star[6].color.b, 255);
             star[7].color = new Color(star[7].color.r, star[7].color.g, star[7].color.b, 255);
-        }      
+        }
     }
 }

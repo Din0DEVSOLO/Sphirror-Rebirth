@@ -13158,6 +13158,111 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7538102155551919194, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
   m_PrefabInstance: {fileID: 3990501670580969411}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1896841888
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1896841890}
+  - component: {fileID: 1896841889}
+  m_Layer: 0
+  m_Name: All Stars Levels Achievement Tracker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1896841889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1896841888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 404ab57b9b3bd48428efc79c3d02cc5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AllStarsLevelsAchievementTracker
+  allLevelButtons:
+  - {fileID: 3990501670580969413}
+  - {fileID: 697543921}
+  - {fileID: 114429817}
+  - {fileID: 3990501670580969420}
+  - {fileID: 566031023}
+  - {fileID: 166547147}
+  - {fileID: 1285531327}
+  - {fileID: 1717680604}
+  - {fileID: 202947692}
+  - {fileID: 1481763325}
+  - {fileID: 259712583}
+  - {fileID: 364474541}
+  - {fileID: 682647073}
+  - {fileID: 1833720558}
+  - {fileID: 1949447835}
+  - {fileID: 2046122157}
+  - {fileID: 189408754}
+  - {fileID: 1133748886}
+  - {fileID: 811053987}
+  - {fileID: 2122418567}
+  - {fileID: 1650806424}
+  - {fileID: 1844693135}
+  - {fileID: 2033640921}
+  - {fileID: 627516400}
+  - {fileID: 1737145266}
+  - {fileID: 1549296849}
+  - {fileID: 778255773}
+  - {fileID: 44168541}
+  - {fileID: 351618885}
+  - {fileID: 2141302021}
+  - {fileID: 1977296546}
+  - {fileID: 945148660}
+  - {fileID: 778615550}
+  - {fileID: 1931423225}
+  - {fileID: 1808060652}
+  - {fileID: 1281056273}
+  - {fileID: 258971192}
+  - {fileID: 1084620715}
+  - {fileID: 1045921756}
+  - {fileID: 871768396}
+  - {fileID: 1234957301}
+  - {fileID: 1934736310}
+  - {fileID: 1821123610}
+  - {fileID: 1978789078}
+  - {fileID: 470081167}
+  - {fileID: 847624429}
+  - {fileID: 141697744}
+  - {fileID: 1375145332}
+  - {fileID: 206588941}
+  - {fileID: 261371757}
+  - {fileID: 1929229067}
+  - {fileID: 1304358517}
+  - {fileID: 1649897843}
+  - {fileID: 701427309}
+  - {fileID: 577507463}
+  - {fileID: 1605242121}
+  - {fileID: 1188143231}
+  - {fileID: 951477220}
+  - {fileID: 852047479}
+  - {fileID: 1358281042}
+--- !u!4 &1896841890
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1896841888}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 69.70203, y: -0, z: -2.79131}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1927832101 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7484150965084910200, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
@@ -15856,3 +15961,4 @@ SceneRoots:
   - {fileID: 1630773862}
   - {fileID: 1298385459}
   - {fileID: 41340270}
+  - {fileID: 1896841890}

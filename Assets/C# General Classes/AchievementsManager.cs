@@ -26,22 +26,22 @@ public class AchievementsManager : MonoBehaviour
         IconTwentyFour,
         IconThirtySix,
         IconFourtyEight,
-        IconBeowulf,
-        IconBinaryLand,
-        IconBrrr,
-        IconCrowbar,
+        IconBeowulf, 
+        IconBinaryLand,  
+        IconBrrr,     
+        IconCrowbar,   
         IconFilm,     
-        IconFlower,
-        IconGlory,
-        IconHeaven,
-        IconSoClose,  
-        IconStalker,
-        IconTree,
-        IconStar,
-        IconSphirror,
-        IconGems,
-        IconKnockKnock,
-        IconWorldRecord
+        IconFlower,   
+        IconGlory,     
+        IconHeaven,     
+        IconSoClose,     
+        IconStalker,     
+        IconTree,         
+        IconStar,         
+        IconSphirror,      
+        IconGems,           
+        IconKnockKnock,      
+        IconWorldRecord       
     }
 
     private void Awake()
@@ -150,6 +150,54 @@ public class AchievementsManager : MonoBehaviour
 
             case GameAchievement.IconFourtyEight:
                 return GPGSIds.achievement_purposeful;
+
+            case GameAchievement.IconBeowulf:
+                return GPGSIds.achievement_beowulf;
+
+            case GameAchievement.IconBinaryLand:
+                return GPGSIds.achievement_binary_land;
+
+            case GameAchievement.IconBrrr:
+                return GPGSIds.achievement_brrr;
+
+            case GameAchievement.IconCrowbar:
+                return GPGSIds.achievement_crowbar;
+
+            case GameAchievement.IconFilm:
+                return GPGSIds.achievement_epilogue;
+
+            case GameAchievement.IconFlower:
+                return GPGSIds.achievement_flower;
+
+            case GameAchievement.IconGlory:
+                return GPGSIds.achievement_glory;
+
+            case GameAchievement.IconHeaven:
+                return GPGSIds.achievement_heaven;
+
+            case GameAchievement.IconSoClose:
+                return GPGSIds.achievement_so_close;
+
+            case GameAchievement.IconStalker:
+                return GPGSIds.achievement_she_doesnt_let_go;
+
+            case GameAchievement.IconTree:
+                return GPGSIds.achievement_dead_valley;
+
+            case GameAchievement.IconStar:
+                return GPGSIds.achievement_astrologer;
+
+            case GameAchievement.IconSphirror:
+                return GPGSIds.achievement_sphirror;
+
+            case GameAchievement.IconGems:
+                return GPGSIds.achievement_jeweler;
+
+            case GameAchievement.IconKnockKnock:
+                return GPGSIds.achievement_knock_knock;
+
+            case GameAchievement.IconWorldRecord:
+                return GPGSIds.achievement_world_record;
 
             default:
                 return string.Empty;
