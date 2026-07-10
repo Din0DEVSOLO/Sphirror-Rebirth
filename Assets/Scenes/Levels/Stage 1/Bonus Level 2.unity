@@ -864,6 +864,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 1591414225}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &147529908
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 147529910}
+  - component: {fileID: 147529909}
+  m_Layer: 0
+  m_Name: SceneAchievements
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &147529909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 147529908}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 109b74872762b0a49aefb18ba3032d43, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneStartAchievementTrigger
+  achievementToUnlock: 18
+--- !u!4 &147529910
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 147529908}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -25.90971, y: -0, z: 2.1495}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &151058139 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
@@ -8969,3 +9014,4 @@ SceneRoots:
   - {fileID: 1479291071}
   - {fileID: 1628241609}
   - {fileID: 1633288415}
+  - {fileID: 147529910}

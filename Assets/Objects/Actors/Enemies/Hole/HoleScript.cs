@@ -4,12 +4,10 @@ using System.Collections;
 
 public class HoleScript : MonoBehaviour
 {
-    [SerializeField] AudioClip clip;
-
-    private AudioSource HoleSound;
-
+    [SerializeField] private AudioClip clip;
     [SerializeField] private string SceneName;
 
+    private AudioSource HoleSound;
 
     private void Start()
     {
@@ -20,16 +18,40 @@ public class HoleScript : MonoBehaviour
         }
     }
 
-        IEnumerator OnTriggerEnter(Collider sphere)
+    private void OnTriggerEnter(Collider sphere)
+    {
+        if (sphere.CompareTag("Blue Sphere") || sphere.CompareTag("Red Sphere"))
         {
-            if (sphere.CompareTag("Blue Sphere") || sphere.CompareTag("Red Sphere"))
+            // Выводим лог о том, что сфера упала в яму
+            Debug.Log($"[HoleScript] Объект '{sphere.name}' попал в яму. Отправляем запрос на ачивку: IconAchWatchYourStep");
+
+            // Триггерим достижение "Смотри под ноги" через наш синглтон
+            if (AchievementsManager.Instance != null)
             {
-                Destroy(sphere.gameObject); // удаляет объект, вошедший в триггер
-                HoleSound.clip = clip;
-                HoleSound.Play();
-                yield return new WaitForSeconds(1);
-                SceneManager.LoadScene(SceneName);
+                AchievementsManager.Instance.Unlock(AchievementsManager.GameAchievement.IconAchWatchYourStep);
             }
+            else
+            {
+                Debug.LogError("[HoleScript] Ошибка! AchievementsManager не найден. Убедитесь, что объект с ним создан при старте игры.");
+            }
+
+            // Уничтожаем сферу, попавшую в яму
+            Destroy(sphere.gameObject);
+
+            // Запускаем звук и перезагрузку сцены с задержкой
+            StartCoroutine(LoadSceneRoutine());
         }
     }
 
+    private IEnumerator LoadSceneRoutine()
+    {
+        HoleSound.clip = clip;
+        HoleSound.Play();
+
+        // Ждем 1 секунду, пока проиграется звук
+        yield return new WaitForSeconds(1f);
+
+        // Загружаем сцену
+        SceneManager.LoadScene(SceneName);
+    }
+}

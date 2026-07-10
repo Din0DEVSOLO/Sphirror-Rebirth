@@ -110,7 +110,7 @@ MonoBehaviour:
   Key: {fileID: 6518169551663921330}
   Wall: {fileID: 0}
   Effect: {fileID: 0}
-  collider: {fileID: 7282548817351761739}
+  keyCollider: {fileID: 7282548817351761739}
 --- !u!135 &7282548817351761739
 SphereCollider:
   m_ObjectHideFlags: 0

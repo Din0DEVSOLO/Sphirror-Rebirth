@@ -18,7 +18,6 @@ public class LastStageControlls : MonoBehaviour
 
     private void Start()
     {
-
         // Получаем компонент AudioSource из текущего объекта или создаем новый, если его нет
         ButtonSound = GetComponent<AudioSource>();
         if (ButtonSound == null)
@@ -47,6 +46,23 @@ public class LastStageControlls : MonoBehaviour
             FoundGemsPanel.SetActive(!allGemsFound);
             RuleText.SetActive(!allGemsFound);
             FinalChallengeButton.interactable = allGemsFound;
+
+            // ЕСЛИ ВСЕ ГЕМЫ НАЙДЕНЫ — ТРИГГЕРИМ АЧИВКУ
+            if (allGemsFound)
+            {
+                // ИСПРАВЛЕНО: Лог приведен к точному стандарту HoleScript
+                Debug.Log("[LastStageControlls] Все гемы собраны и 60 уровень пройден! Отправляем запрос на ачивку: IconGems");
+
+                if (AchievementsManager.Instance != null)
+                {
+                    AchievementsManager.Instance.Unlock(AchievementsManager.GameAchievement.IconGems);
+                }
+                else
+                {
+                    // ИСПРАВЛЕНО: Ошибка приведена к точному стандарту HoleScript
+                    Debug.LogError("[LastStageControlls] Ошибка! AchievementsManager не найден. Убедитесь, что объект с ним создан при старте игры.");
+                }
+            }
         }
         else
         {
@@ -57,11 +73,9 @@ public class LastStageControlls : MonoBehaviour
     }
 
     public void Sound()
-
     {
         ButtonSound.clip = ButtonClip;
         ButtonSound.Play();
-
     }
 
     public void Sound2()
@@ -69,7 +83,6 @@ public class LastStageControlls : MonoBehaviour
         ButtonSound.clip = Button2Clip;
         ButtonSound.Play();
     }
-
 
     public void StagesPressed()
     {

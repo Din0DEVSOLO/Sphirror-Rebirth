@@ -72,13 +72,15 @@ public class TouchingSpheres : MonoBehaviour
         PlayerPrefs.SetInt(StageComplete, 1);
         PlayerPrefs.Save();
 
+       
+
         foreach (var col in EnemiesCollider)
         {
             if (col != null)
                 col.enabled = false;
         }
 
-        for (int i = 0; i <= SpheresVFX.Length; i++)
+        for (int i = 0; i < SpheresVFX.Length; i++)
         {
             SpheresVFX[i].SetActive(true);
             hasCollided = true;

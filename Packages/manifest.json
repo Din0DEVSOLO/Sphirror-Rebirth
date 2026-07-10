@@ -1,5 +1,15 @@
 {
+  "scopedRegistries": [
+    {
+      "name": "OpenUPM",
+      "url": "https://package.openupm.com",
+      "scopes": [
+        "com.google.external-dependency-manager"
+      ]
+    }
+  ],
   "dependencies": {
+    "com.google.external-dependency-manager": "1.2.187",
     "com.unity.2d.sprite": "1.0.0",
     "com.unity.adaptiveperformance.google.android": "6.0.0",
     "com.unity.ai.navigation": "2.0.13",
@@ -10,6 +20,7 @@
     "com.unity.ide.vscode": "1.2.3",
     "com.unity.inputsystem": "1.19.0",
     "com.unity.localization": "1.5.12",
+    "com.unity.mobile.android-logcat": "1.4.7",
     "com.unity.multiplayer.center": "1.0.1",
     "com.unity.render-pipelines.universal": "17.3.0",
     "com.unity.test-framework": "1.6.0",
