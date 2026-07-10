@@ -25,7 +25,22 @@ public class AchievementsManager : MonoBehaviour
         IconTwelve,
         IconTwentyFour,
         IconThirtySix,
-        IconFourtyEight
+        IconFourtyEight,
+        IconBeowulf,
+        IconBinaryLand,
+        IconBrrr,
+        IconCrowbar,
+        IconFilm,     
+        IconFlower,
+        IconGlory,
+        IconHeaven,
+        IconSoClose,  ///
+        IconStalker,
+        IconTree,
+        IconStar,
+        IconSphirror,
+        IconGems,
+        IconWorldRecord
     }
 
     private void Awake()
