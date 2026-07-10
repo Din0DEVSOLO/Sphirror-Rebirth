@@ -22,6 +22,10 @@ public class AchievementsManager : MonoBehaviour
         IconPortal,
         IconTheCardsAreShaken,
         IconTheEnd,
+        IconTwelve,
+        IconTwentyFour,
+        IconThirtySix,
+        IconFourtyEight
     }
 
     private void Awake()
@@ -118,6 +122,18 @@ public class AchievementsManager : MonoBehaviour
 
             case GameAchievement.IconTheEnd:
                 return GPGSIds.achievement_the_end;
+
+            case GameAchievement.IconTwelve:
+                return GPGSIds.achievement_next_more;
+
+            case GameAchievement.IconTwentyFour:
+                return GPGSIds.achievement_so_far_so_good;
+
+            case GameAchievement.IconThirtySix:
+                return GPGSIds.achievement_fifty_fifty;
+
+            case GameAchievement.IconFourtyEight:
+                return GPGSIds.achievement_purposeful;
 
             default:
                 return string.Empty;
