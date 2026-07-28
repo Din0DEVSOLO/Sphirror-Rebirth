@@ -1787,6 +1787,7 @@ GameObject:
   - component: {fileID: 858735553}
   - component: {fileID: 858735554}
   - component: {fileID: 858735555}
+  - component: {fileID: 858735556}
   m_Layer: 0
   m_Name: Update and Services Manager
   m_TagString: Untagged
@@ -1851,6 +1852,18 @@ MonoBehaviour:
   googlePlayButtonImage: {fileID: 1465305174}
   errorPanel: {fileID: 1736159109}
   errorDisplayTime: 3
+--- !u!114 &858735556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858735551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fb13fa38563df6459cd440844068252, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NotificationManager
 --- !u!1001 &897639330
 PrefabInstance:
   m_ObjectHideFlags: 0
