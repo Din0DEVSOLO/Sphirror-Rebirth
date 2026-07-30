@@ -2381,18 +2381,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3984598213534661159, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
   m_PrefabInstance: {fileID: 1568917345}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &695585630
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 695585627}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ee447f07846710468cf4c08c5e27b4a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AchievementFinishTrigger
 --- !u!4 &698733381 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6546030249037705571, guid: c9bbf3f5e752bf047a6c808c25b6fe25, type: 3}
@@ -5818,38 +5806,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 417258853453816925, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_fontAsset
+    - target: {fileID: 1317274051212941765, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 417258853453816925, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_sharedMaterial
+      objectReference: {fileID: 1992189574}
+    - target: {fileID: 1317274051212941765, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[1]'
       value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 670707712774710825, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: SceneName
-      value: Level 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 670707712774710825, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: StarsInLevel
-      value: Level 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1402238812072176574, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 1402238812072176574, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 2896670482113275848, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 2896670482113275848, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+      objectReference: {fileID: 1917827467}
     - target: {fileID: 4316210178248219973, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -5930,37 +5894,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4799593407231862440, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 4799593407231862440, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 5814862105482075752, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: m_Name
       value: UI
       objectReference: {fileID: 0}
-    - target: {fileID: 8081129282895183434, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_text
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8081129282895183434, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 8081129282895183434, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3984598213534661159, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 695585630}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
 --- !u!1 &1604543418
 GameObject:
@@ -7447,6 +7388,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!198 &1917827467 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1603381156795800615, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
+  m_PrefabInstance: {fileID: 1232330687}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1921092622
 GameObject:
   m_ObjectHideFlags: 0
@@ -7559,6 +7505,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1921092622}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!198 &1992189574 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2155273861767086449, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+  m_PrefabInstance: {fileID: 1648166037}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2013107064
 GameObject:
   m_ObjectHideFlags: 0

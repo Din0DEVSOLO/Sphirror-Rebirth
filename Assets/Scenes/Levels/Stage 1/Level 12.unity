@@ -1460,6 +1460,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6546030249037705571, guid: c9bbf3f5e752bf047a6c808c25b6fe25, type: 3}
   m_PrefabInstance: {fileID: 1161334416}
   m_PrefabAsset: {fileID: 0}
+--- !u!198 &287571767 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2155273861767086449, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+  m_PrefabInstance: {fileID: 1648166037}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &289049730
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7088,6 +7093,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1317274051212941765, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[0]'
+      value: 
+      objectReference: {fileID: 287571767}
+    - target: {fileID: 1317274051212941765, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2079026797}
     - target: {fileID: 4316210178248219973, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -9122,6 +9135,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 6546030249037705571, guid: c9bbf3f5e752bf047a6c808c25b6fe25, type: 3}
   m_PrefabInstance: {fileID: 2075520377}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &2079026797 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1603381156795800615, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
+  m_PrefabInstance: {fileID: 1232330687}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2113564665
 PrefabInstance:
