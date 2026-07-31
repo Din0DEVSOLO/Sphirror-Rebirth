@@ -7,6 +7,8 @@ public class HoleScript : MonoBehaviour
     [SerializeField] private AudioClip clip;
     [SerializeField] private string SceneName;
 
+    [SerializeField] private ParticleSystem HoleParticle;
+
     private AudioSource HoleSound;
 
     private void Start()
@@ -33,6 +35,11 @@ public class HoleScript : MonoBehaviour
             else
             {
                 Debug.LogError("[HoleScript] ќшибка! AchievementsManager не найден. ”бедитесь, что объект с ним создан при старте игры.");
+            }
+
+            if (HoleParticle != null)
+            {
+                HoleParticle.Play();
             }
 
             // ”ничтожаем сферу, попавшую в €му

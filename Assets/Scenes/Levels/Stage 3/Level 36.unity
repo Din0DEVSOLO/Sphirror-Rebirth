@@ -4362,6 +4362,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
+--- !u!198 &1232330688 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1603381156795800615, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
+  m_PrefabInstance: {fileID: 1232330687}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1233569969 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4333090137027296765, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
@@ -5814,6 +5819,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1317274051212941765, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1648166038}
+    - target: {fileID: 1317274051212941765, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1232330688}
     - target: {fileID: 1793893043460822389, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: m_Color.b
       value: 1
@@ -6541,6 +6554,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+--- !u!198 &1648166038 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2155273861767086449, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+  m_PrefabInstance: {fileID: 1648166037}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1671419600
 PrefabInstance:
   m_ObjectHideFlags: 0

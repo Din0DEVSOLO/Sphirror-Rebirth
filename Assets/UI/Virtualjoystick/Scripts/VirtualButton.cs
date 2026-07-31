@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
+// Автоматически добавляет компонент CanvasGroup на объект, если его нет
+[RequireComponent(typeof(CanvasGroup))]
 public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
     [Header("Rotation Settings")]
@@ -10,33 +12,59 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
     [SerializeField] private float rotationSpeed = 15;
 
     [Header("Effects")]
-    // Массив партиклов для одновременного запуска у нескольких персонажей
     [SerializeField] private ParticleSystem[] jumpParticles;
 
+    [Header("Jump Cooldown")]
+    private float jumpCooldown = 1.7f;
+    // Прозрачность кнопки, когда она заблокирована (от 0.0 до 1.0)
+    [Range(0f, 1f)] private float disabledAlpha = 0.5f;
+
     private bool rotate = false;
+    private float nextJumpTime = 0f;
+    private CanvasGroup canvasGroup;
+
+    void Awake()
+    {
+        // Получаем ссылку на CanvasGroup при старте
+        canvasGroup = GetComponent<CanvasGroup>();
+    }
+
+    void Update()
+    {
+        // Проверяем, закончилась ли перезарядка
+        if (Time.time >= nextJumpTime && !canvasGroup.blocksRaycasts)
+        {
+            // Возвращаем кнопку в активное состояние
+            canvasGroup.blocksRaycasts = true;
+            canvasGroup.alpha = 1f; // Полная яркость
+        }
+    }
 
     void FixedUpdate()
     {
         float targetRotate = rotate ? rotationLimit : 0f;
-
-        // Rotate the cube by converting the angles into a quaternion.
         Quaternion target = Quaternion.Euler(targetRotate, 0, 0);
-
-        // Dampen towards the target rotation
         transform.rotation = Quaternion.Slerp(transform.rotation, target, Time.deltaTime * rotationSpeed);
     }
 
     public void OnPointerDown(PointerEventData pointerEventData)
     {
+        // Дополнительная проверка времени (на всякий случай)
+        if (Time.time < nextJumpTime) return;
+
+        nextJumpTime = Time.time + jumpCooldown;
+
+        // Блокируем интерактивность интерфейса
+        canvasGroup.blocksRaycasts = false;
+        canvasGroup.alpha = disabledAlpha; // Делаем кнопку блеклой
+
         rotate = true;
 
-        // Проверяем, есть ли элементы в массиве
         if (jumpParticles != null && jumpParticles.Length > 0)
         {
-            // Перебираем все партиклы в массиве и запускаем каждый
             foreach (ParticleSystem particle in jumpParticles)
             {
-                if (particle != null) // Защита от пустых слотов (Missing/Null)
+                if (particle != null)
                 {
                     particle.Play();
                 }

@@ -5529,6 +5529,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc3281604b9eeb74099e87c4a1f49872, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RedSphereController
+--- !u!198 &1232330689 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1603381156795800615, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
+  m_PrefabInstance: {fileID: 1232330687}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1233569969 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4333090137027296765, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
@@ -7861,6 +7866,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26fe47cd5d3870d489dedf2a205c31fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BlueSphereController
+--- !u!198 &1648166039 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2155273861767086449, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+  m_PrefabInstance: {fileID: 1648166037}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1684211364
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9455,6 +9465,18 @@ PrefabInstance:
       propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
       value: 0.3611111
       objectReference: {fileID: 0}
+    - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: jumpParticles.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1648166039}
+    - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1232330689}
     - target: {fileID: 4575647240989385800, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.b
       value: 1

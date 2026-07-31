@@ -2327,6 +2327,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 469170722}
   m_PrefabAsset: {fileID: 0}
+--- !u!198 &499919055 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1603381156795800615, guid: 0aa9f9e2adfc81645b004ff3b0797fb7, type: 3}
+  m_PrefabInstance: {fileID: 1232330687}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &506765041
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3109,6 +3114,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 689187468}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &698145781 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2155273861767086449, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+  m_PrefabInstance: {fileID: 1648166037}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &706746987
 PrefabInstance:
@@ -10373,6 +10383,18 @@ PrefabInstance:
       propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
       value: 0.3611111
       objectReference: {fileID: 0}
+    - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: jumpParticles.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[0]'
+      value: 
+      objectReference: {fileID: 698145781}
+    - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: 'jumpParticles.Array.data[1]'
+      value: 
+      objectReference: {fileID: 499919055}
     - target: {fileID: 4575647240989385800, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.b
       value: 1
