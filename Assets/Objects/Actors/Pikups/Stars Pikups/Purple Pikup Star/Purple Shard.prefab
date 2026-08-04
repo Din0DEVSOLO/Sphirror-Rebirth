@@ -11,9 +11,9 @@ GameObject:
   - component: {fileID: 3713499284619628908}
   - component: {fileID: 4434227092793994442}
   - component: {fileID: 7774839499929734068}
-  - component: {fileID: 7193649442014796481}
   - component: {fileID: 8664627352564869713}
   - component: {fileID: 6142786397632387544}
+  - component: {fileID: 4137147497820422304}
   m_Layer: 0
   m_Name: Purple Shard
   m_TagString: Blue Shard
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 26, y: -8.019609, z: 5.7673492}
-  m_LocalScale: {x: 25, y: 25, z: 25}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5841609527506491191}
@@ -44,7 +44,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 95478535756031115}
-  m_Mesh: {fileID: 4300000, guid: 1a7b91a553070164aa8606129665e89b, type: 3}
+  m_Mesh: {fileID: 5129138883318404047, guid: 3c37ffcb9b2db5047b607bc24b6fa485, type: 3}
 --- !u!23 &7774839499929734068
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -94,27 +94,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!135 &7193649442014796481
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 95478535756031115}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.14470246
-  m_Center: {x: 0, y: 0, z: 0.000000007450581}
 --- !u!114 &8664627352564869713
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -129,7 +108,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PurpleShardScript
   clip: {fileID: 8300000, guid: 0dbfb12b0583a614cb93e6eaf5942d4d, type: 3}
   Effect: {fileID: 1879448700994600121}
-  collider: {fileID: 7193649442014796481}
+  collider: {fileID: 4137147497820422304}
 --- !u!82 &6142786397632387544
 AudioSource:
   m_ObjectHideFlags: 0
@@ -227,6 +206,28 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!64 &4137147497820422304
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 95478535756031115}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5129138883318404047, guid: 3c37ffcb9b2db5047b607bc24b6fa485, type: 3}
 --- !u!1001 &6067660681688203679
 PrefabInstance:
   m_ObjectHideFlags: 0
