@@ -10,6 +10,7 @@ public class ButtonEvents : MonoBehaviour
 
     [SerializeField] Image GemImage;
     [SerializeField] GameObject LoadingScreen;
+    [SerializeField] GameObject GemMenuModel;
     public string Stars;
     public string Gem;
     [HideInInspector] public ScoreManager _scoreManager;
@@ -75,6 +76,10 @@ public class ButtonEvents : MonoBehaviour
             if (GemImage != null)
             {
                 GemImage.color = GemColor;
+            }
+            if (GemMenuModel != null)
+            {
+                GemMenuModel.SetActive(true);
             }
         }
     }

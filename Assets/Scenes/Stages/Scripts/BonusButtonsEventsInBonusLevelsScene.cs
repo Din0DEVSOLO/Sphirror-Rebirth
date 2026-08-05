@@ -11,6 +11,7 @@ public class BonusButtonsEventsInBonusLevelsScene : MonoBehaviour
     [SerializeField] GameObject LoadingScreen;
     public string OpenBonusLevel;
     [SerializeField] Color GemColor;
+    [SerializeField] GameObject GemMenuModel;
 
 
     public void BonusLevelPressed()
@@ -31,6 +32,7 @@ public class BonusButtonsEventsInBonusLevelsScene : MonoBehaviour
          if (PlayerPrefs.GetInt(Gem) == 1)
         {
             GemImage.color = GemColor;
+            GemMenuModel.SetActive(true);
             btn.interactable = true;
         }
 

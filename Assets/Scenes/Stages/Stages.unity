@@ -433,6 +433,7 @@ MonoBehaviour:
   - {fileID: 1737145243}
   GemImage: {fileID: 1812515795}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 28
   Gem: Gem White
   _scoreManager: {fileID: 0}
@@ -620,6 +621,7 @@ MonoBehaviour:
   - {fileID: 3990501670580969415}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 3
   Gem: 
   _scoreManager: {fileID: 0}
@@ -668,6 +670,7 @@ MonoBehaviour:
   - {fileID: 258971126}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 47
   Gem: 
   _scoreManager: {fileID: 0}
@@ -855,6 +858,7 @@ MonoBehaviour:
   - {fileID: 225365692}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 6
   Gem: 
   _scoreManager: {fileID: 0}
@@ -903,6 +907,7 @@ MonoBehaviour:
   - {fileID: 1833720535}
   GemImage: {fileID: 1833720534}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 17
   Gem: Gem Green
   _scoreManager: {fileID: 0}
@@ -945,6 +950,7 @@ MonoBehaviour:
   - {fileID: 1614031469}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 9
   Gem: 
   _scoreManager: {fileID: 0}
@@ -3293,6 +3299,7 @@ MonoBehaviour:
   - {fileID: 206588935}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 49
   Gem: 
   _scoreManager: {fileID: 0}
@@ -3322,6 +3329,84 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1001 &246627097
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1601974376}
+    m_Modifications:
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.69748574
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.6974857
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.69748557
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1185.1212
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -621.94385
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -21.69181
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8649752
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.04857603
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49945804
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.00006400073
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -4.824
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -659.876
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -2.785
+      objectReference: {fileID: 0}
+    - target: {fileID: 5041099097497278904, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_Name
+      value: 'Gem Pink Menu '
+      objectReference: {fileID: 0}
+    - target: {fileID: 5041099097497278904, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+--- !u!4 &246627098 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+  m_PrefabInstance: {fileID: 246627097}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &258971117
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5627,6 +5712,7 @@ MonoBehaviour:
   - {fileID: 258971186}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 37
   Gem: 
   _scoreManager: {fileID: 0}
@@ -5658,6 +5744,7 @@ MonoBehaviour:
   - {fileID: 1822732664}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 11
   Gem: 
   _scoreManager: {fileID: 0}
@@ -5695,6 +5782,7 @@ MonoBehaviour:
   - {fileID: 206588929}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 50
   Gem: 
   _scoreManager: {fileID: 0}
@@ -5835,6 +5923,7 @@ MonoBehaviour:
   - {fileID: 1737145237}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 29
   Gem: 
   _scoreManager: {fileID: 0}
@@ -5941,6 +6030,7 @@ MonoBehaviour:
   - {fileID: 2021377818}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 12
   Gem: 
   _scoreManager: {fileID: 0}
@@ -5989,6 +6079,7 @@ MonoBehaviour:
   - {fileID: 258971138}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 45
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7486,6 +7577,7 @@ MonoBehaviour:
   - {fileID: 1927832101}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 5
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7523,6 +7615,7 @@ MonoBehaviour:
   - {fileID: 206588899}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 55
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7554,6 +7647,7 @@ MonoBehaviour:
   - {fileID: 1833720492}
   GemImage: {fileID: 1833720491}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 24
   Gem: Gem Orange
   _scoreManager: {fileID: 0}
@@ -7666,6 +7760,7 @@ MonoBehaviour:
   - {fileID: 555669222}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 13
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7703,6 +7798,7 @@ MonoBehaviour:
   - {fileID: 1481145301}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 2
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7729,6 +7825,7 @@ MonoBehaviour:
   - {fileID: 206588905}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 54
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7766,6 +7863,7 @@ MonoBehaviour:
   - {fileID: 1737145249}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 27
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7792,6 +7890,7 @@ MonoBehaviour:
   - {fileID: 1737145213}
   GemImage: {fileID: 28493390}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 33
   Gem: Gem Yellow
   _scoreManager: {fileID: 0}
@@ -7818,6 +7917,7 @@ MonoBehaviour:
   - {fileID: 1833720522}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 19
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7844,6 +7944,7 @@ MonoBehaviour:
   - {fileID: 258971132}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 46
   Gem: 
   _scoreManager: {fileID: 0}
@@ -7875,6 +7976,7 @@ MonoBehaviour:
   - {fileID: 206588875}
   GemImage: {fileID: 1580206024}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 59
   Gem: Gem Purple
   _scoreManager: {fileID: 0}
@@ -7912,6 +8014,7 @@ MonoBehaviour:
   - {fileID: 258971168}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 40
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8035,6 +8138,7 @@ MonoBehaviour:
   - {fileID: 1737145219}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 32
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8066,6 +8170,7 @@ MonoBehaviour:
   - {fileID: 206588881}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 58
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8125,6 +8230,7 @@ MonoBehaviour:
   - {fileID: 258971174}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 39
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8173,6 +8279,7 @@ MonoBehaviour:
   - {fileID: 258971180}
   GemImage: {fileID: 532791437}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 38
   Gem: Gem Black
   _scoreManager: {fileID: 0}
@@ -8452,6 +8559,7 @@ MonoBehaviour:
   - {fileID: 1833720528}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 18
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8489,6 +8597,7 @@ MonoBehaviour:
   - {fileID: 206588887}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 57
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8526,6 +8635,7 @@ MonoBehaviour:
   - {fileID: 258971162}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 41
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8557,6 +8667,7 @@ MonoBehaviour:
   - {fileID: 1421454335}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 36
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8599,6 +8710,7 @@ MonoBehaviour:
   - {fileID: 417921667}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 7
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8784,6 +8896,7 @@ MonoBehaviour:
   - {fileID: 206588917}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 52
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8821,6 +8934,7 @@ MonoBehaviour:
   - {fileID: 206588869}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 60
   Gem: 
   _scoreManager: {fileID: 0}
@@ -8847,6 +8961,7 @@ MonoBehaviour:
   - {fileID: 258971120}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 48
   Gem: 
   _scoreManager: {fileID: 0}
@@ -9164,6 +9279,7 @@ MonoBehaviour:
   - {fileID: 1973257618}
   GemImage: {fileID: 2135192712}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 10
   Gem: Gem Blue
   _scoreManager: {fileID: 0}
@@ -9316,6 +9432,7 @@ MonoBehaviour:
   - {fileID: 1737145255}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 26
   Gem: 
   _scoreManager: {fileID: 0}
@@ -9422,6 +9539,7 @@ MonoBehaviour:
   - {fileID: 206588893}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 56
   Gem: 
   _scoreManager: {fileID: 0}
@@ -9725,6 +9843,7 @@ MonoBehaviour:
   - {fileID: 206588911}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 53
   Gem: 
   _scoreManager: {fileID: 0}
@@ -9751,6 +9870,7 @@ MonoBehaviour:
   - {fileID: 1833720510}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 21
   Gem: 
   _scoreManager: {fileID: 0}
@@ -9816,6 +9936,7 @@ MonoBehaviour:
   - {fileID: 961949516}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 8
   Gem: 
   _scoreManager: {fileID: 0}
@@ -10327,7 +10448,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2918597951524646206, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.5001221
+      value: -1.5
       objectReference: {fileID: 0}
     - target: {fileID: 3018155661660059146, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_text
@@ -10643,7 +10764,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5098800334051261000, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.5001221
+      value: -1.5
       objectReference: {fileID: 0}
     - target: {fileID: 5178881858912765674, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Color.b
@@ -12118,6 +12239,7 @@ MonoBehaviour:
   - {fileID: 1737145261}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 25
   Gem: 
   _scoreManager: {fileID: 0}
@@ -12166,6 +12288,7 @@ MonoBehaviour:
   - {fileID: 1737145201}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 35
   Gem: 
   _scoreManager: {fileID: 0}
@@ -12267,6 +12390,7 @@ MonoBehaviour:
   - {fileID: 258971150}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 43
   Gem: 
   _scoreManager: {fileID: 0}
@@ -12975,6 +13099,7 @@ MonoBehaviour:
   - {fileID: 1833720553}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 14
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13001,6 +13126,7 @@ MonoBehaviour:
   - {fileID: 1833720504}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 22
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13298,6 +13424,7 @@ MonoBehaviour:
   - {fileID: 206588923}
   GemImage: {fileID: 934013562}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 51
   Gem: Gem Red
   _scoreManager: {fileID: 0}
@@ -13324,6 +13451,7 @@ MonoBehaviour:
   - {fileID: 1737145207}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 34
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13350,6 +13478,7 @@ MonoBehaviour:
   - {fileID: 258971156}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 42
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13376,6 +13505,7 @@ MonoBehaviour:
   - {fileID: 1833720547}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 15
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13418,6 +13548,7 @@ MonoBehaviour:
   - {fileID: 1737145225}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 31
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13444,6 +13575,7 @@ MonoBehaviour:
   - {fileID: 258971144}
   GemImage: {fileID: 680423717}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 44
   Gem: Gem Ocean
   _scoreManager: {fileID: 0}
@@ -13556,6 +13688,7 @@ MonoBehaviour:
   - {fileID: 1833720498}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 23
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13582,6 +13715,7 @@ MonoBehaviour:
   - {fileID: 1833720541}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 16
   Gem: 
   _scoreManager: {fileID: 0}
@@ -13600,6 +13734,78 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1 &2048029331
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2048029332}
+  - component: {fileID: 2048029334}
+  - component: {fileID: 2048029333}
+  m_Layer: 5
+  m_Name: Gem Pink Model
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &2048029332
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2048029331}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1601974376}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -4.1, y: 147.6}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2048029333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2048029331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 8400000, guid: 4a0b73cb5dae4e94f9cfe758f887a527, type: 2}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!222 &2048029334
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2048029331}
+  m_CullTransparentMesh: 1
 --- !u!1 &2051944687
 GameObject:
   m_ObjectHideFlags: 0
@@ -13874,6 +14080,7 @@ MonoBehaviour:
   - {fileID: 1833720516}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 20
   Gem: 
   _scoreManager: {fileID: 0}
@@ -14153,6 +14360,7 @@ MonoBehaviour:
   - {fileID: 1737145231}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 30
   Gem: 
   _scoreManager: {fileID: 0}
@@ -15798,6 +16006,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8558686864784071297, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2068580555}
+    - targetCorrespondingSourceObject: {fileID: 8558686864784071297, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2048029332}
+    - targetCorrespondingSourceObject: {fileID: 8558686864784071297, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 246627098}
     - targetCorrespondingSourceObject: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2135192711}
@@ -15863,6 +16077,7 @@ MonoBehaviour:
   - {fileID: 314948581}
   GemImage: {fileID: 2068580556}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 2048029331}
   Stars: Level 1
   Gem: Gem Pink
   _scoreManager: {fileID: 0}
@@ -15944,6 +16159,7 @@ MonoBehaviour:
   - {fileID: 882645387}
   GemImage: {fileID: 0}
   LoadingScreen: {fileID: 1653331154}
+  GemMenuModel: {fileID: 0}
   Stars: Level 4
   Gem: 
   _scoreManager: {fileID: 0}

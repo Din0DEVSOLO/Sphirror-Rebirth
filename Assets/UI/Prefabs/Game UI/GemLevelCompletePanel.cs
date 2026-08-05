@@ -10,7 +10,11 @@ public class GemLevelCompletePanel : MonoBehaviour
     [SerializeField] AudioClip ButtonClip;
     [SerializeField] private string SceneName;
     [SerializeField] TMP_Text ScoreText;
-    [SerializeField] Image Gem;
+    [SerializeField] Image Gem; // Это подложка (белый круг) панели финала
+
+    [Header("3D UI Настройки")]
+    [SerializeField] private GameObject GemPikedInLevel; // Игровая 3D-панель в углу (Gem Display)
+    [SerializeField] private GameObject GemDisplayFinishPanel; // ФИНАЛЬНАЯ 3D-панель (Raw Image на панели финала)
 
     public string GemEvent;
 
@@ -28,18 +32,37 @@ public class GemLevelCompletePanel : MonoBehaviour
             ScoreText.text = "" + GemScoreManager.scoreAmount;
         }
 
-
-
+        // Если игрок собрал нужное количество кристаллов
         if (GemScoreManager.scoreAmount >= GemScoreManager.TargetGem)
         {
-            Gem.color = new Color(Gem.color.r, Gem.color.g, Gem.color.b, 255);
+            // Исправлено: в Unity прозрачность задается от 0.0f до 1.0f
+            Gem.color = new Color(Gem.color.r, Gem.color.g, Gem.color.b, 1f);
 
-                PlayerPrefs.SetInt(GemEvent, 1);
-                PlayerPrefs.Save();
+            // ВАРИАНТ 2: Прячем кристалл в углу экрана, чтобы он не просвечивал сквозь финал
+            if (GemPikedInLevel != null)
+            {
+                GemPikedInLevel.SetActive(false);
             }
-      }
-       
-   
+
+            // Включаем отображение кристалла на панели финала
+            if (GemDisplayFinishPanel != null)
+            {
+                GemDisplayFinishPanel.SetActive(true);
+            }
+
+            PlayerPrefs.SetInt(GemEvent, 1);
+            PlayerPrefs.Save();
+        }
+        else
+        {
+            // Если кристаллов не хватило, на панели финала 3D-модель тоже не должна показываться
+            if (GemDisplayFinishPanel != null)
+            {
+                GemDisplayFinishPanel.SetActive(false);
+            }
+        }
+    } // Исправлено: добавлена закрывающая скобка для метода Start
+
     public void Sound()
     {
         ButtonSound.clip = ButtonClip;
@@ -65,6 +88,4 @@ public class GemLevelCompletePanel : MonoBehaviour
     {
         SceneManager.LoadScene(SceneName);
     }
-
 }
-

@@ -559,6 +559,63 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 152747168}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &182718759
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 912.3978
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 69.04443
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -28.922415
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8649752
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.04857603
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49945804
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.00006400073
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -4.824
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -659.876
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137311487129188679, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -2.785
+      objectReference: {fileID: 0}
+    - target: {fileID: 6222536093931675953, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+      propertyPath: m_Name
+      value: Gem Model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
 --- !u!1001 &188265640
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -967,6 +1024,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 1838158712}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &544644896 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+  m_PrefabInstance: {fileID: 100213179170472522}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &551533444
 GameObject:
   m_ObjectHideFlags: 0
@@ -7098,6 +7166,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 853111386}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1997184179 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6222536093931675953, guid: 2ec8e9fcfeef8ea43bc176cc3a89a097, type: 3}
+  m_PrefabInstance: {fileID: 182718759}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2026408527 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
@@ -7394,6 +7467,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5034750545669692674, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 83adf99002fa21b9f8602d8d97948c61, type: 3}
     - target: {fileID: 5205387060969073179, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -30.06543
@@ -7518,17 +7595,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 863742406517253955, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
   m_PrefabInstance: {fileID: 100213179170472522}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &385025477958079667 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1948961360270825005, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-  m_PrefabInstance: {fileID: 100213179170472522}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &3984598212955635014 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5018548914806059587, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
@@ -7718,11 +7784,15 @@ PrefabInstance:
     - target: {fileID: 5452093482264549141, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: Gem
       value: 
-      objectReference: {fileID: 385025477958079667}
+      objectReference: {fileID: 544644896}
     - target: {fileID: 5452093482264549141, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: Score
       value: 
       objectReference: {fileID: 4799593406384792009}
+    - target: {fileID: 5452093482264549141, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
+      propertyPath: GemModel
+      value: 
+      objectReference: {fileID: 1997184179}
     - target: {fileID: 5452093482264549141, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: GemCounter
       value: 950
@@ -7751,3 +7821,4 @@ SceneRoots:
   - {fileID: 1633288415}
   - {fileID: 340859038}
   - {fileID: 551533446}
+  - {fileID: 182718759}

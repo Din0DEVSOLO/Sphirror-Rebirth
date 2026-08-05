@@ -2492,6 +2492,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8558686864784071297, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1333333566}
+    - targetCorrespondingSourceObject: {fileID: 8558686864784071297, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5137311488163351787}
+    - targetCorrespondingSourceObject: {fileID: 8558686864784071297, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2014506062}
     - targetCorrespondingSourceObject: {fileID: 6255825876010384608, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 291044905}
@@ -2691,6 +2697,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 5
   GemColor: {r: 1, g: 1, b: 1, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!1 &468798303 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7538102155551919194, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
@@ -2726,6 +2733,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 4
   GemColor: {r: 1, g: 0.4136189, b: 0, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!1 &468798309 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1545029168153182676, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
@@ -2761,6 +2769,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 3
   GemColor: {r: 0, g: 1, b: 0.011662245, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!1 &468798315 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3483439857385905704, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
@@ -2817,6 +2826,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 1
   GemColor: {r: 1, g: 0.5424528, b: 0.8543513, a: 1}
+  GemMenuModel: {fileID: 6222536092886029469}
 --- !u!1 &496142623
 GameObject:
   m_ObjectHideFlags: 0
@@ -3495,6 +3505,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 2
   GemColor: {r: 0, g: 0.15811014, b: 1, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!1 &1507691606
 GameObject:
   m_ObjectHideFlags: 0
@@ -3594,6 +3605,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 6
   GemColor: {r: 1, g: 0.9176218, b: 0, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!1 &1628627919
 GameObject:
   m_ObjectHideFlags: 0
@@ -3822,6 +3834,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 8
   GemColor: {r: 0, g: 1, b: 0.9898968, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!1 &1792395324
 GameObject:
   m_ObjectHideFlags: 0
@@ -3925,6 +3938,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 7
   GemColor: {r: 0, g: 0, b: 0, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!1 &1898197217
 GameObject:
   m_ObjectHideFlags: 0
@@ -3973,6 +3987,78 @@ MonoBehaviour:
   Button2Clip: {fileID: 8300000, guid: 6faad46060c96234fb117952be77ecbf, type: 3}
   WP: {fileID: 0}
   RP: {fileID: 0}
+--- !u!1 &2014506061
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2014506062}
+  - component: {fileID: 2014506064}
+  - component: {fileID: 2014506063}
+  m_Layer: 5
+  m_Name: Gem Pink Model
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2014506062
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014506061}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 468798317}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -5.0921, y: 135.2}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2014506063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014506061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 8400000, guid: 4a0b73cb5dae4e94f9cfe758f887a527, type: 2}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!222 &2014506064
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014506061}
+  m_CullTransparentMesh: 1
 --- !u!1 &2068083615
 GameObject:
   m_ObjectHideFlags: 0
@@ -4123,6 +4209,7 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 10
   GemColor: {r: 0.6531472, g: 0, b: 1, a: 1}
+  GemMenuModel: {fileID: 0}
 --- !u!224 &2139230371 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5098800334051261000, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
@@ -4147,6 +4234,90 @@ MonoBehaviour:
   LoadingScreen: {fileID: 2070930627}
   OpenBonusLevel: Open Bonus Level 9
   GemColor: {r: 1, g: 0, b: 0, a: 1}
+  GemMenuModel: {fileID: 0}
+--- !u!4 &5137311488163351787 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+  m_PrefabInstance: {fileID: 8848355128633438912}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6222536092886029469 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5041099097497278904, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+  m_PrefabInstance: {fileID: 8848355128633438912}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8848355128633438912
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 468798317}
+    m_Modifications:
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.69748574
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.6974857
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.6974856
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 454.9598
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -554.58026
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -21.69181
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8649752
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.04857603
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49945804
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.00006400073
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -4.824
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -659.876
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -2.785
+      objectReference: {fileID: 0}
+    - target: {fileID: 5041099097497278904, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_Name
+      value: 'Gem Pink Menu '
+      objectReference: {fileID: 0}
+    - target: {fileID: 5041099097497278904, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
