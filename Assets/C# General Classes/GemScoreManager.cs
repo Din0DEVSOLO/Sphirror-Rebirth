@@ -8,6 +8,7 @@ public class GemScoreManager : MonoBehaviour
     public TMP_Text Score;
 
     [SerializeField] Image Gem;
+    [SerializeField] GameObject GemModel;
     [SerializeField] int GemCounter;
     
     public static int TargetGem;
@@ -31,6 +32,7 @@ public class GemScoreManager : MonoBehaviour
             if (scoreAmount >= TargetGem)
             {
                 Gem.color = new Color(Gem.color.r, Gem.color.g, Gem.color.b, 255);
+                GemModel.SetActive(true);
             }   
     }
 }
