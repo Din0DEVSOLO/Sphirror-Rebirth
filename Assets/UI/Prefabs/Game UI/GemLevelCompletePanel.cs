@@ -32,36 +32,46 @@ public class GemLevelCompletePanel : MonoBehaviour
             ScoreText.text = "" + GemScoreManager.scoreAmount;
         }
 
-        // Если игрок собрал нужное количество кристаллов
-        if (GemScoreManager.scoreAmount >= GemScoreManager.TargetGem)
+        // НАСТРОЙКА ДЛЯ ИГРЫ (Начальное состояние)
+        if (GemScoreManager.scoreAmount < GemScoreManager.TargetGem)
         {
-            // Исправлено: в Unity прозрачность задается от 0.0f до 1.0f
-            Gem.color = new Color(Gem.color.r, Gem.color.g, Gem.color.b, 1f);
-
-            // ВАРИАНТ 2: Прячем кристалл в углу экрана, чтобы он не просвечивал сквозь финал
+            // Если кристаллов НЕТ, делаем картинку полностью прозрачной, чтобы не было черного квадрата
             if (GemPikedInLevel != null)
             {
-                GemPikedInLevel.SetActive(false);
+                RawImage img = GemPikedInLevel.GetComponent<RawImage>();
+                if (img != null) img.color = new Color(1f, 1f, 1f, 0f); // Альфа на 0
             }
+
+            if (GemDisplayFinishPanel != null)
+            {
+                GemDisplayFinishPanel.SetActive(false);
+            }
+
+            // Оставляем подложку финала полупрозрачной/выключенной
+            if (Gem != null) Gem.color = new Color(Gem.color.r, Gem.color.g, Gem.color.b, 0f);
+        }
+        // НАСТРОЙКА ДЛЯ ПОБЕДЫ (Когда кристаллы собраны)
+        else if (GemScoreManager.scoreAmount >= GemScoreManager.TargetGem)
+        {
+            // Включаем подложку финала на максимум
+            if (Gem != null) Gem.color = new Color(Gem.color.r, Gem.color.g, Gem.color.b, 1f);
+
+            // Полностью убираем игровой UI из угла
+            if (GemPikedInLevel != null) GemPikedInLevel.SetActive(false);
 
             // Включаем отображение кристалла на панели финала
             if (GemDisplayFinishPanel != null)
             {
                 GemDisplayFinishPanel.SetActive(true);
+                RawImage img = GemDisplayFinishPanel.GetComponent<RawImage>();
+                if (img != null) img.color = new Color(1f, 1f, 1f, 1f); // Убеждаемся, что он виден
             }
 
             PlayerPrefs.SetInt(GemEvent, 1);
             PlayerPrefs.Save();
         }
-        else
-        {
-            // Если кристаллов не хватило, на панели финала 3D-модель тоже не должна показываться
-            if (GemDisplayFinishPanel != null)
-            {
-                GemDisplayFinishPanel.SetActive(false);
-            }
-        }
-    } // Исправлено: добавлена закрывающая скобка для метода Start
+    }
+
 
     public void Sound()
     {
