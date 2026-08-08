@@ -1,4 +1,3 @@
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -43,7 +42,6 @@ public class LastStageControlls : MonoBehaviour
                 }
             }
 
-            FoundGemsPanel.SetActive(!allGemsFound);
             RuleText.SetActive(!allGemsFound);
             FinalChallengeButton.interactable = allGemsFound;
 
@@ -66,7 +64,6 @@ public class LastStageControlls : MonoBehaviour
         }
         else
         {
-            FoundGemsPanel.SetActive(true);
             RuleText.SetActive(true);
             FinalChallengeButton.interactable = false;
         }
