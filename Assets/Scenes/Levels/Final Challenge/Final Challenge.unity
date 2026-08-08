@@ -27463,24 +27463,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 614901657}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &619565157 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1104919225670863226, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+--- !u!114 &619565161 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353537591843501338, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
   m_PrefabInstance: {fileID: 6312503020779563964}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &619565161
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 619565157}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b5c533e75cfefe944ad33d58d99f22fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimeUpScript
-  ButtonClip: {fileID: 8300000, guid: 6faad46060c96234fb117952be77ecbf, type: 3}
 --- !u!4 &620964101 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6546030249037705571, guid: c9bbf3f5e752bf047a6c808c25b6fe25, type: 3}
@@ -86534,10 +86527,6 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: TimeUpScript, Assembly-CSharp
       objectReference: {fileID: 0}
-    - target: {fileID: 401047380693678539, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 485326683555707622, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -86553,10 +86542,6 @@ PrefabInstance:
     - target: {fileID: 485326683555707622, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: TimeUpScript, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 485326683555707622, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 523938149089525961, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_Name
@@ -86587,10 +86572,6 @@ PrefabInstance:
       value: 98
       objectReference: {fileID: 0}
     - target: {fileID: 1016949699619531669, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 1016949699619531669, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -435.5
       objectReference: {fileID: 0}
@@ -86598,13 +86579,25 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -53
       objectReference: {fileID: 0}
-    - target: {fileID: 1016949699619531669, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1016949700808022946, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -28
+      objectReference: {fileID: 0}
+    - target: {fileID: 1383046250058378298, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 1383046250058378298, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1383046250058378298, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1383046250058378298, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 1663212639695856408, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: 'Spheres.Array.data[0]'
@@ -86666,6 +86659,22 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2424723480689137435, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 2424723480689137435, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2424723480689137435, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2424723480689137435, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 2938177563137895252, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 2.817505
@@ -86673,6 +86682,54 @@ PrefabInstance:
     - target: {fileID: 2938177563137895252, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -30.789978
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087586996084824941, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087586996084824941, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087586996084824941, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087586996084824941, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3218566389156466184, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 3218566389156466184, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3218566389156466184, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3218566389156466184, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3639037998748712741, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 3639037998748712741, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3639037998748712741, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3639037998748712741, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 4085829407964713739, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_fontAsset
@@ -86766,37 +86823,53 @@ PrefabInstance:
       propertyPath: 'jumpParticles.Array.data[15]'
       value: 
       objectReference: {fileID: 1653140191}
-    - target: {fileID: 5375306844957934965, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -92.05615
+    - target: {fileID: 6278998273715494763, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
       objectReference: {fileID: 0}
-    - target: {fileID: 5375306844957934965, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -30.06543
+    - target: {fileID: 6278998273715494763, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
       objectReference: {fileID: 0}
-    - target: {fileID: 6848267728947721572, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -92.05615
+    - target: {fileID: 6278998273715494763, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
       objectReference: {fileID: 0}
-    - target: {fileID: 6848267728947721572, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -30.06543
+    - target: {fileID: 6278998273715494763, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
       objectReference: {fileID: 0}
-    - target: {fileID: 7611777229326978781, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: minutes
-      value: 10
+    - target: {fileID: 7059889284876656656, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
       objectReference: {fileID: 0}
-    - target: {fileID: 7611777229326978781, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: seconds
-      value: 0
+    - target: {fileID: 7059889284876656656, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
       objectReference: {fileID: 0}
-    - target: {fileID: 7611777229326978781, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: timeRemaining
-      value: 600
+    - target: {fileID: 7059889284876656656, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
       objectReference: {fileID: 0}
-    - target: {fileID: 7648472029831017035, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: Loop
-      value: 0
+    - target: {fileID: 7059889284876656656, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452148992178564327, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.a
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452148992178564327, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452148992178564327, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452148992178564327, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 7874759317100861157, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
@@ -86813,10 +86886,6 @@ PrefabInstance:
     - target: {fileID: 7874759317100861157, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: TimeUpScript, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 7874759317100861157, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 9185260422042641768, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_Pivot.x
@@ -86901,16 +86970,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1104919225670863226, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 619565161}
-    - targetCorrespondingSourceObject: {fileID: 1764910792861656241, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6312503020779563967}
-    - targetCorrespondingSourceObject: {fileID: 2868681465439051377, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6312503020779563968}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
 --- !u!1 &6312503020779563965 stripped
 GameObject:
@@ -86922,32 +86982,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2868681465439051377, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
   m_PrefabInstance: {fileID: 6312503020779563964}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6312503020779563967
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6312503020779563965}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ee447f07846710468cf4c08c5e27b4a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AchievementFinishTrigger
-  achievementToUnlock: 21
---- !u!114 &6312503020779563968
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6312503020779563966}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ee447f07846710468cf4c08c5e27b4a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AchievementFinishTrigger
-  achievementToUnlock: 25
 --- !u!114 &9012323632981947643 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6671652134435057242, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}

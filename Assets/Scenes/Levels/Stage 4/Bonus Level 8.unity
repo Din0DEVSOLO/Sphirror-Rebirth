@@ -10625,6 +10625,18 @@ PrefabInstance:
       propertyPath: 'jumpParticles.Array.data[1]'
       value: 
       objectReference: {fileID: 1232330689}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.g
+      value: 0.8982549
+      objectReference: {fileID: 0}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4574188446486507423, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

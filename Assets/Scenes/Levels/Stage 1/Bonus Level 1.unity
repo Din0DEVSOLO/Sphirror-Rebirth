@@ -7273,22 +7273,6 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.25943398
       objectReference: {fileID: 0}
-    - target: {fileID: 1852835831926063132, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 1852835831926063132, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 2387166155807349424, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 2387166155807349424, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 2696940633114780994, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -7369,14 +7353,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3555187312177156362, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 3555187312177156362, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: jumpParticles.Array.size
       value: 2
@@ -7389,6 +7365,14 @@ PrefabInstance:
       propertyPath: 'jumpParticles.Array.data[1]'
       value: 
       objectReference: {fileID: 1994501155}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.g
+      value: 0.6179246
+      objectReference: {fileID: 0}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.r
+      value: 0.9418566
+      objectReference: {fileID: 0}
     - target: {fileID: 4575647240989385800, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.b
       value: 1
@@ -7400,10 +7384,6 @@ PrefabInstance:
     - target: {fileID: 4575647240989385800, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.r
       value: 0.23113209
-      objectReference: {fileID: 0}
-    - target: {fileID: 5018548914806059587, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5034750545669692674, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Sprite
@@ -7425,57 +7405,13 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.23113209
       objectReference: {fileID: 0}
-    - target: {fileID: 6460757515844820157, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 6460757515844820157, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 6902462170915440274, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.b
-      value: 0.9137255
-      objectReference: {fileID: 0}
-    - target: {fileID: 6902462170915440274, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.g
-      value: 0.8376177
-      objectReference: {fileID: 0}
-    - target: {fileID: 6902462170915440274, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 0.47058824
-      objectReference: {fileID: 0}
     - target: {fileID: 7132952859663655492, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: BonusLevelsScenePressed
       objectReference: {fileID: 0}
-    - target: {fileID: 7679364949636207204, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    - target: {fileID: 7679364949636207204, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 7800294849878074323, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: SceneName
       value: Level 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8139073878701544024, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 83adf99002fa21b9f8602d8d97948c61, type: 3}
-    - target: {fileID: 8139073878701544024, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8139073878701544024, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8139073878701544024, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8295518598290178339, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
@@ -7505,17 +7441,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 9161147022623432569, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5018548914806059587, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 3984598212955635020}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
 --- !u!114 &100213179170472523 stripped
 MonoBehaviour:
@@ -7595,19 +7524,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5018548914806059587, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
   m_PrefabInstance: {fileID: 100213179170472522}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &3984598212955635020
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3984598212955635014}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ee447f07846710468cf4c08c5e27b4a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AchievementFinishTrigger
-  achievementToUnlock: 0
 --- !u!1001 &4121766933197984646
 PrefabInstance:
   m_ObjectHideFlags: 0

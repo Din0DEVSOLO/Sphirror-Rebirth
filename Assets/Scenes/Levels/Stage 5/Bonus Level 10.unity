@@ -4959,17 +4959,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3713499284619628908, guid: 99751669f9f2ad9438ea680349c394a8, type: 3}
   m_PrefabInstance: {fileID: 692505852}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &699014406 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5153279160862108468, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-  m_PrefabInstance: {fileID: 100213179170472522}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &701382097
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11979,6 +11968,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 471828, guid: 19682540d8a014522a319b1cf788aee2, type: 3}
   m_PrefabInstance: {fileID: 1707693872}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1712598531 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+  m_PrefabInstance: {fileID: 100213179170472522}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &1714601601
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14460,6 +14460,18 @@ PrefabInstance:
       propertyPath: 'jumpParticles.Array.data[1]'
       value: 
       objectReference: {fileID: 1232330689}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5982585
+      objectReference: {fileID: 0}
     - target: {fileID: 4574188446486507423, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -14752,7 +14764,7 @@ PrefabInstance:
     - target: {fileID: 5452093482264549141, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: Gem
       value: 
-      objectReference: {fileID: 699014406}
+      objectReference: {fileID: 1712598531}
     - target: {fileID: 5452093482264549141, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: Score
       value: 

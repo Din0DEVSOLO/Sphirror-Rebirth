@@ -4,63 +4,101 @@ using TMPro;
 
 public class ScoreManager : MonoBehaviour
 {
-    public static int scoreAmount;
-    public TMP_Text Score;
-
-    [SerializeField] Image[] star;
-    [SerializeField] int StarPlatinumCounter;
-    [SerializeField] int StarGoldCounter;
-    [SerializeField] int StarSilverCounter;
-    [SerializeField] int StarBronzeCounter;
-
-    public static int TargetStarPlatinum;
-    public static int TargetStarGold;
-    public static int TargetStarSilver;
-    public static int TargetStarBronze;
-    public static int scoreTarget0;
-  
-    void Start()
+    private static int _scoreAmount;
+    public static int scoreAmount
     {
-        scoreAmount = 0;
-
-        TargetStarPlatinum = StarPlatinumCounter;
-        TargetStarGold = StarGoldCounter;
-        TargetStarSilver = StarSilverCounter;
-        TargetStarBronze = StarBronzeCounter;
+        get => _scoreAmount;
+        set
+        {
+            _scoreAmount = value;
+            if (Instance != null)
+            {
+                Instance.UpdateScoreUI();
+            }
+        }
     }
 
-    void Update()
+    public static ScoreManager Instance { get; private set; }
+
+    [Header("UI Elements")]
+    public TMP_Text Score;
+    [SerializeField] private Image[] star; // 0 - Бронза, 1 - Серебро, 2 - Золото, 3 - Платина
+
+    [Header("Настройки очков для инспектора")]
+    [SerializeField] private int StarBronzeCounter;
+    [SerializeField] private int StarSilverCounter;
+    [SerializeField] private int StarGoldCounter;
+    [SerializeField] private int StarPlatinumCounter;
+
+    public static int TargetStarBronze;
+    public static int TargetStarSilver;
+    public static int TargetStarGold;
+    public static int TargetStarPlatinum;
+    public static int scoreTarget0;
+
+    void Awake()
+    {
+        Instance = this;
+
+        // ИСПРАВЛЕНО: Переносим инициализацию таргетов в Awake, чтобы они гарантированно 
+        // были доступны другим скриптам, даже если те запустятся раньше метода Start.
+        TargetStarBronze = StarBronzeCounter;
+        TargetStarSilver = StarSilverCounter;
+        TargetStarGold = StarGoldCounter;
+        TargetStarPlatinum = StarPlatinumCounter;
+    }
+
+    void Start()
+    {
+        // ИСПРАВЛЕНО: Сначала принудительно сбрасываем UI до базового состояния,
+        // чтобы на старте сцены звезды сразу приняли нужный неактивный цвет.
+        UpdateScoreUI();
+
+        // Сбрасываем очки в 0
+        scoreAmount = 0;
+    }
+
+    private void UpdateScoreUI()
     {
         if (Score != null)
         {
-            Score.text = "" + scoreAmount;
+            Score.text = _scoreAmount.ToString();
         }
 
-            if (scoreAmount >= TargetStarBronze)
-            {
-                star[0].color = new Color(star[0].color.r, star[0].color.g, star[0].color.b, 255);
-            }
+        if (star == null || star.Length < 4) return;
 
-            if (scoreAmount >= TargetStarSilver && scoreAmount != TargetStarGold && scoreAmount != TargetStarPlatinum)
+        // Шаг 1: Сбрасываем все звезды в дефолтный темный/полупрозрачный цвет
+        for (int i = 0; i < star.Length; i++)
+        {
+            if (star[i] != null)
             {
-                star[0].color = new Color(star[0].color.r, star[0].color.g, star[0].color.b, 255);
-                star[1].color = new Color(star[1].color.r, star[1].color.g, star[1].color.b, 255);
-
+                // Ваш настроенный цвет для неактивных звезд
+                star[i].color = new Color(0.2f, 0.2f, 0.2f, 0.5f);
             }
+        }
 
-            if (scoreAmount >= TargetStarGold && scoreAmount != TargetStarPlatinum)
-            {
-                star[0].color = new Color(star[0].color.r, star[0].color.g, star[0].color.b, 255);
-                star[1].color = new Color(star[1].color.r, star[1].color.g, star[1].color.b, 255);
-                star[2].color = new Color(star[2].color.r, star[2].color.g, star[2].color.b, 255);
-            }
-
-            if (scoreAmount >= TargetStarPlatinum)
-            {
-                star[3].color = new Color(star[3].color.r, star[3].color.g, star[3].color.b, 255);
-                star[0].color = new Color(star[0].color.r, star[0].color.g, star[0].color.b, 255);
-                star[1].color = new Color(star[1].color.r, star[1].color.g, star[1].color.b, 255);
-                star[2].color = new Color(star[2].color.r, star[2].color.g, star[2].color.b, 255);
-            }
+        // Шаг 2: Включаем цвета каскадом
+        if (_scoreAmount >= TargetStarPlatinum)
+        {
+            if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
+            if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
+            if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
+            if (star[3] != null) star[3].color = new Color(0.9f, 0.89f, 0.89f, 1.0f);
+        }
+        else if (_scoreAmount >= TargetStarGold)
+        {
+            if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
+            if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
+            if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
+        }
+        else if (_scoreAmount >= TargetStarSilver)
+        {
+            if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
+            if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
+        }
+        else if (_scoreAmount >= TargetStarBronze)
+        {
+            if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
+        }
     }
 }
