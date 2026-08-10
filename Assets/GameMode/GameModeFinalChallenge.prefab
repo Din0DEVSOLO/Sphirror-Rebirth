@@ -55,16 +55,27 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  StarOceanCounter: 14
-  StarPinkCounter: 12
-  StarRedCounter: 10
-  StarGreenCounter: 8
-  StarPlatinumCounter: 7
-  StarGoldCounter: 6
-  StarSilverCounter: 5
-  StarBronzeCounter: 3
-  Group7: {fileID: 0}
+  starUnlockClip: {fileID: 8300000, guid: d961d990060da5d41be33dadbdfbba48, type: 3}
+  StarBronzeCounter: 67
+  StarSilverCounter: 134
+  StarGoldCounter: 201
+  StarPlatinumCounter: 268
+  StarGreenCounter: 335
+  StarRedCounter: 402
+  StarPinkCounter: 465
+  StarOceanCounter: 500
+  Groups:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   BonusGroup: {fileID: 0}
+  LevelMusic: {fileID: 0}
+  Timer: {fileID: 0}
+  PauseButton: {fileID: 0}
 --- !u!82 &2737902000470818037
 AudioSource:
   m_ObjectHideFlags: 0

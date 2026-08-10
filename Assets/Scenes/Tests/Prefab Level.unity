@@ -1970,7 +1970,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -63.5
+      value: -79.4
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1978,7 +1978,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 5
+      value: -78.8
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4011,7 +4011,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 5
+      value: -92.8
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalRotation.w
@@ -6359,10 +6359,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1165420984}
     - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
-      propertyPath: OpenNextLevel
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: VirtualButtons
       value: 
       objectReference: {fileID: 1307057475}
@@ -6391,12 +6387,20 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1260245372}
     - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: starUnlockClip
+      value: 
+      objectReference: {fileID: 8300000, guid: d961d990060da5d41be33dadbdfbba48, type: 3}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: StarGoldCounter
-      value: 3
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: StarBronzeCounter
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: StarSilverCounter
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: 'star.Array.data[0]'
@@ -6416,7 +6420,7 @@ PrefabInstance:
       objectReference: {fileID: 1851488242}
     - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: StarPlatinumCounter
-      value: 4
+      value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 6738559925546050092, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: m_LocalPosition.x

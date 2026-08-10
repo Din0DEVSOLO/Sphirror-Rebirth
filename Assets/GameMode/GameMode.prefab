@@ -81,10 +81,11 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  StarPlatinumCounter: 10
-  StarGoldCounter: 10
-  StarSilverCounter: 10
-  StarBronzeCounter: 1
+  starUnlockClip: {fileID: 8300000, guid: d961d990060da5d41be33dadbdfbba48, type: 3}
+  StarBronzeCounter: 2
+  StarSilverCounter: 4
+  StarGoldCounter: 6
+  StarPlatinumCounter: 24
 --- !u!82 &4797559689991720965
 AudioSource:
   m_ObjectHideFlags: 0

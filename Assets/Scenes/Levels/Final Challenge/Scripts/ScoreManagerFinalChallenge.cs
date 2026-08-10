@@ -24,6 +24,10 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
     public TMP_Text Score;
     [SerializeField] private Image[] star; // Массив из 8 звезд: 0-Бронза, 1-Серебро, 2-Золото, 3-Платина, 4-Зеленая, 5-Красная, 6-Розовая, 7-Океан
 
+    [Header("Audio Settings")]
+    private AudioSource audioSource; // Ссылка на AudioSource (найдется сам, если на этом же объекте)
+    [SerializeField] private AudioClip starUnlockClip; // Аудиоклип для зажигания звезды
+
     [Header("Настройки очков для инспектора")]
     [SerializeField] private int StarBronzeCounter;
     [SerializeField] private int StarSilverCounter;
@@ -52,13 +56,15 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
     public static int scoreTarget0;
 
     private bool isWorldRecordUnlocked = false;
-    private bool isPinkBonusActivated = false; // Флаг против дублирования выключения логики в Pink-стадии
+    private bool isPinkBonusActivated = false;
+
+    // Массив флагов для отслеживания звуков 8 звезд (от 0 до 7)
+    private bool[] starAudioPlayed = new bool[8];
 
     void Awake()
     {
         Instance = this;
 
-        // Переносим инициализацию таргетов в Awake для безопасного порядка выполнения
         TargetStarBronze = StarBronzeCounter;
         TargetStarSilver = StarSilverCounter;
         TargetStarGold = StarGoldCounter;
@@ -67,20 +73,33 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
         TargetStarRed = StarRedCounter;
         TargetStarPink = StarPinkCounter;
         TargetStarOcean = StarOceanCounter;
+
+        // Автоматический поиск AudioSource на объекте
+        if (audioSource == null)
+        {
+            audioSource = GetComponent<AudioSource>();
+        }
     }
 
     void Start()
     {
-        // Принудительно задаем базовый вид UI при старте
-        UpdateScoreUI();
+        // ИСПРАВЛЕНО: Сначала полностью чистим статические данные из памяти
+        _scoreAmount = 0;
+        isWorldRecordUnlocked = false;
+        isPinkBonusActivated = false;
 
-        // Сбрасываем очки (это триггерит свойство и обновит текст/базовый цвет)
-        scoreAmount = 0;
+        // ИСПРАВЛЕНО: Принудительно сбрасываем флаги аудио, чтобы они не оставались true после рестарта
+        for (int i = 0; i < starAudioPlayed.Length; i++)
+        {
+            starAudioPlayed[i] = false;
+        }
+
+        // ТЕПЕРЬ обновляем интерфейс и гасим старые звезды
+        UpdateScoreUI();
     }
 
     private void UpdateScoreUI()
     {
-        // Обновляем текст счета
         if (Score != null)
         {
             Score.text = _scoreAmount.ToString();
@@ -113,23 +132,26 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
             }
         }
 
+        int currentMaxUnlockedStar = -1;
+
         // ШАГ 2: Каскадная проверка заработанных звезд (от Океана к Бронзе)
-        // Новые цвета: 4-я(Зеленая): 0.1, 1, 0 | 5-я(Красная): 1, 0, 0 | 6-я(Розовая): 1, 0, 0.8 | 7-я(Океан): 0, 0.9, 0
         if (_scoreAmount >= TargetStarOcean)
         {
-            if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);   // Бронза
-            if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f); // Серебро
-            if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);  // Золото
-            if (star[3] != null) star[3].color = new Color(0.9f, 0.89f, 0.89f, 1.0f); // Платина
-            if (star[4] != null) star[4].color = new Color(0.1f, 1.0f, 0.0f, 1.0f);   // Зеленая (0.1, 1, 0)
-            if (star[5] != null) star[5].color = new Color(1.0f, 0.0f, 0.0f, 1.0f);   // Красная (1, 0, 0)
-            if (star[6] != null) star[6].color = new Color(1.0f, 0.0f, 0.8f, 1.0f);   // Розовая (1, 0, 0.8)
-            if (star[7] != null) star[7].color = new Color(0.0f, 0.9f, 0.7f, 1.0f); // Больше зеленого, меньше синего
- 
-            ActivateBonusStage(); // Активируем логику бонусов, если перешагнули Розовую
+            currentMaxUnlockedStar = 7;
+            if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
+            if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
+            if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
+            if (star[3] != null) star[3].color = new Color(0.9f, 0.89f, 0.89f, 1.0f);
+            if (star[4] != null) star[4].color = new Color(0.1f, 1.0f, 0.0f, 1.0f);
+            if (star[5] != null) star[5].color = new Color(1.0f, 0.0f, 0.0f, 1.0f);
+            if (star[6] != null) star[6].color = new Color(1.0f, 0.0f, 0.8f, 1.0f);
+            if (star[7] != null) star[7].color = new Color(0.0f, 0.85f, 1.0f, 1.0f); // ИСПРАВЛЕНО на океанический бирюзовый
+
+            ActivateBonusStage();
         }
         else if (_scoreAmount >= TargetStarPink)
         {
+            currentMaxUnlockedStar = 6;
             if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
             if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
             if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
@@ -142,6 +164,7 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
         }
         else if (_scoreAmount >= TargetStarRed)
         {
+            currentMaxUnlockedStar = 5;
             if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
             if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
             if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
@@ -151,6 +174,7 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
         }
         else if (_scoreAmount >= TargetStarGreen)
         {
+            currentMaxUnlockedStar = 4;
             if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
             if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
             if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
@@ -159,6 +183,7 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
         }
         else if (_scoreAmount >= TargetStarPlatinum)
         {
+            currentMaxUnlockedStar = 3;
             if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
             if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
             if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
@@ -166,22 +191,49 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
         }
         else if (_scoreAmount >= TargetStarGold)
         {
+            currentMaxUnlockedStar = 2;
             if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
             if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
             if (star[2] != null) star[2].color = new Color(1.0f, 0.84f, 0.0f, 1.0f);
         }
         else if (_scoreAmount >= TargetStarSilver)
         {
+            currentMaxUnlockedStar = 1;
             if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
             if (star[1] != null) star[1].color = new Color(0.75f, 0.75f, 0.75f, 1.0f);
         }
         else if (_scoreAmount >= TargetStarBronze)
         {
+            currentMaxUnlockedStar = 0;
             if (star[0] != null) star[0].color = new Color(0.8f, 0.5f, 0.2f, 1.0f);
+        }
+
+        // ШАГ 3: Проверка и запуск звука
+        if (currentMaxUnlockedStar >= 0)
+        {
+            CheckAndPlayStarSound(currentMaxUnlockedStar);
         }
     }
 
-    // Вынесенная логика активации бонусного раунда для чистоты кода
+    private void CheckAndPlayStarSound(int maxStarIndex)
+    {
+        bool playedAnySound = false;
+
+        for (int i = 0; i <= maxStarIndex; i++)
+        {
+            if (!starAudioPlayed[i])
+            {
+                starAudioPlayed[i] = true;
+                playedAnySound = true;
+            }
+        }
+
+        if (playedAnySound && audioSource != null && starUnlockClip != null)
+        {
+            audioSource.PlayOneShot(starUnlockClip);
+        }
+    }
+
     private void ActivateBonusStage()
     {
         if (isPinkBonusActivated) return;
@@ -191,7 +243,10 @@ public class ScoreManagerFinalChallenge : MonoBehaviour
         {
             for (int i = 0; i < Groups.Length; i++)
             {
-                if (Groups[i] != null) Groups[i].SetActive(false);
+                if (Groups[i] != null)
+                {
+                    Groups[i].SetActive(false);
+                }
             }
         }
 
