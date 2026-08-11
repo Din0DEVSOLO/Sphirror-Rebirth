@@ -1932,13 +1932,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.g
-      value: 1
+    - target: {fileID: 6811297367833338180, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 1
+    - target: {fileID: 6811297367833338180, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6811297367833338180, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 210
       objectReference: {fileID: 0}
     - target: {fileID: 8343198126899917857, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Name

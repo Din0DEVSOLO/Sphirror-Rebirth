@@ -7263,15 +7263,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1356879164931990201, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.b
-      value: 1
+      value: 0.3019608
       objectReference: {fileID: 0}
     - target: {fileID: 1356879164931990201, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.g
-      value: 0.36222237
+      value: 0.28627452
       objectReference: {fileID: 0}
     - target: {fileID: 1356879164931990201, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.r
-      value: 0.25943398
+      value: 0.34901962
       objectReference: {fileID: 0}
     - target: {fileID: 2696940633114780994, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Pivot.x
@@ -7354,10 +7354,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: jumpParticles.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3611114610663524065, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: 'jumpParticles.Array.data[0]'
       value: 
       objectReference: {fileID: 247936798}
@@ -7365,81 +7361,49 @@ PrefabInstance:
       propertyPath: 'jumpParticles.Array.data[1]'
       value: 
       objectReference: {fileID: 1994501155}
-    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.g
-      value: 0.6179246
-      objectReference: {fileID: 0}
-    - target: {fileID: 4370466374849166863, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 0.9418566
-      objectReference: {fileID: 0}
     - target: {fileID: 4575647240989385800, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.b
-      value: 1
+      value: 0.3137255
       objectReference: {fileID: 0}
     - target: {fileID: 4575647240989385800, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.g
-      value: 0.45828548
+      value: 0.29803923
       objectReference: {fileID: 0}
     - target: {fileID: 4575647240989385800, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.r
-      value: 0.23113209
+      value: 0.35686275
       objectReference: {fileID: 0}
-    - target: {fileID: 5034750545669692674, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 83adf99002fa21b9f8602d8d97948c61, type: 3}
-    - target: {fileID: 5205387060969073179, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -30.06543
+    - target: {fileID: 5018548914806059587, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5835504932496509964, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.b
-      value: 1
+      value: 0.3019608
       objectReference: {fileID: 0}
     - target: {fileID: 5835504932496509964, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.g
-      value: 0.46517912
+      value: 0.2901961
       objectReference: {fileID: 0}
     - target: {fileID: 5835504932496509964, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.r
-      value: 0.23113209
+      value: 0.3529412
       objectReference: {fileID: 0}
-    - target: {fileID: 7132952859663655492, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: BonusLevelsScenePressed
+    - target: {fileID: 6811297367833338180, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
       objectReference: {fileID: 0}
-    - target: {fileID: 7800294849878074323, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: SceneName
-      value: Level 2
+    - target: {fileID: 6811297367833338180, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
       objectReference: {fileID: 0}
-    - target: {fileID: 8295518598290178339, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: BonusLevelsScenePressed
+    - target: {fileID: 6811297367833338180, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 202.3
       objectReference: {fileID: 0}
     - target: {fileID: 8343198126899917857, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Name
       value: UI Bonus Level
-      objectReference: {fileID: 0}
-    - target: {fileID: 8976141706144964760, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.b
-      value: 0.9123708
-      objectReference: {fileID: 0}
-    - target: {fileID: 8976141706144964760, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8976141706144964760, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 0.5613208
-      objectReference: {fileID: 0}
-    - target: {fileID: 9161147022623432569, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9161147022623432569, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.g
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
