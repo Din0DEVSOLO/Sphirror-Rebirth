@@ -7261,18 +7261,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2431584994913429611, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2431584994913429611, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2431584994913429611, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2696940633114780994, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -7361,33 +7349,13 @@ PrefabInstance:
       propertyPath: 'jumpParticles.Array.data[1]'
       value: 
       objectReference: {fileID: 1994501155}
-    - target: {fileID: 5880853370313066872, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 129.1433
-      objectReference: {fileID: 0}
-    - target: {fileID: 5880853370313066872, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 59.0317
-      objectReference: {fileID: 0}
     - target: {fileID: 7037528443535550002, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.b
-      value: 0.66000384
+      value: 0.8305781
       objectReference: {fileID: 0}
     - target: {fileID: 7037528443535550002, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Color.g
-      value: 0.5707547
-      objectReference: {fileID: 0}
-    - target: {fileID: 7037528443535550002, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7802563462097747455, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300118, guid: 1e915459f31bcf9489b65a6772a8aca3, type: 3}
-    - target: {fileID: 7802563462097747455, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
-      propertyPath: m_Color.a
-      value: 0.8
+      value: 0.7877358
       objectReference: {fileID: 0}
     - target: {fileID: 8343198126899917857, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Name
