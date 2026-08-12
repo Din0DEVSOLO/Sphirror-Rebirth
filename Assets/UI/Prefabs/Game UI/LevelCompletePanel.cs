@@ -50,7 +50,7 @@ public class LevelCompletePanel : MonoBehaviour
         {
             if (star[i] != null)
             {
-                star[i].color = new Color(1f, 1f, 1f, 0.2f);
+                star[i].color = new Color(0f, 0f, 0f, 0.5f);
             }
         }
 

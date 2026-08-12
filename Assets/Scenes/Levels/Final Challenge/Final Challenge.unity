@@ -86284,14 +86284,6 @@ PrefabInstance:
       propertyPath: 'Spheres.Array.data[13]'
       value: 
       objectReference: {fileID: 1694086098}
-    - target: {fileID: 1952680461099565259, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_Color.b
-      value: 0.861404
-      objectReference: {fileID: 0}
-    - target: {fileID: 1952680461099565259, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
-      propertyPath: m_Color.g
-      value: 0.8254717
-      objectReference: {fileID: 0}
     - target: {fileID: 4804769553958149087, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: 'jumpParticles.Array.data[0]'
       value: 
@@ -86356,6 +86348,18 @@ PrefabInstance:
       propertyPath: 'jumpParticles.Array.data[15]'
       value: 
       objectReference: {fileID: 1653140191}
+    - target: {fileID: 7275861546505510607, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.9725491
+      objectReference: {fileID: 0}
+    - target: {fileID: 7275861546505510607, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.76470596
+      objectReference: {fileID: 0}
+    - target: {fileID: 7275861546505510607, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.3803922
+      objectReference: {fileID: 0}
     - target: {fileID: 9185260422042641768, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_Pivot.x
       value: 0
