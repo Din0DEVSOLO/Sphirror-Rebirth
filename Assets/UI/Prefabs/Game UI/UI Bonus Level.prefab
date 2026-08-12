@@ -1941,7 +1941,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.5707547, b: 0.66000384, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -4885,14 +4885,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8606033, g: 0.6556604, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.8}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300032, guid: 0fd21678280ad9c47aa2d32baf438c5d, type: 3}
+  m_Sprite: {fileID: 21300118, guid: 1e915459f31bcf9489b65a6772a8aca3, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5627,12 +5627,16 @@ PrefabInstance:
     m_TransformParent: {fileID: 6395108999137036203}
     m_Modifications:
     - target: {fileID: 7994729573854476860, guid: 032428d81191245d4ae5a23a0a301ae9, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7994729573854476860, guid: 032428d81191245d4ae5a23a0a301ae9, type: 3}
       propertyPath: m_Color.g
-      value: 0.747623
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7994729573854476860, guid: 032428d81191245d4ae5a23a0a301ae9, type: 3}
       propertyPath: m_Color.r
-      value: 0.6650944
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7994729573854476862, guid: 032428d81191245d4ae5a23a0a301ae9, type: 3}
       propertyPath: m_AnchorMax.x
@@ -5754,6 +5758,10 @@ PrefabInstance:
       propertyPath: stickControlPath
       value: <Gamepad>/leftStick
       objectReference: {fileID: 0}
+    - target: {fileID: 7994729574394115883, guid: 032428d81191245d4ae5a23a0a301ae9, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300098, guid: 1e915459f31bcf9489b65a6772a8aca3, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6039,11 +6047,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5255999745714295790, guid: 275b280c081e3406c94cdb832d875a59, type: 3}
       propertyPath: m_Color.b
-      value: 0.6367924
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5255999745714295790, guid: 275b280c081e3406c94cdb832d875a59, type: 3}
       propertyPath: m_Color.g
-      value: 0.6367924
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5255999745714295790, guid: 275b280c081e3406c94cdb832d875a59, type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9172598602197683105, guid: 275b280c081e3406c94cdb832d875a59, type: 3}
       propertyPath: jumpParticles.Array.size
@@ -6279,7 +6291,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3674666765974132521, guid: 138525cbdc81dea4ba98b80c3328fcd6, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 128.4983
+      value: 129.1433
       objectReference: {fileID: 0}
     - target: {fileID: 3674666765974132521, guid: 138525cbdc81dea4ba98b80c3328fcd6, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -6287,7 +6299,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3674666765974132521, guid: 138525cbdc81dea4ba98b80c3328fcd6, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 61.128593
+      value: 59.0317
       objectReference: {fileID: 0}
     - target: {fileID: 3905594062598309812, guid: 138525cbdc81dea4ba98b80c3328fcd6, type: 3}
       propertyPath: m_AnchorMax.x
