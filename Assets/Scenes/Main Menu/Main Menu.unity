@@ -2474,9 +2474,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7cf2e27f3659844ea3874603829ca84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GooglePlayManager
-  googlePlayButtonImage: {fileID: 1465305174}
-  errorPanel: {fileID: 1736159109}
-  errorDisplayTime: 3
 --- !u!114 &858735556
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4349,17 +4346,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
---- !u!114 &1465305174 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5920770547147110796, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
-  m_PrefabInstance: {fileID: 6953305653823139742}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1505701695
 GameObject:
   m_ObjectHideFlags: 0
@@ -4579,7 +4565,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Version \n1.2.1"
+  m_text: "Version \n1.2.2"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5538,6 +5524,18 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 955957172}
+    - target: {fileID: 388543408313593143, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 388543408313593143, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 565172060653408237, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 118
+      objectReference: {fileID: 0}
     - target: {fileID: 849791802885939650, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -5646,6 +5644,18 @@ PrefabInstance:
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
       objectReference: {fileID: 955957172}
+    - target: {fileID: 7280016562175162955, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280016562175162955, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280016562175162955, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7689470016177574035, guid: 5c8982c79b76bef4483e24662b493292, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
