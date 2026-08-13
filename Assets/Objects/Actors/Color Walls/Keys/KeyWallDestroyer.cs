@@ -31,6 +31,15 @@ public class KeyWallDestroyer : MonoBehaviour
 
     private void OnTriggerEnter(Collider other) // ИСПРАВЛЕНО: имя параметра изменено на other
     {
+        if (Key != null)
+        {
+            MeshRenderer mesh = Key.GetComponent<MeshRenderer>();
+            if (mesh != null)
+            {
+                mesh.enabled = false;
+            }
+        }
+
         // ====================================================================
         // НАЧАЛО БЛОКА АЧИВКИ С КЛЮЧОМ:
         Debug.Log("[KeyWallDestroyer] Игрок подобрал ключ! Проверяем ачивку...");
