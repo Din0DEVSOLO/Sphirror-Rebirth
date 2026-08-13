@@ -10105,7 +10105,7 @@ MonoBehaviour:
   Gem: 
   _scoreManager: {fileID: 0}
   btn: {fileID: 1737145218}
-  SceneName: Level 33
+  SceneName: Level 32
   GemColor: {r: 0, g: 0, b: 0, a: 0}
   OpenNextLevel: Open Level 33
 --- !u!224 &946720476 stripped

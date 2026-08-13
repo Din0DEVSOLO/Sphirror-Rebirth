@@ -23,6 +23,10 @@ public class KeyWallDestroyer : MonoBehaviour
         {
             source = gameObject.AddComponent<AudioSource>();
         }
+
+        // Устанавливаем стартовое значение X равным 90 градусам
+        Vector3 currentAngles = transform.rotation.eulerAngles;
+        transform.rotation = Quaternion.Euler(90f, currentAngles.y, currentAngles.z);
     }
 
     private void OnTriggerEnter(Collider other) // ИСПРАВЛЕНО: имя параметра изменено на other
@@ -80,5 +84,10 @@ public class KeyWallDestroyer : MonoBehaviour
         else if (transform.position == target && target.y == 0.1f)
             target.y = 1.39f;
         transform.Rotate(Vector3.up * tilt);
+
+        // Вращаем относительно ЛОКАЛЬНОЙ оси объекта (Space.Self используется по умолчанию)
+        // Теперь в инспекторе будут меняться все три оси (X, Y, Z), 
+        // так как объект крутится «внутри» своего повернутого состояния
+        transform.Rotate(Vector3.up * tilt, Space.Self);
     }
 }
