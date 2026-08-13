@@ -258,7 +258,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 58030499244347392
     m_Localized: "While you\u2019re on your path to victory, make sure to pick up
-      gem shards \nto gain  points and stars."
+      stars\nto gain  points and medals."
     m_Metadata:
       m_Items: []
   - m_Id: 58035346777640960
