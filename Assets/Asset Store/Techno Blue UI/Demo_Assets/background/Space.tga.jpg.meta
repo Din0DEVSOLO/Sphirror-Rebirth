@@ -8,7 +8,10 @@ AssetOrigin:
   assetPath: Assets/Techno Blue UI/Demo_Assets/background/Space.tga.jpg
   uploadId: 217580
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: 6691274177845831065
+    second: Space.tga_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,7 +118,29 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: Space.tga_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1080
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995ae31b96e2cdc50800000000000000
+      internalID: 6691274177845831065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
