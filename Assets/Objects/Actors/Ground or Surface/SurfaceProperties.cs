@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class SurfaceProperties : MonoBehaviour
 {
-    [Header("Модификаторы поверхности (1 = по умолчанию)")]
     [Tooltip("Множитель скорости (например, 0.4 для грязи, 1.5 для ускорителя)")]
     [SerializeField] private float speedMultiplier = 1f;
 
