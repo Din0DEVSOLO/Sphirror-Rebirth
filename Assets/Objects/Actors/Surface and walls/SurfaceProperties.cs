@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-
 public class SurfaceProperties : MonoBehaviour
 {
     [Tooltip("Множитель скорости (например, 0.4 для грязи, 1.5 для ускорителя)")]
@@ -48,8 +47,7 @@ public class SurfaceProperties : MonoBehaviour
             blue.playerSpeed *= speedMultiplier;
             blue.jumpHeight *= jumpMultiplier;
             blue.gravityValue *= gravityMultiplier;
-            blue.slipperiness = targetSlipperiness;
-            return; // Выходим, так как объект распознан
+            blue.slipperiness = targetSlipperiness; // Присваиваем скользкость напрямую
         }
 
         // 2. Проверяем, наступила ли КРАСНАЯ сфера
@@ -75,55 +73,31 @@ public class SurfaceProperties : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
-        // Возвращаем родные настройки СИНЕЙ сфере при выходе с пола
+        // Возвращаем исходные настройки СИНЕЙ сфере при выходе
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
-        if (blue != null && bluePlayers.TryGetValue(blue, out OriginalSettings blueBackup))
+        if (blue != null && bluePlayers.ContainsKey(blue))
         {
-            blue.playerSpeed = blueBackup.speed;
-            blue.jumpHeight = blueBackup.jump;
-            blue.gravityValue = blueBackup.gravity;
-            blue.slipperiness = blueBackup.slipperiness;
-            bluePlayers.Remove(blue);
-            return;
+            OriginalSettings original = bluePlayers[blue];
+            blue.playerSpeed = original.speed;
+            blue.jumpHeight = original.jump;
+            blue.gravityValue = original.gravity;
+            blue.slipperiness = original.slipperiness;
+
+            bluePlayers.Remove(blue); // Удаляем из списка отслеживания
         }
 
-        // Возвращаем родные настройки КРАСНОЙ сфере при выходе с пола
+        // Возвращаем исходные настройки КРАСНОЙ сфере при выходе
         RedSphereController red = other.GetComponent<RedSphereController>();
-        if (red != null && redPlayers.TryGetValue(red, out OriginalSettings redBackup))
+        if (red != null && redPlayers.ContainsKey(red))
         {
-            red.playerSpeed = redBackup.speed;
-            red.jumpHeight = redBackup.jump;
-            red.gravityValue = redBackup.gravity;
-            red.slipperiness = redBackup.slipperiness;
-            redPlayers.Remove(red);
-        }
-    }
+            OriginalSettings original = redPlayers[red];
+            red.playerSpeed = original.speed;
+            red.jumpHeight = original.jump;
+            red.gravityValue = original.gravity;
+            red.slipperiness = original.slipperiness;
 
-    private void OnDisable()
-    {
-        // Безопасный сброс для всех сфер, если пол отключили или удалили во время игры
-        foreach (var pair in bluePlayers)
-        {
-            if (pair.Key != null)
-            {
-                pair.Key.playerSpeed = pair.Value.speed;
-                pair.Key.jumpHeight = pair.Value.jump;
-                pair.Key.gravityValue = pair.Value.gravity;
-                pair.Key.slipperiness = pair.Value.slipperiness;
-            }
+            redPlayers.Remove(red); // Удаляем из списка отслеживания
         }
-        bluePlayers.Clear();
-
-        foreach (var pair in redPlayers)
-        {
-            if (pair.Key != null)
-            {
-                pair.Key.playerSpeed = pair.Value.speed;
-                pair.Key.jumpHeight = pair.Value.jump;
-                pair.Key.gravityValue = pair.Value.gravity;
-                pair.Key.slipperiness = pair.Value.slipperiness;
-            }
-        }
-        redPlayers.Clear();
     }
 }
+
