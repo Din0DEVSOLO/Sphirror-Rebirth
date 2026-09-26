@@ -127,3 +127,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SubstancesScript
   speedMultiplier: 3
   jumpMultiplier: 3
+  targetSlipperiness: 0.3

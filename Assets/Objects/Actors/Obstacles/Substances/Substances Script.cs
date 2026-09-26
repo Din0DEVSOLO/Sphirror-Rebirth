@@ -3,9 +3,11 @@ using UnityEngine;
 
 public class SubstancesScript : MonoBehaviour
 {
-    [SerializeField] private float speedMultiplier = 1f;
+    [SerializeField] private float speedMultiplier;
 
-    [SerializeField] private float jumpMultiplier = 1f;
+    [SerializeField] private float jumpMultiplier;
+
+    [Range(0.01f, 1f)][SerializeField] private float targetSlipperiness;
 
 
     // Словари для хранения исходных настроек вошедших персонажей (Синих и Красных)
@@ -36,6 +38,7 @@ public class SubstancesScript : MonoBehaviour
             // Применяем модификаторы этого пола к синей сфере
             blue.playerSpeed *= speedMultiplier;
             blue.jumpHeight *= jumpMultiplier;
+            blue.slipperiness = targetSlipperiness;
         }
 
         // 2. Проверяем, наступила ли КРАСНАЯ сфера
@@ -52,6 +55,7 @@ public class SubstancesScript : MonoBehaviour
             // Применяем модификаторы этого пола к красной сфере
             red.playerSpeed *= speedMultiplier;
             red.jumpHeight *= jumpMultiplier;
+            red.slipperiness = targetSlipperiness;
         }
     }
 
@@ -64,6 +68,7 @@ public class SubstancesScript : MonoBehaviour
             OriginalSettings original = bluePlayers[blue];
             blue.playerSpeed = original.speed;
             blue.jumpHeight = original.jump;
+            blue.slipperiness = targetSlipperiness;
             bluePlayers.Remove(blue); // Удаляем из списка отслеживания
         }
 
@@ -74,6 +79,7 @@ public class SubstancesScript : MonoBehaviour
             OriginalSettings original = redPlayers[red];
             red.playerSpeed = original.speed;
             red.jumpHeight = original.jump;
+            red.slipperiness = targetSlipperiness;
 
             redPlayers.Remove(red); // Удаляем из списка отслеживания
         }

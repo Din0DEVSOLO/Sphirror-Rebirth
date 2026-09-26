@@ -6685,6 +6685,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Slime
       objectReference: {fileID: 0}
+    - target: {fileID: 6685230177206863429, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
+      propertyPath: targetSlipperiness
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6897,12 +6901,8 @@ PrefabInstance:
       value: Ice puddle
       objectReference: {fileID: 0}
     - target: {fileID: 8117092526447718536, guid: e5627c721a59eb74399ed15b17b1255a, type: 3}
-      propertyPath: jumpMultiplier
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8117092526447718536, guid: e5627c721a59eb74399ed15b17b1255a, type: 3}
-      propertyPath: speedMultiplier
-      value: 3
+      propertyPath: targetSlipperiness
+      value: 0.3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
