@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class SubstancesScript : MonoBehaviour
@@ -8,6 +9,22 @@ public class SubstancesScript : MonoBehaviour
     [SerializeField] private float jumpMultiplier;
 
     [Range(0.01f, 1f)][SerializeField] private float targetSlipperiness;
+
+    private AudioSource SubstanceSoundSource;
+
+    [SerializeField] AudioClip SubstanceSoundClip;
+
+
+
+   private void Awake()
+    {
+        SubstanceSoundSource = GetComponent<AudioSource>();
+        if (SubstanceSoundSource == null)
+        {
+            SubstanceSoundSource = gameObject.AddComponent<AudioSource>();
+        }
+    }
+
 
 
     // Словари для хранения исходных настроек вошедших персонажей (Синих и Красных)
@@ -57,6 +74,10 @@ public class SubstancesScript : MonoBehaviour
             red.jumpHeight *= jumpMultiplier;
             red.slipperiness = targetSlipperiness;
         }
+
+        SubstanceSoundSource.clip = SubstanceSoundClip;
+        SubstanceSoundSource.Play();
+
     }
 
     private void OnTriggerExit(Collider other)

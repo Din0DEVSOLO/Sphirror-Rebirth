@@ -6686,9 +6686,9 @@ PrefabInstance:
       value: Slime
       objectReference: {fileID: 0}
     - target: {fileID: 6685230177206863429, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
-      propertyPath: targetSlipperiness
-      value: 1
-      objectReference: {fileID: 0}
+      propertyPath: SubstanceSoundClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 2b7977fe72652334a99b5d937f01c4a2, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6901,9 +6901,9 @@ PrefabInstance:
       value: Ice puddle
       objectReference: {fileID: 0}
     - target: {fileID: 8117092526447718536, guid: e5627c721a59eb74399ed15b17b1255a, type: 3}
-      propertyPath: targetSlipperiness
-      value: 0.3
-      objectReference: {fileID: 0}
+      propertyPath: SubstanceSoundClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 6c3320811832f3b4e80a31edb4346d2e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
