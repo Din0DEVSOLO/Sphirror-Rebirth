@@ -16,7 +16,7 @@ public class SubstancesScript : MonoBehaviour
 
 
 
-   private void Awake()
+    private void Awake()
     {
         SubstanceSoundSource = GetComponent<AudioSource>();
         if (SubstanceSoundSource == null)
@@ -27,11 +27,11 @@ public class SubstancesScript : MonoBehaviour
 
 
 
-    // Словари для хранения исходных настроек вошедших персонажей (Синих и Красных)
+    // Dictionaries to store the original settings of entered characters (Blue and Red)
     private Dictionary<BlueSphereController, OriginalSettings> bluePlayers = new Dictionary<BlueSphereController, OriginalSettings>();
     private Dictionary<RedSphereController, OriginalSettings> redPlayers = new Dictionary<RedSphereController, OriginalSettings>();
 
-    // Структура для сохранения "заводских" настроек
+    // Structure to save default "factory" settings
     private struct OriginalSettings
     {
         public float speed;
@@ -41,35 +41,35 @@ public class SubstancesScript : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        // 1. Проверяем, наступила ли СИНЯЯ сфера
+        // 1. Check if the BLUE sphere entered
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && !bluePlayers.ContainsKey(blue))
         {
-            // Запоминаем базовые настройки синей сферы
+            // Save the base settings of the blue sphere
             bluePlayers.Add(blue, new OriginalSettings
             {
                 speed = blue.playerSpeed,
                 jump = blue.jumpHeight,
             });
 
-            // Применяем модификаторы этого пола к синей сфере
+            // Apply this surface's modifiers to the blue sphere
             blue.playerSpeed *= speedMultiplier;
             blue.jumpHeight *= jumpMultiplier;
             blue.slipperiness = targetSlipperiness;
         }
 
-        // 2. Проверяем, наступила ли КРАСНАЯ сфера
+        // 2. Check if the RED sphere entered
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && !redPlayers.ContainsKey(red))
         {
-            // Запоминаем базовые настройки красной сферы
+            // Save the base settings of the red sphere
             redPlayers.Add(red, new OriginalSettings
             {
                 speed = red.playerSpeed,
                 jump = red.jumpHeight,
             });
 
-            // Применяем модификаторы этого пола к красной сфере
+            // Apply this surface's modifiers to the red sphere
             red.playerSpeed *= speedMultiplier;
             red.jumpHeight *= jumpMultiplier;
             red.slipperiness = targetSlipperiness;
@@ -82,18 +82,18 @@ public class SubstancesScript : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
-        // Возвращаем исходные настройки СИНЕЙ сфере при выходе
-        BlueSphereController blue = other.GetComponent<BlueSphereController>();
+        // Restore original settings to the BLUE sphere upon exiting
+        BlueSphereController blue = other.GetComponent<BlueSphereController>(); // Note: Kept your type structure
         if (blue != null && bluePlayers.ContainsKey(blue))
         {
             OriginalSettings original = bluePlayers[blue];
             blue.playerSpeed = original.speed;
             blue.jumpHeight = original.jump;
             blue.slipperiness = targetSlipperiness;
-            bluePlayers.Remove(blue); // Удаляем из списка отслеживания
+            bluePlayers.Remove(blue); // Remove from tracking list
         }
 
-        // Возвращаем исходные настройки КРАСНОЙ сфере при выходе
+        // Restore original settings to the RED sphere upon exiting
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && redPlayers.ContainsKey(red))
         {
@@ -102,7 +102,7 @@ public class SubstancesScript : MonoBehaviour
             red.jumpHeight = original.jump;
             red.slipperiness = targetSlipperiness;
 
-            redPlayers.Remove(red); // Удаляем из списка отслеживания
+            redPlayers.Remove(red); // Remove from tracking list
         }
     }
 }

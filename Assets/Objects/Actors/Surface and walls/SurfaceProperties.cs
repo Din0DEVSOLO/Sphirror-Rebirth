@@ -3,23 +3,23 @@ using UnityEngine;
 
 public class SurfaceProperties : MonoBehaviour
 {
-    [Tooltip("Множитель скорости (например, 0.4 для грязи, 1.5 для ускорителя)")]
+    [Tooltip("Speed multiplier (e.g., 0.4 for mud, 1.5 for boost pad)")]
     [SerializeField] private float speedMultiplier = 1f;
 
-    [Tooltip("Множитель прыжка (например, 2.5 для батута, 0 для запрета прыжков)")]
+    [Tooltip("Jump multiplier (e.g., 2.5 for trampoline, 0 to disable jumping)")]
     [SerializeField] private float jumpMultiplier = 1f;
 
-    [Tooltip("Множитель гравитации (например, 0.5 для зоны низкой гравитации)")]
+    [Tooltip("Gravity multiplier (e.g., 0.5 for low gravity zone)")]
     [SerializeField] private float gravityMultiplier = 1f;
 
-    [Tooltip("Степень скользкости зоны (1 = обычный пол, 0.1 = очень скользкий лед)")]
+    [Tooltip("Slipperiness level of the zone (1 = regular floor, 0.1 = very slippery ice)")]
     [Range(0.01f, 1f)][SerializeField] private float targetSlipperiness = 1f;
 
-    // Словари для хранения исходных настроек вошедших персонажей (Синих и Красных)
+    // Dictionaries to store the original settings of entered characters (Blue and Red)
     private Dictionary<BlueSphereController, OriginalSettings> bluePlayers = new Dictionary<BlueSphereController, OriginalSettings>();
     private Dictionary<RedSphereController, OriginalSettings> redPlayers = new Dictionary<RedSphereController, OriginalSettings>();
 
-    // Структура для сохранения "заводских" настроек
+    // Structure to save default "factory" settings
     private struct OriginalSettings
     {
         public float speed;
@@ -30,11 +30,11 @@ public class SurfaceProperties : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        // 1. Проверяем, наступила ли СИНЯЯ сфера
+        // 1. Check if the BLUE sphere entered
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && !bluePlayers.ContainsKey(blue))
         {
-            // Запоминаем базовые настройки синей сферы
+            // Save the base settings of the blue sphere
             bluePlayers.Add(blue, new OriginalSettings
             {
                 speed = blue.playerSpeed,
@@ -43,18 +43,18 @@ public class SurfaceProperties : MonoBehaviour
                 slipperiness = blue.slipperiness
             });
 
-            // Применяем модификаторы этого пола к синей сфере
+            // Apply this surface's modifiers to the blue sphere
             blue.playerSpeed *= speedMultiplier;
             blue.jumpHeight *= jumpMultiplier;
             blue.gravityValue *= gravityMultiplier;
-            blue.slipperiness = targetSlipperiness; // Присваиваем скользкость напрямую
+            blue.slipperiness = targetSlipperiness; // Assign slipperiness directly
         }
 
-        // 2. Проверяем, наступила ли КРАСНАЯ сфера
+        // 2. Check if the RED sphere entered
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && !redPlayers.ContainsKey(red))
         {
-            // Запоминаем базовые настройки красной сферы
+            // Save the base settings of the red sphere
             redPlayers.Add(red, new OriginalSettings
             {
                 speed = red.playerSpeed,
@@ -63,7 +63,7 @@ public class SurfaceProperties : MonoBehaviour
                 slipperiness = red.slipperiness
             });
 
-            // Применяем модификаторы этого пола к красной сфере
+            // Apply this surface's modifiers to the red sphere
             red.playerSpeed *= speedMultiplier;
             red.jumpHeight *= jumpMultiplier;
             red.gravityValue *= gravityMultiplier;
@@ -73,7 +73,7 @@ public class SurfaceProperties : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
-        // Возвращаем исходные настройки СИНЕЙ сфере при выходе
+        // Restore original settings to the BLUE sphere upon exiting
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && bluePlayers.ContainsKey(blue))
         {
@@ -83,10 +83,10 @@ public class SurfaceProperties : MonoBehaviour
             blue.gravityValue = original.gravity;
             blue.slipperiness = original.slipperiness;
 
-            bluePlayers.Remove(blue); // Удаляем из списка отслеживания
+            bluePlayers.Remove(blue); // Remove from tracking list
         }
 
-        // Возвращаем исходные настройки КРАСНОЙ сфере при выходе
+        // Restore original settings to the RED sphere upon exiting
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && redPlayers.ContainsKey(red))
         {
@@ -96,8 +96,9 @@ public class SurfaceProperties : MonoBehaviour
             red.gravityValue = original.gravity;
             red.slipperiness = original.slipperiness;
 
-            redPlayers.Remove(red); // Удаляем из списка отслеживания
+            redPlayers.Remove(red); // Remove from tracking list
         }
     }
 }
+
 

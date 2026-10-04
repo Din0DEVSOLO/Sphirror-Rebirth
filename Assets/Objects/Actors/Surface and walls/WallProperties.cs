@@ -3,16 +3,16 @@ using UnityEngine;
 
 public class WallTriggerProperties : MonoBehaviour
 {
-    [Tooltip("Множитель скорости (например, 0 — шарик намертво прилипнет к стене, 2 — ускорится)")]
+    [Tooltip("Speed multiplier (e.g., 0 — the ball will stick completely to the wall, 2 — it will accelerate)")]
     [SerializeField] private float speedMultiplier = 1f;
 
-    [Tooltip("Множитель прыжка (например, 0 — запретит прыгать от стены, 3 — позволит сделать мощный отскок вверх)")]
+    [Tooltip("Jump multiplier (e.g., 0 — disables jumping off the wall, 3 — allows a powerful bounce upward)")]
     [SerializeField] private float jumpMultiplier = 1f;
 
-    [Tooltip("Множитель гравитации (например, 0 — отключит гравитацию, и шарик не будет сползать со стены вниз)")]
+    [Tooltip("Gravity multiplier (e.g., 0 — disables gravity, preventing the ball from sliding down the wall)")]
     [SerializeField] private float gravityMultiplier = 1f;
 
-    // Словари для хранения исходных настроек вошедших персонажей
+    // Dictionaries to store the original settings of entered characters
     private Dictionary<BlueSphereController, OriginalSettings> bluePlayers = new Dictionary<BlueSphereController, OriginalSettings>();
     private Dictionary<RedSphereController, OriginalSettings> redPlayers = new Dictionary<RedSphereController, OriginalSettings>();
 
@@ -25,7 +25,7 @@ public class WallTriggerProperties : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        // 1. Проверяем СИНЮЮ сферу
+        // 1. Check the BLUE sphere
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && !bluePlayers.ContainsKey(blue))
         {
@@ -41,7 +41,7 @@ public class WallTriggerProperties : MonoBehaviour
             blue.gravityValue *= gravityMultiplier;
         }
 
-        // 2. Проверяем КРАСНУЮ сферу
+        // 2. Check the RED sphere
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && !redPlayers.ContainsKey(red))
         {
@@ -60,7 +60,7 @@ public class WallTriggerProperties : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
-        // Возвращаем настройки СИНЕЙ сфере при отходе от стены
+        // Restore settings to the BLUE sphere upon moving away from the wall
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && bluePlayers.ContainsKey(blue))
         {
@@ -72,7 +72,7 @@ public class WallTriggerProperties : MonoBehaviour
             bluePlayers.Remove(blue);
         }
 
-        // Возвращаем настройки КРАСНОЙ сфере при отходе от стены
+        // Restore settings to the RED sphere upon moving away from the wall
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && redPlayers.ContainsKey(red))
         {
@@ -85,4 +85,5 @@ public class WallTriggerProperties : MonoBehaviour
         }
     }
 }
+
 
