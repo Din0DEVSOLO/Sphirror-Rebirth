@@ -1,34 +1,27 @@
-using UnityEngine;
-using System.Text;
-
-// Директивы для плагина Google Play Games (активны только на Android)
-#if UNITY_ANDROID
 using GooglePlayGames;
 using GooglePlayGames.BasicApi;
 using GooglePlayGames.BasicApi.SavedGame;
-#endif
+using UnityEngine;
+using System.Text;
 
 public class GooglePlayManager : MonoBehaviour
 {
     private const string SaveName = "SphirrorRebirthSave";
 
-    void Awake()
+
+
+     void Awake()
     {
-#if UNITY_ANDROID
         PlayGamesPlatform.DebugLogEnabled = true;
         PlayGamesPlatform.Activate();
-#endif
     }
 
+    
     public void SignInToGooglePlay()
     {
-#if UNITY_ANDROID
-        Debug.Log("[GooglePlay] Попытка авторизации в Google Play Игры...");
         PlayGamesPlatform.Instance.Authenticate(ProcessAuthentication);
-#endif
     }
 
-#if UNITY_ANDROID
     private void ProcessAuthentication(SignInStatus status)
     {
         if (status == SignInStatus.Success)
@@ -41,15 +34,10 @@ public class GooglePlayManager : MonoBehaviour
             Debug.LogError("[GooglePlay] Ошибка входа, статус: " + status);
         }
     }
-#endif
 
     public bool IsPlayerLoggedIn()
     {
-#if UNITY_ANDROID
         return PlayGamesPlatform.Instance.IsAuthenticated();
-#else
-        return false;
-#endif
     }
 
     // ==========================================
@@ -59,7 +47,6 @@ public class GooglePlayManager : MonoBehaviour
     {
         if (Application.internetReachability == NetworkReachability.NotReachable || !IsPlayerLoggedIn()) return;
 
-#if UNITY_ANDROID
         byte[] dataToSave = Encoding.UTF8.GetBytes(jsonData);
         ISavedGameClient savedGameClient = PlayGamesPlatform.Instance.SavedGame;
 
@@ -83,14 +70,12 @@ public class GooglePlayManager : MonoBehaviour
                 }
             }
         );
-#endif
     }
 
     public void LoadGameFromCloud()
     {
         if (!IsPlayerLoggedIn()) return;
 
-#if UNITY_ANDROID
         ISavedGameClient savedGameClient = PlayGamesPlatform.Instance.SavedGame;
 
         savedGameClient.OpenWithAutomaticConflictResolution(
@@ -108,14 +93,11 @@ public class GooglePlayManager : MonoBehaviour
                             {
                                 PlayerPrefs.SetString("SaveKey", loadedJson);
                                 PlayerPrefs.Save();
-                                Debug.Log("[GooglePlay] Сохранение успешно загружено из облака и записано в PlayerPrefs!");
                             }
                         }
                     });
                 }
             }
         );
-#endif
     }
 }
-
