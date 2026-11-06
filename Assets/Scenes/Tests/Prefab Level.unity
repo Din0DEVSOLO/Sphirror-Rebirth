@@ -6685,10 +6685,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Slime
       objectReference: {fileID: 0}
-    - target: {fileID: 6685230177206863429, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
-      propertyPath: SubstanceSoundClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 2b7977fe72652334a99b5d937f01c4a2, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
