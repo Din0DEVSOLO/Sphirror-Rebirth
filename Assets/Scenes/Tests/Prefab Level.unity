@@ -1079,6 +1079,32 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &457899736 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5986201288351841723, guid: e5627c721a59eb74399ed15b17b1255a, type: 3}
+  m_PrefabInstance: {fileID: 5411876652780220204}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &457899739
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 457899736}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 2, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &464179835 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 385025476540322770, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
@@ -6900,10 +6926,14 @@ PrefabInstance:
       propertyPath: SubstanceSoundClip
       value: 
       objectReference: {fileID: 8300000, guid: 6c3320811832f3b4e80a31edb4346d2e, type: 3}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5264365773945858631, guid: e5627c721a59eb74399ed15b17b1255a, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5986201288351841723, guid: e5627c721a59eb74399ed15b17b1255a, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 457899739}
   m_SourcePrefab: {fileID: 100100000, guid: e5627c721a59eb74399ed15b17b1255a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

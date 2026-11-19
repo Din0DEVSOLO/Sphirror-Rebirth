@@ -929,11 +929,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 757643190323394730, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
       propertyPath: m_LocalScale.x
-      value: 22.968845
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 757643190323394730, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
       propertyPath: m_LocalScale.z
-      value: 14.4763
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 757643190323394730, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -978,6 +978,14 @@ PrefabInstance:
     - target: {fileID: 3259253464391643105, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
       propertyPath: m_Name
       value: Slime (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6267073876072535482, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
+      propertyPath: m_Size.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6267073876072535482, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
+      propertyPath: m_Size.z
+      value: 0.9
       objectReference: {fileID: 0}
     - target: {fileID: 8295996135102969195, guid: a11340828ecdd1f4ea00ea8d861464fb, type: 3}
       propertyPath: m_Radius

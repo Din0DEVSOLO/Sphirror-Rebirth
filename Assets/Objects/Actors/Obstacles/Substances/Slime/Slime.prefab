@@ -11,9 +11,9 @@ GameObject:
   - component: {fileID: 757643190323394730}
   - component: {fileID: 6735592173355508812}
   - component: {fileID: 817033535201454851}
-  - component: {fileID: 8295996135102969195}
-  - component: {fileID: 6685230177206863429}
+  - component: {fileID: 6267073876072535482}
   - component: {fileID: 1321790365603755436}
+  - component: {fileID: 6685230177206863429}
   m_Layer: 0
   m_Name: Slime
   m_TagString: Untagged
@@ -93,8 +93,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!135 &8295996135102969195
-SphereCollider:
+--- !u!65 &6267073876072535482
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -112,24 +112,8 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.5
+  m_Size: {x: 1, y: 2, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &6685230177206863429
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3259253464391643105}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06487ebeede27f543ab6386d7373cf08, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SubstancesScript
-  speedMultiplier: 0.1
-  jumpMultiplier: 0.1
-  targetSlipperiness: 1
-  SubstanceSoundClip: {fileID: 8300000, guid: 2b7977fe72652334a99b5d937f01c4a2, type: 3}
 --- !u!82 &1321790365603755436
 AudioSource:
   m_ObjectHideFlags: 0
@@ -227,3 +211,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &6685230177206863429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3259253464391643105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06487ebeede27f543ab6386d7373cf08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SubstancesScript
+  speedMultiplier: 0.1
+  jumpMultiplier: 0.1
+  targetSlipperiness: 1
+  SubstanceSoundClip: {fileID: 8300000, guid: 2b7977fe72652334a99b5d937f01c4a2, type: 3}
