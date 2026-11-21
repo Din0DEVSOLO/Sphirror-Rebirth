@@ -20,7 +20,7 @@ public class MagnetKernelBlink : MonoBehaviour
     // Настройки частого ярко-красного мигания при срабатывании
     private float activeRedSpeed = 3.5f; // В ~4.5 раза чаще оранжевого
     private Color activeRedColor = new Color(1f, 0.02f, 0.02f); // Ярко-красный
-    private float activeRedIntensity = 1f; // Пиковая яркость свечения
+    private float activeRedIntensity = 4f; // Пиковая яркость свечения
 
     // Список объектов с нужными тегами внутри триггера
     private HashSet<Collider> targetsInTrigger = new HashSet<Collider>();
