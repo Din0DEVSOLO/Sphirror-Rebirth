@@ -1,20 +1,14 @@
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class SubstancesScript : MonoBehaviour
 {
-    [SerializeField] private float speedMultiplier;
-
-    [SerializeField] private float jumpMultiplier;
-
-    [Range(0.01f, 1f)][SerializeField] private float targetSlipperiness;
+    [SerializeField] private float speedMultiplier = 1f;
+    [SerializeField] private float jumpMultiplier = 1f;
+    [Range(0.01f, 1f)][SerializeField] private float targetSlipperiness = 1f;
 
     private AudioSource SubstanceSoundSource;
-
-    [SerializeField] AudioClip SubstanceSoundClip;
-
-
+    [SerializeField] private AudioClip SubstanceSoundClip;
 
     private void Awake()
     {
@@ -23,9 +17,11 @@ public class SubstancesScript : MonoBehaviour
         {
             SubstanceSoundSource = gameObject.AddComponent<AudioSource>();
         }
+
+        // Настраиваем AudioSource на зацикленный режим без автостарта
+        SubstanceSoundSource.playOnAwake = false;
+        SubstanceSoundSource.loop = true;
     }
-
-
 
     // Dictionaries to store the original settings of entered characters (Blue and Red)
     private Dictionary<BlueSphereController, OriginalSettings> bluePlayers = new Dictionary<BlueSphereController, OriginalSettings>();
@@ -36,61 +32,73 @@ public class SubstancesScript : MonoBehaviour
     {
         public float speed;
         public float jump;
+        public float slipperiness;
+    }
 
+    private void Update()
+    {
+        // На случай, если объект игрока был удален/выключен прямо внутри триггера
+        CheckAndStopSoundIfEmpty();
     }
 
     private void OnTriggerEnter(Collider other)
     {
+        bool playerEntered = false;
+
         // 1. Check if the BLUE sphere entered
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && !bluePlayers.ContainsKey(blue))
         {
-            // Save the base settings of the blue sphere
             bluePlayers.Add(blue, new OriginalSettings
             {
                 speed = blue.playerSpeed,
                 jump = blue.jumpHeight,
+                slipperiness = blue.slipperiness
             });
 
-            // Apply this surface's modifiers to the blue sphere
             blue.playerSpeed *= speedMultiplier;
             blue.jumpHeight *= jumpMultiplier;
             blue.slipperiness = targetSlipperiness;
+            playerEntered = true;
         }
 
         // 2. Check if the RED sphere entered
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && !redPlayers.ContainsKey(red))
         {
-            // Save the base settings of the red sphere
             redPlayers.Add(red, new OriginalSettings
             {
                 speed = red.playerSpeed,
                 jump = red.jumpHeight,
+                slipperiness = red.slipperiness
             });
 
-            // Apply this surface's modifiers to the red sphere
             red.playerSpeed *= speedMultiplier;
             red.jumpHeight *= jumpMultiplier;
             red.slipperiness = targetSlipperiness;
+            playerEntered = true;
         }
 
-        SubstanceSoundSource.clip = SubstanceSoundClip;
-        SubstanceSoundSource.Play();
-
+        // Запускаем зацикленный звук, если вошел игрок и звук еще не играет
+        if (playerEntered && SubstanceSoundClip != null && !SubstanceSoundSource.isPlaying)
+        {
+            SubstanceSoundSource.clip = SubstanceSoundClip;
+            SubstanceSoundSource.loop = true;
+            SubstanceSoundSource.Play();
+        }
     }
 
     private void OnTriggerExit(Collider other)
     {
         // Restore original settings to the BLUE sphere upon exiting
-        BlueSphereController blue = other.GetComponent<BlueSphereController>(); // Note: Kept your type structure
+        BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && bluePlayers.ContainsKey(blue))
         {
             OriginalSettings original = bluePlayers[blue];
             blue.playerSpeed = original.speed;
             blue.jumpHeight = original.jump;
-            blue.slipperiness = targetSlipperiness;
-            bluePlayers.Remove(blue); // Remove from tracking list
+            blue.slipperiness = original.slipperiness;
+            bluePlayers.Remove(blue);
         }
 
         // Restore original settings to the RED sphere upon exiting
@@ -100,10 +108,22 @@ public class SubstancesScript : MonoBehaviour
             OriginalSettings original = redPlayers[red];
             red.playerSpeed = original.speed;
             red.jumpHeight = original.jump;
-            red.slipperiness = targetSlipperiness;
+            red.slipperiness = original.slipperiness;
+            redPlayers.Remove(red);
+        }
 
-            redPlayers.Remove(red); // Remove from tracking list
+        // Останавливаем звук, если внутри не осталось ни одного игрока
+        CheckAndStopSoundIfEmpty();
+    }
+
+    private void CheckAndStopSoundIfEmpty()
+    {
+        if (bluePlayers.Count == 0 && redPlayers.Count == 0)
+        {
+            if (SubstanceSoundSource != null && SubstanceSoundSource.isPlaying)
+            {
+                SubstanceSoundSource.Stop();
+            }
         }
     }
 }
-
