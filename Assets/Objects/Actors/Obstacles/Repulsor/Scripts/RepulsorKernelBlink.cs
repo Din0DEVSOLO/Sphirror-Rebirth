@@ -42,7 +42,7 @@ public class RepulsorKernelBlink : MonoBehaviour
         }
     }
 
-    private void Update()
+    private void LateUpdate()
     {
         if (mat == null) return;
 
