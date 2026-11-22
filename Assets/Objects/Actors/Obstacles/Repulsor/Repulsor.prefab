@@ -81,7 +81,7 @@ GameObject:
   - component: {fileID: 3253695410703884823}
   - component: {fileID: 5361046830663297065}
   - component: {fileID: 3156829526351168142}
-  - component: {fileID: 9125394734354759668}
+  - component: {fileID: 2825743441736123237}
   - component: {fileID: 5263654481081192001}
   - component: {fileID: 3183912367274380739}
   m_Layer: 0
@@ -99,13 +99,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 428216326740092904}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.052883897, y: -0, z: -0, w: 0.9986007}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.28, y: 5.65, z: -0.02}
   m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6521124658114305754}
-  m_LocalEulerAnglesHint: {x: -6.063, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &3253695410703884823
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -186,8 +186,8 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
---- !u!135 &9125394734354759668
-SphereCollider:
+--- !u!65 &2825743441736123237
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -205,7 +205,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 3.2
+  m_Size: {x: 6, y: 2, z: 6}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &5263654481081192001
 MonoBehaviour:
@@ -220,12 +220,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RepulsorKernelBlink
   RepulsorSound: {fileID: 8300000, guid: f516947260b153d438058029a7350af1, type: 3}
-  speed: 0.8
-  glowColor: {r: 0, g: 0.21365154, b: 0.990566, a: 1}
-  intensity: 0.5
-  activeOceanSpeed: 3.5
-  activeOceanColor: {r: 0, g: 0.5, b: 1, a: 1}
-  activeOceanIntensity: 1
 --- !u!82 &3183912367274380739
 AudioSource:
   m_ObjectHideFlags: 0
