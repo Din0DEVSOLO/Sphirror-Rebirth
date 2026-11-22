@@ -4,7 +4,7 @@ public class Repulsor : MonoBehaviour
 {
     [Header("Настройки отталкивателя")]
     [Tooltip("Скорость отталкивания (метров в секунду)")]
-    private float pushSpeed = 10f;
+    private float pushSpeed = 25f;
 
     [Tooltip("Усиливать ли отталкивание ближе к центру (у ядра толкает сильнее, с краю слабее)")]
     private bool distanceFalloff = true;
