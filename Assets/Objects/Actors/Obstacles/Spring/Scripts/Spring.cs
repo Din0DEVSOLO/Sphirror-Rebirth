@@ -5,13 +5,13 @@ public class Spring : MonoBehaviour
 {
     [Header("Настройки отталкивателя")]
     [Tooltip("Начальная скорость выброса (чем больше, тем дальше улетит)")]
-    private float pushSpeed = 70f;
+    [SerializeField] private float pushSpeed = 70f;
 
     [Tooltip("Дополнительный подброс вверх (помогает лететь дальше и не тереться об пол)")]
-    private float upwardBoost = 7f;
+    [SerializeField] private float upwardBoost = 7f;
 
     [Tooltip("Сопротивление воздуха/торможение (чем МЕНЬШЕ число, тем ДАЛЬШЕ полёт)")]
-    private float drag = 7f;
+    [SerializeField] private float drag = 7f;
 
     [Tooltip("Толкать только по горизонтали (игнорировать ось Y)")]
     private bool ignoreY = true;

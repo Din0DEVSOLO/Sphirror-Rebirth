@@ -4,7 +4,7 @@ public class Magnet : MonoBehaviour
 {
     [Header("Настройки магнита")]
     [Tooltip("Скорость притяжения (метров в секунду)")]
-    private float pullSpeed = 25f;
+    [SerializeField] private float pullSpeed = 25f;
 
     [Tooltip("Усиливать ли притяжение ближе к центру магнита")]
     private bool distanceFalloff = true;
