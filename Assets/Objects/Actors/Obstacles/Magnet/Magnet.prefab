@@ -69,6 +69,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c2e7a3d094eff147a556e79c2274d58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Magnet
+  pullSpeed: 25
 --- !u!1 &3383784781558304174
 GameObject:
   m_ObjectHideFlags: 0
@@ -431,7 +432,7 @@ AudioSource:
   m_GameObject: {fileID: 8233350869101966334}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 4196034250366118402, guid: 0023579e47bbc5d4b98c2394d021184f, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1

@@ -147,7 +147,7 @@ AudioSource:
   m_GameObject: {fileID: 2296129631070753220}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 4196034250366118402, guid: 0023579e47bbc5d4b98c2394d021184f, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
@@ -431,3 +431,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd7559debde703048a0dd364dc09e0e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Spring
+  pushSpeed: 70
+  upwardBoost: 7
+  drag: 7
