@@ -15,12 +15,12 @@ public class MagnetKernelBlink : MonoBehaviour
     // Настройки спокойного оранжевого мигания
     private float speed = 0.8f;
     private Color glowColor = new Color(1f, 0.2190538f, 0f); // Насыщенный оранжевый
-    private float intensity = 1f;
+    private float intensity = 0.5f;
 
     // Настройки частого ярко-красного мигания при срабатывании
     private float activeRedSpeed = 3.5f; // В ~4.5 раза чаще оранжевого
     private Color activeRedColor = new Color(1f, 0.02f, 0.02f); // Ярко-красный
-    private float activeRedIntensity = 4f; // Пиковая яркость свечения
+    private float activeRedIntensity = 5f; // Пиковая яркость свечения
 
     // Список объектов с нужными тегами внутри триггера
     private HashSet<Collider> targetsInTrigger = new HashSet<Collider>();

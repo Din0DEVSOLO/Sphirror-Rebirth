@@ -10,7 +10,7 @@ public class Repulsor : MonoBehaviour
     private bool distanceFalloff = true;
 
     [Tooltip("Толкать только по горизонтали (игнорировать ось Y)")]
-    private bool ignoreY = false;
+    private bool ignoreY = true;
 
     private SphereCollider triggerCollider;
 

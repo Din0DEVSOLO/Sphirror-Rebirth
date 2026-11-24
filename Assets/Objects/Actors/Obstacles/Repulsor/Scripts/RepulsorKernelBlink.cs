@@ -13,13 +13,13 @@ public class RepulsorKernelBlink : MonoBehaviour
 
     // Настройки спокойного оранжевого мигания
     private float speed = 0.8f;
-    private Color glowColor = new Color(1f, 0.2136515f, 0.990566f); // Насыщенный оранжевый
+    private Color glowColor = new Color(0f, 0.04619002f, 1f); // Насыщенный оранжевый
     private float intensity = 0.5f;
 
     // Настройки частого ярко-красного мигания при срабатывании
     private float activeOceanSpeed = 3.5f; // В ~4.5 раза чаще оранжевого
-    private Color activeOceanColor = new Color(0f, 0.5f, 1f); // Ярко-синий
-    private float activeOceanIntensity = 1f; // Пиковая яркость свечения
+    private Color activeOceanColor = new Color(0f, 0.9102712f, 1f); // Ярко-синий
+    private float activeOceanIntensity = 5f; // Пиковая яркость свечения
 
     // Список объектов с нужными тегами внутри триггера
     private HashSet<Collider> targetsInTrigger = new HashSet<Collider>();

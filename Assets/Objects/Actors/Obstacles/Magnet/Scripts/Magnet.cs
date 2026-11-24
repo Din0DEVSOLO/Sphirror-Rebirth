@@ -10,7 +10,7 @@ public class Magnet : MonoBehaviour
     private bool distanceFalloff = true;
 
     [Tooltip("Притягивать только по горизонтали (игнорировать ось Y)")]
-    private bool ignoreY = false;
+    private bool ignoreY = true;
 
     private SphereCollider triggerCollider;
 
