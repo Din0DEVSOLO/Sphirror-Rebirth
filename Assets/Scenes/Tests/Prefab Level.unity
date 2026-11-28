@@ -1005,18 +1005,6 @@ PrefabInstance:
       value: Magnet
       objectReference: {fileID: 0}
     - target: {fileID: 6409161343507879180, guid: ef596d96e9978d34baf05661db5a0bd0, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 6409161343507879180, guid: ef596d96e9978d34baf05661db5a0bd0, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 6409161343507879180, guid: ef596d96e9978d34baf05661db5a0bd0, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 6409161343507879180, guid: ef596d96e9978d34baf05661db5a0bd0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.44134
       objectReference: {fileID: 0}
@@ -1056,6 +1044,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8179691327897214755, guid: ef596d96e9978d34baf05661db5a0bd0, type: 3}
+      propertyPath: magnetSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 81f072ce7463ebe40839c70f8394da29, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
