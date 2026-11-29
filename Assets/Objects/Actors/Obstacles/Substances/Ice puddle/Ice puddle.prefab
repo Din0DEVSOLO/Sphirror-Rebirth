@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2268784108879119212}
   - component: {fileID: 2882889338319567754}
   - component: {fileID: 4968858885093905605}
-  - component: {fileID: 5264365773945858631}
+  - component: {fileID: 966647712852059932}
   - component: {fileID: 4617196760762025671}
   - component: {fileID: 8117092526447718536}
   m_Layer: 0
@@ -93,8 +93,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!135 &5264365773945858631
-SphereCollider:
+--- !u!65 &966647712852059932
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -112,7 +112,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.5
+  m_Size: {x: 1, y: 2, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!82 &4617196760762025671
 AudioSource:
