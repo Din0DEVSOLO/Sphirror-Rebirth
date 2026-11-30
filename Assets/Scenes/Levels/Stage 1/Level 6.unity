@@ -5693,6 +5693,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6273710638168187687, guid: abb3b30708997eb428c8f650507712a9, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6273710638168187687, guid: abb3b30708997eb428c8f650507712a9, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 75679cb9ee3a8f74ba355ad67703c465, type: 2}
