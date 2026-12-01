@@ -316,7 +316,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 0.48199657, g: 0.28746885, b: 0.6415094, a: 1}
+  m_Color: {r: 0.3952004, g: 0.9607843, b: 0.3686274, a: 1}
   m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
@@ -2564,7 +2564,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1a59258ccfe03f848b0d540a4fe98387, type: 2}
+  - {fileID: 2100000, guid: 657d70d9fcb77db4798f1fa1ce7fd0ca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
