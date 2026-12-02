@@ -3,12 +3,17 @@ using UnityEngine;
 
 public class SubstancesScript : MonoBehaviour
 {
+    [Header("Surface Settings")]
     [SerializeField] private float speedMultiplier = 1f;
     [SerializeField] private float jumpMultiplier = 1f;
     [Range(0.01f, 1f)][SerializeField] private float targetSlipperiness = 1f;
 
-    private AudioSource SubstanceSoundSource;
+    [Header("Audio Settings")]
     [SerializeField] private AudioClip SubstanceSoundClip;
+    [Tooltip("Минимальная скорость по оси X, при которой включается звук")]
+    [SerializeField] private float minMoveThreshold = 0.05f;
+
+    private AudioSource SubstanceSoundSource;
 
     private void Awake()
     {
@@ -18,34 +23,31 @@ public class SubstancesScript : MonoBehaviour
             SubstanceSoundSource = gameObject.AddComponent<AudioSource>();
         }
 
-        // Настраиваем AudioSource на зацикленный режим без автостарта
         SubstanceSoundSource.playOnAwake = false;
         SubstanceSoundSource.loop = true;
     }
 
-    // Dictionaries to store the original settings of entered characters (Blue and Red)
     private Dictionary<BlueSphereController, OriginalSettings> bluePlayers = new Dictionary<BlueSphereController, OriginalSettings>();
     private Dictionary<RedSphereController, OriginalSettings> redPlayers = new Dictionary<RedSphereController, OriginalSettings>();
 
-    // Structure to save default "factory" settings
-    private struct OriginalSettings
+    // Заменили struct на class, чтобы удобно обновлять lastX прямо в словаре
+    private class OriginalSettings
     {
         public float speed;
         public float jump;
         public float slipperiness;
+        public Rigidbody rb;
+        public float lastX;
     }
 
     private void Update()
     {
-        // На случай, если объект игрока был удален/выключен прямо внутри триггера
-        CheckAndStopSoundIfEmpty();
+        UpdateMovementSound();
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        bool playerEntered = false;
-
-        // 1. Check if the BLUE sphere entered
+        // 1. Вход СИНЕГО шарика
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && !bluePlayers.ContainsKey(blue))
         {
@@ -53,16 +55,17 @@ public class SubstancesScript : MonoBehaviour
             {
                 speed = blue.playerSpeed,
                 jump = blue.jumpHeight,
-                slipperiness = blue.slipperiness
+                slipperiness = blue.slipperiness,
+                rb = blue.GetComponent<Rigidbody>(),
+                lastX = blue.transform.position.x
             });
 
             blue.playerSpeed *= speedMultiplier;
             blue.jumpHeight *= jumpMultiplier;
             blue.slipperiness = targetSlipperiness;
-            playerEntered = true;
         }
 
-        // 2. Check if the RED sphere entered
+        // 2. Вход КРАСНОГО шарика
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && !redPlayers.ContainsKey(red))
         {
@@ -70,27 +73,20 @@ public class SubstancesScript : MonoBehaviour
             {
                 speed = red.playerSpeed,
                 jump = red.jumpHeight,
-                slipperiness = red.slipperiness
+                slipperiness = red.slipperiness,
+                rb = red.GetComponent<Rigidbody>(),
+                lastX = red.transform.position.x
             });
 
             red.playerSpeed *= speedMultiplier;
             red.jumpHeight *= jumpMultiplier;
             red.slipperiness = targetSlipperiness;
-            playerEntered = true;
-        }
-
-        // Запускаем зацикленный звук, если вошел игрок и звук еще не играет
-        if (playerEntered && SubstanceSoundClip != null && !SubstanceSoundSource.isPlaying)
-        {
-            SubstanceSoundSource.clip = SubstanceSoundClip;
-            SubstanceSoundSource.loop = true;
-            SubstanceSoundSource.Play();
         }
     }
 
     private void OnTriggerExit(Collider other)
     {
-        // Restore original settings to the BLUE sphere upon exiting
+        // Выход СИНЕГО шарика
         BlueSphereController blue = other.GetComponent<BlueSphereController>();
         if (blue != null && bluePlayers.ContainsKey(blue))
         {
@@ -101,7 +97,7 @@ public class SubstancesScript : MonoBehaviour
             bluePlayers.Remove(blue);
         }
 
-        // Restore original settings to the RED sphere upon exiting
+        // Выход КРАСНОГО шарика
         RedSphereController red = other.GetComponent<RedSphereController>();
         if (red != null && redPlayers.ContainsKey(red))
         {
@@ -112,18 +108,71 @@ public class SubstancesScript : MonoBehaviour
             redPlayers.Remove(red);
         }
 
-        // Останавливаем звук, если внутри не осталось ни одного игрока
-        CheckAndStopSoundIfEmpty();
+        UpdateMovementSound();
     }
 
-    private void CheckAndStopSoundIfEmpty()
+    private void UpdateMovementSound()
     {
-        if (bluePlayers.Count == 0 && redPlayers.Count == 0)
+        if (SubstanceSoundSource == null || SubstanceSoundClip == null) return;
+
+        bool isAnyPlayerMovingX = false;
+
+        // Проверяем всех синих игроков внутри триггера
+        foreach (var pair in bluePlayers)
         {
-            if (SubstanceSoundSource != null && SubstanceSoundSource.isPlaying)
+            if (pair.Key == null) continue;
+            if (IsMovingOnX(pair.Key.transform, pair.Value))
+            {
+                isAnyPlayerMovingX = true;
+            }
+        }
+
+        // Проверяем всех красных игроков внутри триггера
+        foreach (var pair in redPlayers)
+        {
+            if (pair.Key == null) continue;
+            if (IsMovingOnX(pair.Key.transform, pair.Value))
+            {
+                isAnyPlayerMovingX = true;
+            }
+        }
+
+        // Управляем воспроизведением звука
+        if (isAnyPlayerMovingX)
+        {
+            if (!SubstanceSoundSource.isPlaying)
+            {
+                SubstanceSoundSource.clip = SubstanceSoundClip;
+                SubstanceSoundSource.Play();
+            }
+        }
+        else
+        {
+            if (SubstanceSoundSource.isPlaying)
             {
                 SubstanceSoundSource.Stop();
             }
         }
+    }
+
+    private bool IsMovingOnX(Transform playerTransform, OriginalSettings data)
+    {
+        float currentX = playerTransform.position.x;
+        float speedX = 0f;
+
+        if (data.rb != null)
+        {
+            // Примечание: в Unity 6 используется linearVelocity. 
+            // Если у тебя Unity 2022 или старше, замени linearVelocity на velocity.
+            speedX = Mathf.Abs(data.rb.linearVelocity.x);
+        }
+        else if (Time.deltaTime > 0f)
+        {
+            // Запасной вариант, если движение идет через Transform без Rigidbody
+            speedX = Mathf.Abs(currentX - data.lastX) / Time.deltaTime;
+        }
+
+        data.lastX = currentX;
+        return speedX > minMoveThreshold;
     }
 }

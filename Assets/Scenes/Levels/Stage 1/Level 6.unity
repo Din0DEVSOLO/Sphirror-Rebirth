@@ -147,8 +147,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 0.8301887, g: 0.8301887, b: 0.8301887, a: 1}
-  m_Intensity: 1
+  m_Color: {r: 0.83137256, g: 0.83137256, b: 0.83137256, a: 1}
+  m_Intensity: 0.3
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -210,13 +210,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 13809194}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.7256692, y: 0.10591905, z: 0.4551615, w: 0.50498855}
+  m_LocalRotation: {x: 0.71126604, y: -0.13330239, z: 0.16684002, w: 0.6696981}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 140.47, y: -84.372986, z: -52.686005}
+  m_LocalEulerAnglesHint: {x: 94.32901, y: -51.158997, z: -26.63501}
 --- !u!114 &13809197
 MonoBehaviour:
   m_ObjectHideFlags: 0
