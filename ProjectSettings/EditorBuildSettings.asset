@@ -27,16 +27,16 @@ EditorBuildSettings:
     path: Assets/Scenes/Stages/Last Stage.unity
     guid: 7be1cff4eaa25ee49bd603ee6cfae140
   - enabled: 1
-    path: Assets/Scenes/Levels/Stage 1/Level 1.unity
+    path: Assets/Scenes/Levels/Archive_Levels/_ArchiveLevel 1.unity
     guid: f0b58d3fb3db778458e759a3bc5d7689
   - enabled: 1
     path: Assets/Scenes/Levels/Stage 1/Bonus Level 1.unity
     guid: ac576c2eaadf62446ac7d24823f97bbb
   - enabled: 1
-    path: Assets/Scenes/Levels/Stage 1/Level 2.unity
+    path: Assets/Scenes/Levels/Stage 1/Level 1.unity
     guid: 12eb43232844890498b83c91ca556200
   - enabled: 1
-    path: Assets/Scenes/Levels/Stage 1/Level 3.unity
+    path: Assets/Scenes/Levels/Stage 1/Level 2.unity
     guid: 9496af937fb554047a1cf5159ea0a467
   - enabled: 1
     path: Assets/Scenes/Levels/Stage 1/Level 4.unity
