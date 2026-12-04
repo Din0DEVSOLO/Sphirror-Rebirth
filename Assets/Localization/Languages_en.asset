@@ -106,7 +106,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 6194198946492416
-    m_Localized: The Last Stage
+    m_Localized: Special level
     m_Metadata:
       m_Items: []
   - m_Id: 6195206623834112
@@ -114,8 +114,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 6196632284540928
-    m_Localized: "   To open last level, you must complete \n           all levels
-      and  find all gems!\n     "
+    m_Localized: "To open this level, you must find all gems!\n     \n     "
     m_Metadata:
       m_Items: []
   - m_Id: 6201508985024512

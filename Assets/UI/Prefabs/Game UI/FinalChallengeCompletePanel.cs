@@ -148,9 +148,9 @@ public class FinalChallengeCompletePanel : MonoBehaviour
         SceneManager.LoadScene("Main Menu");
     }
 
-    public void LastStagePressed()
+    public void PageSpecialLevelPressed()
     {
-        SceneManager.LoadScene("Last Stage");
+        SceneManager.LoadScene("Page Special level");
     }
 
     public void RestartFinalChallengePressed()

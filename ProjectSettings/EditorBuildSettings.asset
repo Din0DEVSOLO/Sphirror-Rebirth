@@ -24,7 +24,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Stages/Bonus Levels.unity
     guid: 2af153b772080e1438331419b3db8a86
   - enabled: 1
-    path: Assets/Scenes/Stages/Last Stage.unity
+    path: Assets/Scenes/Stages/Page Special level.unity
     guid: 7be1cff4eaa25ee49bd603ee6cfae140
   - enabled: 1
     path: Assets/Scenes/Levels/Basic Levels/Level 1.unity
@@ -240,7 +240,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Are you Ready for Last Sage/Are You Ready....unity
     guid: 2421f397b1aa2c44db45255f07bac9f3
   - enabled: 1
-    path: Assets/Scenes/Levels/Final Challenge/Final Challenge.unity
+    path: Assets/Scenes/Levels/Final Challenge/Special level.unity
     guid: dd9f881230cbb194f81f6bed1c5e68c0
   - enabled: 1
     path: Assets/Scenes/Cartoon/Cartoon.unity

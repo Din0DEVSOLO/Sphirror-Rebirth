@@ -1070,7 +1070,7 @@ GameObject:
   - component: {fileID: 282895634}
   - component: {fileID: 282895633}
   m_Layer: 5
-  m_Name: Last Level Button
+  m_Name: Special Level Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4637,7 +4637,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -743, y: 248}
+  m_AnchoredPosition: {x: -800, y: 217}
   m_SizeDelta: {x: 23, y: 89}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1039943725
@@ -4700,8 +4700,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "   To open last level, you must complete \n           all levels and 
-    find all gems!\n     "
+  m_text: "To open last level, you must find all gems!\n     "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4767,7 +4766,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: -8.740234, z: -1597.8638, w: -209.5299}
+  m_margin: {x: 0, y: -8.740234, z: -1728.9054, w: -209.5299}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -5539,7 +5538,7 @@ GameObject:
   - component: {fileID: 1252086040}
   - component: {fileID: 1252086042}
   m_Layer: 5
-  m_Name: Text The Last Stage
+  m_Name: Text Special Level
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5584,7 +5583,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The Last Stage
+  m_text: Special level
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -7185,7 +7184,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2074510585
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7596,7 +7595,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6126401007968071559, guid: bdf64711dc7c1074dae5bc5517c3571c, type: 3}
       propertyPath: sceneToLoad
-      value: Final Challenge
+      value: Special level
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

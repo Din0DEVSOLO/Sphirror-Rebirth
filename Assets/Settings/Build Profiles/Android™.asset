@@ -53,35 +53,31 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/Stages/Bonus Levels.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Stages/Last Stage.unity
+    m_path: Assets/Scenes/Stages/Page Special level.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 1/Level 1.unity
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 2.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 1/Bonus Level 1.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 1.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 1/Level 2.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 2.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 1/Bonus Level 2.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 3.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 2/Bonus Level 3.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 4.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 2/Bonus Level 4.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 5.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 3/Bonus Level 5.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 6.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 3/Bonus Level 6.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 7.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 4/Bonus Level 7.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 8.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 4/Bonus Level 8.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 9.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 5/Bonus Level 9.unity
+    m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 10.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Stage 5/Bonus Level 10.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/Are you Ready for Last Sage/Are You Ready....unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Final Challenge/Final Challenge.unity
+    m_path: Assets/Scenes/Levels/Final Challenge/Special level.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Cartoon/Cartoon.unity
   m_HasScriptingDefines: 0

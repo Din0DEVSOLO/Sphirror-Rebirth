@@ -44,9 +44,9 @@ public class StagesControlls : MonoBehaviour
         SceneManager.LoadScene("Bonus Levels");
     } 
 
-    public void LastStagePressed()
+    public void PageSpecialLevelPressed()
     {
-        SceneManager.LoadScene("Last Stage");
+        SceneManager.LoadScene("Page Special level");
     }
 
     public void TestLevelPressed()

@@ -20,9 +20,9 @@ public class TimeUpScript : MonoBehaviour
         ButtonSound.Play();
     }
 
-    public void LastStagePressed()
+    public void PageSpecialLevelPressed()
     {
-        SceneManager.LoadScene("Last Stage");
+        SceneManager.LoadScene("Page Special level");
         ButtonSound.clip = ButtonClip;
         ButtonSound.Play();
     }
