@@ -81,9 +81,9 @@ public class LastStageControlls : MonoBehaviour
         ButtonSound.Play();
     }
 
-    public void StagesPressed()
+    public void LevelMenuPressed()
     {
-        SceneManager.LoadScene("Stages");
+        SceneManager.LoadScene("Level Menu");
     }
 
     public void FinalChallengePressed()

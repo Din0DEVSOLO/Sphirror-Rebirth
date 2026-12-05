@@ -3253,7 +3253,7 @@ GameObject:
   - component: {fileID: 8711401509200670153}
   - component: {fileID: 1765695121149192263}
   m_Layer: 5
-  m_Name: StagesButton
+  m_Name: Level Menu Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3363,7 +3363,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 8696467564536402573}
         m_TargetAssemblyTypeName: PauseScript, Assembly-CSharp
-        m_MethodName: StagesPressed
+        m_MethodName: LevelMenuPressed
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4590,7 +4590,7 @@ GameObject:
   - component: {fileID: 5022809125815446715}
   - component: {fileID: 2157581305662129252}
   m_Layer: 5
-  m_Name: 'Stages Button '
+  m_Name: 'Level Menu Button '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4700,7 +4700,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 670707712774710825}
         m_TargetAssemblyTypeName: LevelCompletePanel, Assembly-CSharp
-        m_MethodName: StagePressed
+        m_MethodName: LevelMenuPressed
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

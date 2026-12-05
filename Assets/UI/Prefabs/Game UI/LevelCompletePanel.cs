@@ -107,9 +107,9 @@ public class LevelCompletePanel : MonoBehaviour
         SceneManager.LoadScene("Main Menu");
     }
 
-    public void StagePressed()
+    public void LevelMenuPressed()
     {
-        SceneManager.LoadScene("Stages");
+        SceneManager.LoadScene("Level Menu");
     }
 
     public void NextLevelPressed()

@@ -155,7 +155,7 @@ public class FinalChallengeCompletePanel : MonoBehaviour
 
     public void RestartFinalChallengePressed()
     {
-        SceneManager.LoadScene("Final Challenge");
+        SceneManager.LoadScene("Special Level");
     }
 
     public void CartoonPressed()

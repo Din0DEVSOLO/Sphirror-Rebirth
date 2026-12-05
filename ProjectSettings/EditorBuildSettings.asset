@@ -18,7 +18,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Tutorial/Tutorial.unity
     guid: bb2153d8daca9464db91450d32e0b3e3
   - enabled: 1
-    path: Assets/Scenes/Stages/Stages.unity
+    path: Assets/Scenes/Stages/Level Menu.unity
     guid: ceb3f536a6ac1f64f848d276a2ffa289
   - enabled: 1
     path: Assets/Scenes/Stages/Bonus Levels.unity

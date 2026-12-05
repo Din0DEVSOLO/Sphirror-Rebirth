@@ -40,10 +40,10 @@ public class PauseScript : MonoBehaviour
 
     }
 
-    public void StagesPressed()
+    public void LevelMenuPressed()
     {
         Time.timeScale = 1;
-        SceneManager.LoadScene("Stages");
+        SceneManager.LoadScene("Level Menu");
         PlayerPrefs.DeleteKey(LevelTabKey);
     }
 
