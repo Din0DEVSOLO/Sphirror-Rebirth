@@ -35,8 +35,8 @@ public class BonusLevelsControlls : MonoBehaviour
     }
 
 
-    public void StagesPressed()
+    public void LevelMenuPressed()
     {
-        SceneManager.LoadScene("Stages");
+        SceneManager.LoadScene("Level Menu");
     }
 }

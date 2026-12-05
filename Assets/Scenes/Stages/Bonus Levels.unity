@@ -3238,7 +3238,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 80.50012
+      value: 80.5
       objectReference: {fileID: 0}
     - target: {fileID: 8022660355986968076, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_Color.b
@@ -3398,7 +3398,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8985964709496435260, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: StagesPressed
+      value: LevelMenuPressed
       objectReference: {fileID: 0}
     - target: {fileID: 8985964709496435260, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName

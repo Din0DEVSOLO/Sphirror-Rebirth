@@ -289,6 +289,10 @@ MonoBehaviour:
     m_Localized: "Profile error, \nplease wait...."
     m_Metadata:
       m_Items: []
+  - m_Id: 153694552750362624
+    m_Localized: Choose level
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

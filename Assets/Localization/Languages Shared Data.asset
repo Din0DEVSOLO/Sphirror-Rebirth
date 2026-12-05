@@ -283,6 +283,10 @@ MonoBehaviour:
     m_Key: ID_Profile_error
     m_Metadata:
       m_Items: []
+  - m_Id: 153694552750362624
+    m_Key: ID_Choose_Level
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
