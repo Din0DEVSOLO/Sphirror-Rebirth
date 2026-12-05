@@ -4428,7 +4428,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1208149613}
   m_HandleRect: {fileID: 1208149612}
   m_Direction: 0
-  m_Value: -0.000000097975224
+  m_Value: 0
   m_Size: 0.27531162
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -4847,7 +4847,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: StagesPressed
+      value: LevelMenuPressed
       objectReference: {fileID: 0}
     - target: {fileID: 6599523197105862749, guid: 6ba9e6159c6545e48817f185a1924826, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName

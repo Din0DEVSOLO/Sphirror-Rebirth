@@ -104,9 +104,9 @@ public class MainMenuControll : MonoBehaviour
 #endif
     }
 
-    public void StagesPressed()
+    public void LevelMenuPressed()
     {
-        SceneManager.LoadScene("Stages");
+        SceneManager.LoadScene("Level Menu");
     }
 
     public void CreditsPressed()
