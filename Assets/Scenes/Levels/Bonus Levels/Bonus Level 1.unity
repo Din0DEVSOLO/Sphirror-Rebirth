@@ -7357,6 +7357,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0.7877358
       objectReference: {fileID: 0}
+    - target: {fileID: 7800294849878074323, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
+      propertyPath: SceneName
+      value: Level 4
+      objectReference: {fileID: 0}
     - target: {fileID: 8343198126899917857, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: m_Name
       value: UI Bonus Level
@@ -7593,6 +7597,10 @@ PrefabInstance:
       propertyPath: colliderBlue
       value: 
       objectReference: {fileID: 1165420984}
+    - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
+      propertyPath: OpenNextLevel
+      value: Open Level 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: VirtualButtons
       value: 
