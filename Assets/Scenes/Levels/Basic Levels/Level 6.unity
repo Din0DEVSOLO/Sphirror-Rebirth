@@ -6505,11 +6505,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 670707712774710825, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: SceneName
-      value: Level 15
+      value: Level 7
       objectReference: {fileID: 0}
     - target: {fileID: 670707712774710825, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: StarsInLevel
-      value: Level 14
+      value: Level 6
       objectReference: {fileID: 0}
     - target: {fileID: 1254796985831064328, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: m_AnchorMax.x
@@ -9181,7 +9181,7 @@ PrefabInstance:
       objectReference: {fileID: 1165420984}
     - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: OpenNextLevel
-      value: Open Level 15
+      value: Open Level 7
       objectReference: {fileID: 0}
     - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: StageComplete
