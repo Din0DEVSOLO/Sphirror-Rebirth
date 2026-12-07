@@ -51,17 +51,57 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/Stages/Level Menu.unity
   - m_enabled: 1
+    m_path: Assets/Scenes/Stages/Bonus Levels.unity
+  - m_enabled: 1
     m_path: Assets/Scenes/Stages/Page Special level.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Final Challenge/Special level.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/Stages/Bonus Levels.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Basic Levels/Level 1.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Basic Levels/Level 2.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Basic Levels/Level 3.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 4.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 5.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 6.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 7.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 8.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 9.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 10.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 11.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 12.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 13.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 14.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 15.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 16.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 17.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 18.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 19.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 20.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 21.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 22.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Basic Levels/Level 23.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 1.unity
   - m_enabled: 1
