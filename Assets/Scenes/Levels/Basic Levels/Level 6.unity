@@ -6741,7 +6741,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8081129282895183434, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: m_text
-      value: 14
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8084762933746927011, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: m_Color.b

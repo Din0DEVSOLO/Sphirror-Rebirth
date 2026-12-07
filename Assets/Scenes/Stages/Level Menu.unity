@@ -1060,11 +1060,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1481763324}
+  m_Father: {fileID: 566031027}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 3.3, y: 143.7}
+  m_AnchoredPosition: {x: 6.5140076, y: 143.20349}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &89581821
@@ -2347,11 +2347,11 @@ Transform:
   m_GameObject: {fileID: 216311324}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1021.116, y: -248.8976, z: -27.899437}
+  m_LocalPosition: {x: 1024.3301, y: -249.39409, z: -27.899437}
   m_LocalScale: {x: 0.69748586, y: 0.69748586, z: 0.69748586}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1481763324}
+  m_Father: {fileID: 566031027}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &216311326
 MonoBehaviour:
@@ -5997,6 +5997,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+--- !u!224 &566031027 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 9189248837951344606, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+  m_PrefabInstance: {fileID: 3990501670580969411}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &577507463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8236,7 +8241,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1481763324}
+    m_TransformParent: {fileID: 566031027}
     m_Modifications:
     - target: {fileID: 1162824170087044844, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: InitialModule.startColor.maxColor.b
@@ -8252,23 +8257,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.6974858
+      value: 0.69748586
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.6974857
+      value: 0.6974856
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.69748557
+      value: 0.69748545
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1021.11615
+      value: 1024.3303
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -248.89764
+      value: -249.39418
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -9544,11 +9549,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
---- !u!224 &1481763324 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
-  m_PrefabInstance: {fileID: 3990501670580969411}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1481763325
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15467,16 +15467,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2135192710}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1481763324}
+  m_Father: {fileID: 566031027}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 147}
+  m_AnchoredPosition: {x: 3.2139587, y: 146.50342}
   m_SizeDelta: {x: 150, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2135192712
@@ -20598,16 +20598,16 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8356299035447157532, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2135380389}
-    - targetCorrespondingSourceObject: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 9189248837951344606, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2135192711}
-    - targetCorrespondingSourceObject: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 9189248837951344606, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 89581820}
-    - targetCorrespondingSourceObject: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 9189248837951344606, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 71569107}
-    - targetCorrespondingSourceObject: {fileID: 7929850058465340861, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 9189248837951344606, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 216311325}
     m_AddedComponents:
