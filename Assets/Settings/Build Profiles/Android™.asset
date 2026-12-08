@@ -49,11 +49,11 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/Tutorial/Tutorial.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Stages/Level Menu.unity
-  - m_enabled: 1
     m_path: Assets/Scenes/Stages/Bonus Levels.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Stages/Page Special level.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Stages/Level Menu.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Final Challenge/Special level.unity
   - m_enabled: 1

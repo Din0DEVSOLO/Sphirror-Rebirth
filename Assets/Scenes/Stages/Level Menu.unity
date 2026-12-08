@@ -1482,11 +1482,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2033640922}
+  m_Father: {fileID: 1858888498}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 4.200245, y: 142.80003}
+  m_AnchoredPosition: {x: 3.6000977, y: 144.09866}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &199209712
@@ -1546,15 +1546,15 @@ MonoBehaviour:
   - {fileID: 1009854812}
   - {fileID: 1111100600}
   - {fileID: 1614031469}
-  GemImage: {fileID: 0}
+  GemImage: {fileID: 3895480021758549854}
   LoadingScreen: {fileID: 1653331154}
-  GemMenuModel: {fileID: 0}
+  GemMenuModel: {fileID: 199209710}
   Stars: Level 9
-  Gem: 
+  Gem: Gem Orange
   _scoreManager: {fileID: 0}
   btn: {fileID: 1481763328}
   SceneName: Level 9
-  GemColor: {r: 0, g: 0, b: 0, a: 0}
+  GemColor: {r: 1, g: 0.4707025, b: 0, a: 0}
   OpenNextLevel: Open Level 10
 --- !u!114 &202947695 stripped
 MonoBehaviour:
@@ -6229,7 +6229,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 2033640922}
+    m_TransformParent: {fileID: 1858888498}
     m_Modifications:
     - target: {fileID: 702839333700833327, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: InitialModule.startColor.maxColor.b
@@ -6269,7 +6269,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.69748586
+      value: 0.69748574
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalScale.y
@@ -6281,11 +6281,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.126953
+      value: -4187.3643
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -99.8356
+      value: -98.53696
       objectReference: {fileID: 0}
     - target: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8476,11 +8476,11 @@ Transform:
   m_GameObject: {fileID: 1151094205}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -6.126953, y: -99.8356, z: -28}
+  m_LocalPosition: {x: -4187.3643, y: -98.53696, z: -28}
   m_LocalScale: {x: 0.69748586, y: 0.69748586, z: 0.69748586}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2033640922}
+  m_Father: {fileID: 1858888498}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1151094207
 MonoBehaviour:
@@ -14052,6 +14052,11 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!224 &1858888498 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 5098800334051261000, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+  m_PrefabInstance: {fileID: 3990501670580969411}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1863379612 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3518107545674335556, guid: f02ae57cca1a82347a17a5f1ed5772b5, type: 3}
@@ -17587,19 +17592,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 5113190967127084763, guid: e3e85c1be8a64864b894bb1e4d19ce0a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7334693248754140146}
-    - targetCorrespondingSourceObject: {fileID: 5113190967127084763, guid: e3e85c1be8a64864b894bb1e4d19ce0a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 199209711}
-    - targetCorrespondingSourceObject: {fileID: 5113190967127084763, guid: e3e85c1be8a64864b894bb1e4d19ce0a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 997608549}
-    - targetCorrespondingSourceObject: {fileID: 5113190967127084763, guid: e3e85c1be8a64864b894bb1e4d19ce0a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1151094206}
+    m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2338272543443495955, guid: e3e85c1be8a64864b894bb1e4d19ce0a, type: 3}
       insertIndex: -1
@@ -20627,6 +20620,18 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2918597951524646206, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 711028080}
+    - targetCorrespondingSourceObject: {fileID: 5098800334051261000, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7334693248754140146}
+    - targetCorrespondingSourceObject: {fileID: 5098800334051261000, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 199209711}
+    - targetCorrespondingSourceObject: {fileID: 5098800334051261000, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 997608549}
+    - targetCorrespondingSourceObject: {fileID: 5098800334051261000, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1151094206}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6574131341563711098, guid: 54f8c2a37ba50534887118edd03dc1d4, type: 3}
       insertIndex: -1
@@ -23645,11 +23650,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2033640922}
+  m_Father: {fileID: 1858888498}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2.6, y: 145.5}
+  m_AnchoredPosition: {x: 2, y: 146.79863}
   m_SizeDelta: {x: 150, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7432797682294524091
