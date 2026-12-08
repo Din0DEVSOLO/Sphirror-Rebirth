@@ -5125,7 +5125,7 @@ PrefabInstance:
     - target: {fileID: 1678954632465461194, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: cb900064cfc808d4dbc51f24c1e35651, type: 2}
+      objectReference: {fileID: 2100000, guid: 50a2c14efb47d8640b1af0f13a854a36, type: 2}
     - target: {fileID: 3241069305704968557, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 65
@@ -5180,7 +5180,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9098502500818933804, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: BonusName
-      value: Bonus Level 7
+      value: Bonus Level 6
       objectReference: {fileID: 0}
     - target: {fileID: 9098502500818933804, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: sphereRed
@@ -5196,7 +5196,7 @@ PrefabInstance:
       objectReference: {fileID: 1547330336}
     - target: {fileID: 9098502500818933804, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: StarsInLevel
-      value: Level 38
+      value: Level 13
       objectReference: {fileID: 0}
     - target: {fileID: 9098502500818933804, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: colliderBlue
@@ -5204,11 +5204,11 @@ PrefabInstance:
       objectReference: {fileID: 1165420984}
     - target: {fileID: 9098502500818933804, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: OpenNextLevel
-      value: Open Level 39
+      value: Open Level 14
       objectReference: {fileID: 0}
     - target: {fileID: 9098502500818933804, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: OpenBonusLevel
-      value: Open Bonus Level 7
+      value: Open Bonus Level 6
       objectReference: {fileID: 0}
     - target: {fileID: 9098502500818933804, guid: 2c80a63afed9cd94e8e283198604401c, type: 3}
       propertyPath: VirtualButtons

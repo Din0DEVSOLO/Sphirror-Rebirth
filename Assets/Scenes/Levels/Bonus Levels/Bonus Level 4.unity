@@ -11586,7 +11586,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: StageComplete
-      value: Stage 2 Complete
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: VirtualButtons
@@ -11606,7 +11606,7 @@ PrefabInstance:
       objectReference: {fileID: 1648166038}
     - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: PreviousStageComplete
-      value: Stage 1 Complete
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: 'SpheresVFX.Array.data[0]'

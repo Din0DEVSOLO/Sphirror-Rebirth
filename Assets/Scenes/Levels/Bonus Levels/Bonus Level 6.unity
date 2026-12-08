@@ -9852,7 +9852,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7800294849878074323, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: SceneName
-      value: Level 34
+      value: Level 14
       objectReference: {fileID: 0}
     - target: {fileID: 8079828587980191396, guid: 8092e15eb6e9944499454e7e9d6b426d, type: 3}
       propertyPath: InitialModule.startColor.maxColor.b
@@ -10037,7 +10037,7 @@ PrefabInstance:
       objectReference: {fileID: 1165420984}
     - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: OpenNextLevel
-      value: Open Level 34
+      value: Open Level 14
       objectReference: {fileID: 0}
     - target: {fileID: 2866252842515606497, guid: 981e4c78f7eb809438c4b0639bcd54a6, type: 3}
       propertyPath: VirtualButtons
