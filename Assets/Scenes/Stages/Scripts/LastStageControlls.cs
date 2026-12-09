@@ -12,7 +12,6 @@ public class LastStageControlls : MonoBehaviour
     [SerializeField] GameObject LoadingScreen;
     [SerializeField] Button FinalChallengeButton;
 
-    public string Level60Complete;
     public string[] FoundGems;
 
     private void Start()
@@ -31,41 +30,31 @@ public class LastStageControlls : MonoBehaviour
     {
         bool allGemsFound = true;
 
-        if (PlayerPrefs.GetInt(Level60Complete) == 1)
+        for (int i = 0; i < FoundGems.Length; i++)
         {
-            for (int i = 0; i < FoundGems.Length; i++)
+            if (PlayerPrefs.GetInt(FoundGems[i]) != 1)
             {
-                if (PlayerPrefs.GetInt(FoundGems[i]) != 1)
-                {
-                    allGemsFound = false;
-                    break;
-                }
-            }
-
-            RuleText.SetActive(!allGemsFound);
-            FinalChallengeButton.interactable = allGemsFound;
-
-            // ЕСЛИ ВСЕ ГЕМЫ НАЙДЕНЫ — ТРИГГЕРИМ АЧИВКУ
-            if (allGemsFound)
-            {
-                // ИСПРАВЛЕНО: Лог приведен к точному стандарту HoleScript
-                Debug.Log("[LastStageControlls] Все гемы собраны и 60 уровень пройден! Отправляем запрос на ачивку: IconGems");
-
-                if (AchievementsManager.Instance != null)
-                {
-                    AchievementsManager.Instance.Unlock(AchievementsManager.GameAchievement.IconGems);
-                }
-                else
-                {
-                    // ИСПРАВЛЕНО: Ошибка приведена к точному стандарту HoleScript
-                    Debug.LogError("[LastStageControlls] Ошибка! AchievementsManager не найден. Убедитесь, что объект с ним создан при старте игры.");
-                }
+                allGemsFound = false;
+                break;
             }
         }
-        else
+
+        RuleText.SetActive(!allGemsFound);
+        FinalChallengeButton.interactable = allGemsFound;
+
+        // ЕСЛИ ВСЕ ГЕМЫ НАЙДЕНЫ — ТРИГГЕРИМ АЧИВКУ
+        if (allGemsFound)
         {
-            RuleText.SetActive(true);
-            FinalChallengeButton.interactable = false;
+            Debug.Log("[LastStageControlls] Все гемы собраны! Отправляем запрос на ачивку: IconGems");
+
+            if (AchievementsManager.Instance != null)
+            {
+                AchievementsManager.Instance.Unlock(AchievementsManager.GameAchievement.IconGems);
+            }
+            else
+            {
+                Debug.LogError("[LastStageControlls] Ошибка! AchievementsManager не найден. Убедитесь, что объект с ним создан при старте игры.");
+            }
         }
     }
 
