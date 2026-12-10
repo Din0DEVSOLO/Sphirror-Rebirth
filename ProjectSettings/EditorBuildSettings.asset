@@ -16,7 +16,7 @@ EditorBuildSettings:
     guid: 6cb266b90342a0748bc9bdd43662e3f2
   - enabled: 1
     path: Assets/Scenes/Tutorial/Tutorial.unity
-    guid: bb2153d8daca9464db91450d32e0b3e3
+    guid: fd436208b44d47f49bf77b4de3e74315
   - enabled: 1
     path: Assets/Scenes/Stages/Level Menu.unity
     guid: ceb3f536a6ac1f64f848d276a2ffa289
@@ -35,8 +35,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Levels/Basic Levels/Level 2.unity
     guid: 12eb43232844890498b83c91ca556200
-  - enabled: 1
-    path: Assets/Scenes/Levels/Stage 1/Level 2.unity
+  - enabled: 0
+    path: Assets/Scenes/Levels/Stage 1/Level 3.unity
     guid: 9496af937fb554047a1cf5159ea0a467
   - enabled: 1
     path: Assets/Scenes/Levels/Archive_Levels/Archive_Level 4.unity

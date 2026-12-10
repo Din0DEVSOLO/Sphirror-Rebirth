@@ -51,12 +51,6 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/Stages/Bonus Levels.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/Stages/Page Special level.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/Stages/Level Menu.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Final Challenge/Special level.unity
-  - m_enabled: 1
     m_path: Assets/Scenes/Levels/Basic Levels/Level 1.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Basic Levels/Level 2.unity
@@ -122,6 +116,8 @@ MonoBehaviour:
     m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 9.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Bonus Levels/Bonus Level 10.unity
+  - m_enabled: 1
+    m_path: Assets/Scenes/Levels/Final Challenge/Special level.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Cartoon/Cartoon.unity
   m_HasScriptingDefines: 0
