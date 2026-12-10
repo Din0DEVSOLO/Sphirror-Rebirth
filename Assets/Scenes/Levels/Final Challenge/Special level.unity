@@ -29565,7 +29565,7 @@ MonoBehaviour:
   blueSphereController: {fileID: 1353074}
   redSphereController: {fileID: 362819717}
   OpenCartoonButton: Open Cartoon Button
-  PreviousStageComplete: Stage 5 Complete
+  PreviousStageComplete: Stage 2 Complete
   StageComplete: The Game Complete
 --- !u!1 &686618554
 GameObject:
@@ -86359,6 +86359,10 @@ PrefabInstance:
     - target: {fileID: 4843293188385671114, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: StarsInLevel
       value: Special level
+      objectReference: {fileID: 0}
+    - target: {fileID: 7007545961075513616, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: PageSpeciallevelPressed
       objectReference: {fileID: 0}
     - target: {fileID: 9185260422042641768, guid: 41d0e6898087f7f4eb1b9ba5e62aa9f6, type: 3}
       propertyPath: m_Pivot.x

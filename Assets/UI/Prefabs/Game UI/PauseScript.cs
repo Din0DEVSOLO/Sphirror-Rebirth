@@ -47,10 +47,10 @@ public class PauseScript : MonoBehaviour
         PlayerPrefs.DeleteKey(LevelTabKey);
     }
 
-    public void TheLastStagePressed()
+    public void PageSpeciallevelPressed()
     {
         Time.timeScale = 1;
-        SceneManager.LoadScene("Last Stage");
+        SceneManager.LoadScene("Page Special level");
         PlayerPrefs.DeleteKey(LevelTabKey);
     }
 
