@@ -12035,7 +12035,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 670707712774710825, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: SceneName
-      value: Are You Ready...
+      value: Page Special level
       objectReference: {fileID: 0}
     - target: {fileID: 670707712774710825, guid: 3dcfb00684da2f04797bae645e780e4d, type: 3}
       propertyPath: StarsInLevel
@@ -16389,7 +16389,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: StageComplete
-      value: Stage 5 Complete
+      value: Stage 2 Complete
       objectReference: {fileID: 0}
     - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: Stage1Complete
@@ -16425,7 +16425,7 @@ PrefabInstance:
       objectReference: {fileID: 1165420985}
     - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: PreviousStageComplete
-      value: Stage 4 Complete
+      value: Stage 1 Complete
       objectReference: {fileID: 0}
     - target: {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: 'SpheresVFX.Array.data[0]'
