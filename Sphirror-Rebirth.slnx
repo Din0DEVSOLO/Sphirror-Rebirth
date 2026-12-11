@@ -1,8 +1,8 @@
 ﻿<Solution>
   <Project Path="FewClicksDev.Core.Editor.csproj" />
   <Project Path="Deform.csproj" />
-  <Project Path="Google.Play.Games.Editor.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Google.Play.Games.Editor.csproj" />
   <Project Path="DeformEditor.csproj" />
   <Project Path="Google.Play.Common.csproj" />
   <Project Path="Google.Play.Games.csproj" />
