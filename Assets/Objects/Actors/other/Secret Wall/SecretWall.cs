@@ -3,7 +3,11 @@ using UnityEngine;
 public class SecretWall : MonoBehaviour
 {
     private Animator animator;
+    private AudioSource SecretWallSound;
+
     private bool isOpened;
+
+    [SerializeField] AudioClip WallOpenedClip;
 
     private bool HasGold =>
         ScoreManager.TargetStarGold > 0 &&
@@ -12,6 +16,12 @@ public class SecretWall : MonoBehaviour
     private void Awake()
     {
         animator = GetComponent<Animator>();
+
+        SecretWallSound = GetComponent<AudioSource>();
+        if (SecretWallSound == null)
+        {
+            SecretWallSound = gameObject.AddComponent<AudioSource>();
+        }
     }
 
     private void Update()
@@ -24,6 +34,11 @@ public class SecretWall : MonoBehaviour
         if (animator != null)
         {
             animator.SetBool("Wall Opening", true);
+        }
+
+        if (SecretWallSound != null && WallOpenedClip != null)
+        {
+            SecretWallSound.PlayOneShot(WallOpenedClip);
         }
     }
 }

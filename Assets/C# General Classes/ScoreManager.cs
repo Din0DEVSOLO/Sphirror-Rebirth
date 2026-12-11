@@ -4,6 +4,15 @@ using TMPro;
 
 public class ScoreManager : MonoBehaviour
 {
+    public enum StarType
+    {
+        None = -1,
+        Bronze = 0,
+        Silver = 1,
+        Gold = 2,
+        Platinum = 3
+    }
+
     private static int _scoreAmount;
 
     public static int scoreAmount
@@ -30,8 +39,13 @@ public class ScoreManager : MonoBehaviour
     [Header("Audio Settings")]
     private AudioSource audioSource;
 
-    [SerializeField] private AudioClip starUnlockClip;
-    [SerializeField] private AudioClip puzzleCompleteClip;
+    [Tooltip("Звуки для каждой звезды: Element 0-Бронза, 1-Серебро, 2-Золото, 3-Платина")]
+    [SerializeField] private AudioClip[] starUnlockClips = new AudioClip[4];
+
+    [SerializeField] private AudioClip AudioEventClip;
+
+    [Tooltip("На какой звезде будет играть особый звук события (None — отключить)")]
+    [SerializeField] private StarType AudioEventStar = StarType.Platinum;
 
     [Header("Настройки очков для инспектора")]
     [SerializeField] private int StarBronzeCounter;
@@ -161,23 +175,20 @@ public class ScoreManager : MonoBehaviour
             {
                 starAudioPlayed[i] = true;
 
-                // Платиновая звезда
-                if (i == 3)
+                // Если достигнута звезда, выбранная для события
+                if (i == (int)AudioEventStar)
                 {
-                    if (puzzleCompleteClip != null)
+                    if (AudioEventClip != null)
                     {
-                        audioSource.PlayOneShot(puzzleCompleteClip);
-                    }
-                    else if (starUnlockClip != null)
-                    {
-                        audioSource.PlayOneShot(starUnlockClip);
+                        audioSource.PlayOneShot(AudioEventClip);
                     }
                 }
                 else
                 {
-                    if (starUnlockClip != null)
+                    // Играем индивидуальный звук для звезды i
+                    if (starUnlockClips != null && i < starUnlockClips.Length && starUnlockClips[i] != null)
                     {
-                        audioSource.PlayOneShot(starUnlockClip);
+                        audioSource.PlayOneShot(starUnlockClips[i]);
                     }
                 }
             }

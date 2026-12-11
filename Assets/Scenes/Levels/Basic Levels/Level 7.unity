@@ -9172,6 +9172,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1260245372}
     - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: AudioEventClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 67e482ac3067287498762adb06b99073, type: 3}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: AudioEventStar
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: StarGoldCounter
       value: 41
       objectReference: {fileID: 0}

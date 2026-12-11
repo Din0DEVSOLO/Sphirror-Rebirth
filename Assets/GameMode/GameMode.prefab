@@ -81,7 +81,13 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  starUnlockClip: {fileID: 8300000, guid: d961d990060da5d41be33dadbdfbba48, type: 3}
+  starUnlockClips:
+  - {fileID: 8300000, guid: d961d990060da5d41be33dadbdfbba48, type: 3}
+  - {fileID: 8300000, guid: 6faad46060c96234fb117952be77ecbf, type: 3}
+  - {fileID: 8300000, guid: a566ce194ef702147a2f3a9599bc4d60, type: 3}
+  - {fileID: 8300000, guid: 4c2a7360c7be2bd49834d11d949aff89, type: 3}
+  AudioEventClip: {fileID: 0}
+  AudioEventStar: -1
   StarBronzeCounter: 2
   StarSilverCounter: 4
   StarGoldCounter: 6
