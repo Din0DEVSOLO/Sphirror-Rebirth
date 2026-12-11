@@ -2867,7 +2867,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 30.5
+      value: 36.1
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2875,7 +2875,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -68.8
+      value: -82.4
       objectReference: {fileID: 0}
     - target: {fileID: 6546030249037705571, guid: 041db7b3eff38ce42974713ed858ab43, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4580,31 +4580,31 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1443753704}
+    m_TransformParent: {fileID: 1648166039}
     m_Modifications:
     - target: {fileID: 219633346711337890, guid: 152936e061c560547851e3f4a5975ec6, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.4285712
+      value: 0.1428571
       objectReference: {fileID: 0}
     - target: {fileID: 219633346711337890, guid: 152936e061c560547851e3f4a5975ec6, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.4285712
+      value: 0.1428571
       objectReference: {fileID: 0}
     - target: {fileID: 219633346711337890, guid: 152936e061c560547851e3f4a5975ec6, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.4285712
+      value: 0.1428571
       objectReference: {fileID: 0}
     - target: {fileID: 219633346711337890, guid: 152936e061c560547851e3f4a5975ec6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.2
+      value: -0.05
       objectReference: {fileID: 0}
     - target: {fileID: 219633346711337890, guid: 152936e061c560547851e3f4a5975ec6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.5714335
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 219633346711337890, guid: 152936e061c560547851e3f4a5975ec6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.7
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 219633346711337890, guid: 152936e061c560547851e3f4a5975ec6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5812,69 +5812,6 @@ SphereCollider:
   m_CorrespondingSourceObject: {fileID: 7577415817989961824, guid: a1f74e036b8758444ad1685c1a23bc5a, type: 3}
   m_PrefabInstance: {fileID: 1312343996}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &1339483832
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 54.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -39.54
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8123870192730014230, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      propertyPath: m_Name
-      value: Spring (Bonus Level Teleport)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 893896006}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8123870192730014230, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1443753701}
-  m_SourcePrefab: {fileID: 100100000, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
 --- !u!1001 &1343137742
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6423,41 +6360,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c9bbf3f5e752bf047a6c808c25b6fe25, type: 3}
---- !u!1 &1443753700 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8123870192730014230, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-  m_PrefabInstance: {fileID: 1339483832}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1443753701
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1443753700}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4151ce8101cd83d41b438eb1580005c8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BonusLevelTeleport
-  BonusName: Bonus Level 3
-  EnterBonusLevelClip: {fileID: 8300000, guid: 7d7b0a97476f4b845a5a4e0fe84d96ad, type: 3}
-  sphereBlue: {fileID: 322046422}
-  sphereRed: {fileID: 1233569969}
-  EnterBonusLevelVFX: {fileID: 893896005}
-  VirtualButtons: {fileID: 1307057475}
-  colliderBlue: {fileID: 1165420984}
-  colliderRed: {fileID: 1547330336}
-  OpenBonusLevel: Open Bonus Level 3
-  OpenNextLevel: Open Level 8
-  StarsInLevel: Level 7
-  blueSphereController: {fileID: 1165420985}
-  redSphereController: {fileID: 1547330337}
---- !u!4 &1443753704 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6380116643372728982, guid: a1d3076847368be4daf5a59c89c1b91f, type: 3}
-  m_PrefabInstance: {fileID: 1339483832}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1450987530
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7573,7 +7475,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8852971483293056248, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
       propertyPath: m_Name
-      value: Sphere Blue
+      value: Sphere Blue (With Bonus Level teleport)
       objectReference: {fileID: 0}
     - target: {fileID: 8852971483293056248, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
       propertyPath: m_IsActive
@@ -7581,12 +7483,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7138727545834991648, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 893896006}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
 --- !u!198 &1648166038 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 2155273861767086449, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
+  m_PrefabInstance: {fileID: 1648166037}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1648166039 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7138727545834991648, guid: 48ebc03db20a91847a180cb6973ab9c5, type: 3}
   m_PrefabInstance: {fileID: 1648166037}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1709482669
@@ -7826,7 +7736,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6521124658114305754, guid: e10a5951b0343954fa88b1598155d43e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -15.4
+      value: -21.5
       objectReference: {fileID: 0}
     - target: {fileID: 6521124658114305754, guid: e10a5951b0343954fa88b1598155d43e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -9274,6 +9184,10 @@ PrefabInstance:
       value: 33
       objectReference: {fileID: 0}
     - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: puzzleCompleteClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 67e482ac3067287498762adb06b99073, type: 3}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: 'star.Array.data[0]'
       value: 
       objectReference: {fileID: 464179835}
@@ -9337,11 +9251,58 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameMode
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3307202948407227370, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9066415068622696872, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 3120769277102964103}
   m_SourcePrefab: {fileID: 100100000, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+--- !u!1 &3120769277102964102 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9066415068622696872, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+  m_PrefabInstance: {fileID: 3120769277102964101}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3120769277102964103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3120769277102964102}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72694c96a165eec4681142643fb0ecae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchingSpheresBonusLevelTeleport
+  LevelCompleteClip: {fileID: 8300000, guid: c36abad9627499c44bda23d3080e8daa, type: 3}
+  EnterBonusLevelClip: {fileID: 8300000, guid: 7d7b0a97476f4b845a5a4e0fe84d96ad, type: 3}
+  BonusName: Bonus Level 3
+  sphereBlue: {fileID: 322046422}
+  sphereRed: {fileID: 1233569969}
+  LevelCompletePanel: {fileID: 695585627}
+  VirtualButtons: {fileID: 1307057475}
+  SpheresVFX:
+  - {fileID: 2045739495}
+  - {fileID: 714943404}
+  EnterBonusLevelVFX: {fileID: 893896005}
+  colliderBlue: {fileID: 1165420984}
+  colliderRed: {fileID: 1547330336}
+  EnemiesCollider:
+  - {fileID: 1312343997}
+  - {fileID: 1965206485}
+  - {fileID: 1965206485}
+  - {fileID: 341631195}
+  PauseButton: {fileID: 942570560}
+  blueSphereController: {fileID: 1165420985}
+  redSphereController: {fileID: 1547330337}
+  OpenBonusLevel: Open Bonus Level 3
+  OpenNextLevel: Open Level 8
+  PreviousStageComplete: 
+  StageComplete: 
+  StarsInLevel: Level 7
 --- !u!1001 &5362045882358045737
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9423,4 +9384,3 @@ SceneRoots:
   - {fileID: 1628241609}
   - {fileID: 1633288415}
   - {fileID: 449530841}
-  - {fileID: 1339483832}
