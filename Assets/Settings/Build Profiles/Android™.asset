@@ -53,6 +53,8 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/Stages/Bonus Levels.unity
   - m_enabled: 1
+    m_path: Assets/Scenes/Stages/Page Special level.unity
+  - m_enabled: 1
     m_path: Assets/Scenes/Levels/Basic Levels/Level 1.unity
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Basic Levels/Level 2.unity
