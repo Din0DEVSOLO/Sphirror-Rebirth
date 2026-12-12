@@ -1,7 +1,6 @@
 using UnityEngine;
 using System.Text;
 
-// Директивы для плагина Google Play Games (активны только на Android)
 #if UNITY_ANDROID
 using GooglePlayGames;
 using GooglePlayGames.BasicApi;
@@ -10,7 +9,10 @@ using GooglePlayGames.BasicApi.SavedGame;
 
 public class GooglePlayManager : MonoBehaviour
 {
-    private const string SaveName = "SphirrorRebirthSave";
+    // Меняем имя файла в облаке! 
+    // Старый файл "SphirrorRebirthSave" с 60 уровнями останется в прошлом 
+    // и никогда не перезапишет новую версию на 20 уровней.
+    private const string SaveName = "SphirrorRebirthSave_v2";
 
     void Awake()
     {
@@ -71,7 +73,7 @@ public class GooglePlayManager : MonoBehaviour
                 if (status == SavedGameRequestStatus.Success)
                 {
                     SavedGameMetadataUpdate updatedMetadata = new SavedGameMetadataUpdate.Builder()
-                        .WithUpdatedDescription("Sphirror:Rebirth Автосохранение")
+                        .WithUpdatedDescription("Sphirror:Rebirth Автосохранение (v2)")
                         .Build();
 
                     savedGameClient.CommitUpdate(game, updatedMetadata, dataToSave, (writeStatus, writeGame) => {
@@ -107,6 +109,7 @@ public class GooglePlayManager : MonoBehaviour
                             if (!string.IsNullOrEmpty(loadedJson))
                             {
                                 PlayerPrefs.SetString("SaveKey", loadedJson);
+                                PlayerPrefs.SetInt(SaveMigrationManager.SAVE_VERSION_KEY, SaveMigrationManager.CURRENT_SAVE_VERSION);
                                 PlayerPrefs.Save();
                                 Debug.Log("[GooglePlay] Сохранение успешно загружено из облака и записано в PlayerPrefs!");
                             }
