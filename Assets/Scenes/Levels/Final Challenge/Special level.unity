@@ -86058,7 +86058,7 @@ PrefabInstance:
     - target: {fileID: 6859444385659933279, guid: 0b6e64a6d8c945240a8380a6e2fd20cc, type: 3}
       propertyPath: starUnlockClip
       value: 
-      objectReference: {fileID: 8300000, guid: d961d990060da5d41be33dadbdfbba48, type: 3}
+      objectReference: {fileID: 8300000, guid: 586a4ad08f419c74098ce655952be3fc, type: 3}
     - target: {fileID: 6859444385659933279, guid: 0b6e64a6d8c945240a8380a6e2fd20cc, type: 3}
       propertyPath: StarGoldCounter
       value: 201

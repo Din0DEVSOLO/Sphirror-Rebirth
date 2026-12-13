@@ -55,7 +55,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  starUnlockClip: {fileID: 8300000, guid: d961d990060da5d41be33dadbdfbba48, type: 3}
+  starUnlockClip: {fileID: 8300000, guid: 586a4ad08f419c74098ce655952be3fc, type: 3}
   StarBronzeCounter: 67
   StarSilverCounter: 134
   StarGoldCounter: 201
