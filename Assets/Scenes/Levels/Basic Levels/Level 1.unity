@@ -10222,6 +10222,18 @@ PrefabInstance:
       propertyPath: StarPlatinumCounter
       value: 66
       objectReference: {fileID: 0}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: 'starUnlockClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: eb4ed3743d6323143ac9a486db4f5766, type: 3}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: 'starUnlockClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: dacc917b30f5c2a4bab6a6c91dc9da97, type: 3}
+    - target: {fileID: 6337508433623517447, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
+      propertyPath: 'starUnlockClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: c9028302f71ddb24990c7b9e8262ad34, type: 3}
     - target: {fileID: 6738559925546050092, guid: 3fd29196ec504c24badb54f7e5546451, type: 3}
       propertyPath: m_LocalPosition.x
       value: 60.48397
