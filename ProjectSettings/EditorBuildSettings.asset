@@ -253,4 +253,3 @@ EditorBuildSettings:
     com.unity.addressableassets: {fileID: 11400000, guid: 697ea974c6f9f124faae13cb5afbea20, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.localization.settings: {fileID: 11400000, guid: 307cf2002a7583a4086156b2db45d52b, type: 2}
-  m_UseUCBPForAssetBundles: 0
