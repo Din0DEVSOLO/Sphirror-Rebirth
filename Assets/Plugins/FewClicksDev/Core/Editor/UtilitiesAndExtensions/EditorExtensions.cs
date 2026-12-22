@@ -31,7 +31,7 @@ namespace FewClicksDev.Core
 
         public static string GetPathToCurrentlyOpenedFolder()
         {
-            string _folderPath = AssetDatabase.GetAssetPath(Selection.activeInstanceID);
+            string _folderPath = Selection.activeObject != null ? AssetDatabase.GetAssetPath(Selection.activeObject) : string.Empty;
 
             if (_folderPath.Contains("."))
             {

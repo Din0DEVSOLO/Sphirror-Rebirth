@@ -134,7 +134,7 @@ namespace DeformEditor
 			else
 			{
 				var batchingStatic = targets.Select(t => ((Deformable)t).gameObject).Any(go =>
-					GameObjectUtility.AreStaticEditorFlagsSet(go, StaticEditorFlags.BatchingStatic));
+					GameObjectUtility.AnyStaticEditorFlagsSet(go, StaticEditorFlags.BatchingStatic));
 				if (!batchingStatic)
 				{
 					using (new EditorGUI.DisabledScope(Application.isPlaying))

@@ -74,7 +74,7 @@ namespace Deform
 			get
 			{
 				#if UNITY_EDITOR
-				if (UnityEditor.GameObjectUtility.AreStaticEditorFlagsSet(gameObject, UnityEditor.StaticEditorFlags.BatchingStatic))
+				if (UnityEditor.GameObjectUtility.AnyStaticEditorFlagsSet(gameObject, UnityEditor.StaticEditorFlags.BatchingStatic))
 					return StripMode.Strip;
 				#endif
 				return stripMode;

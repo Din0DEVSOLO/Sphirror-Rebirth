@@ -84,7 +84,7 @@ namespace DeformEditor
 
 			var staticBatchedGameObjects = targets
 				.Select(t => ((ElasticDeformable)t).gameObject)
-				.Where(go => GameObjectUtility.AreStaticEditorFlagsSet(go, StaticEditorFlags.BatchingStatic)).ToArray();
+				.Where(go => GameObjectUtility.AnyStaticEditorFlagsSet(go, StaticEditorFlags.BatchingStatic)).ToArray();
 			
 			if (staticBatchedGameObjects.Length <= 0) return;
 			
